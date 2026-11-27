@@ -9,3 +9,7 @@ node_modules/
 
 # IDE — workspace.xml carries local filesystem paths, and this repo is public
 .idea/
+
+# Cloudflare R2 credentials (sync.js upload) — never commit
+.env
+.env.*
