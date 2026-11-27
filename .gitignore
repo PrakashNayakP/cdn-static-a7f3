@@ -13,3 +13,6 @@ node_modules/
 # Cloudflare R2 credentials (sync.js upload) — never commit
 .env
 .env.*
+
+# WebP conversion cache for the R2 upload (regenerable)
+.r2-cache/

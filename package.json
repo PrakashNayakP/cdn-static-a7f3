@@ -8,9 +8,12 @@
     "sync:prune": "node sync.js --prune",
     "sync:staging": "node sync.js --env staging",
     "sync:staging:prune": "node sync.js --env staging --prune",
-    "rules:staging": "firebase deploy --only firestore:rules --config firebase.staging.json --project kannada-poster-maker-stg"
+    "rules:staging": "firebase deploy --only firestore:rules --config firebase.staging.json --project kannada-poster-maker-stg",
+    "sync:staging:dry": "node sync.js --env staging --dry-run"
   },
   "dependencies": {
-    "firebase-admin": "^12.7.0"
+    "@aws-sdk/client-s3": "^3.1178.0",
+    "firebase-admin": "^12.7.0",
+    "sharp": "^0.34.3"
   }
 }

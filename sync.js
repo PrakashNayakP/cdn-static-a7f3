@@ -7,6 +7,13 @@
  *   node sync.js            upsert (add / update; never deletes)
  *   node sync.js --prune    also remove Firestore entries whose files/categories
  *                           no longer exist here (full reconcile)
+ *   --env staging           target the staging project instead of production
+ *   --dry-run               write NOTHING: no Firestore, no R2 upload. Converts
+ *                           and reports only. Use this to check a change.
+ *
+ * Environments with an `r2EnvFile` also publish WebP copies of every image to
+ * Cloudflare R2 and write config/assets (see r2.js). Production has none yet,
+ * so a production sync is unchanged.
  *
  * Setup: see README.md (edit CONFIG below, add serviceAccountKey.json,
  * run `npm install`).
@@ -15,6 +22,7 @@
 const admin = require("firebase-admin");
 const fs = require("fs");
 const path = require("path");
+const { publishToR2 } = require("./r2");
 
 // ===== EDIT THESE =========================================================
 const CONFIG = {
@@ -25,6 +33,7 @@ const CONFIG = {
 // ==========================================================================
 
 const PRUNE = process.argv.includes("--prune");
+const DRY_RUN = process.argv.includes("--dry-run");
 const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp"];
 
 if (CONFIG.githubUser === "YOUR_GITHUB_USERNAME") {
@@ -39,6 +48,9 @@ const ENVIRONMENTS = {
   staging: {
     projectId: "kannada-poster-maker-stg",
     keyFile: "serviceAccountKey.staging.json",
+    // Bucket belaku-assets-staging (see r2.js). Production gets its own bucket
+    // and file once staging is proven.
+    r2EnvFile: ".env.r2",
   },
 };
 const envFlag = process.argv.indexOf("--env");
@@ -291,13 +303,22 @@ async function syncAppConfig() {
     `Syncing to gh/${CONFIG.githubUser}/${CONFIG.githubRepo}@${CONFIG.branch}` +
       (PRUNE ? "  (prune ON)" : "")
   );
-  await syncQuotes();
-  await syncStickers();
-  await syncTemplates();
-  await syncDesigns();
-  await syncConfig();
-  await syncAppConfig();
-  console.log("✓ Sync complete.");
+  if (DRY_RUN) {
+    console.log("  DRY RUN — Firestore catalog/config writes skipped");
+  } else {
+    await syncQuotes();
+    await syncStickers();
+    await syncTemplates();
+    await syncDesigns();
+    await syncConfig();
+    await syncAppConfig();
+  }
+  if (ENV.r2EnvFile) {
+    await publishToR2({ db, envFile: ENV.r2EnvFile, dryRun: DRY_RUN });
+  } else {
+    console.log(`  R2: not configured for ${ENV_NAME} — skipped`);
+  }
+  console.log(DRY_RUN ? "✓ Dry run complete (nothing written)." : "✓ Sync complete.");
   process.exit(0);
 })().catch((e) => {
   console.error("✗ Sync failed:", e.message);
