@@ -31,13 +31,48 @@ if (CONFIG.githubUser === "YOUR_GITHUB_USERNAME") {
   console.error("✗ Edit CONFIG.githubUser in sync.js first.");
   process.exit(1);
 }
-if (!fs.existsSync("./serviceAccountKey.json")) {
-  console.error("✗ serviceAccountKey.json missing — see README.md, step 3.");
+// --env selects the Firebase project. Production stays the default so a bare
+// `npm run sync` behaves exactly as before.
+//   node sync.js --env staging   -> kannada-poster-maker-stg (debug builds)
+const ENVIRONMENTS = {
+  prod: { projectId: "kannada-poster-maker", keyFile: "serviceAccountKey.json" },
+  staging: {
+    projectId: "kannada-poster-maker-stg",
+    keyFile: "serviceAccountKey.staging.json",
+  },
+};
+const envFlag = process.argv.indexOf("--env");
+const ENV_NAME = envFlag === -1 ? "prod" : process.argv[envFlag + 1];
+const ENV = ENVIRONMENTS[ENV_NAME];
+if (!ENV) {
+  console.error(
+    `✗ Unknown --env "${ENV_NAME}". Use one of: ${Object.keys(ENVIRONMENTS).join(", ")}.`
+  );
   process.exit(1);
 }
 
+const keyPath = `./${ENV.keyFile}`;
+if (!fs.existsSync(keyPath)) {
+  console.error(
+    `✗ ${ENV.keyFile} missing — download a service-account key for ` +
+      `${ENV.projectId} (Firebase console → Project settings → Service accounts).`
+  );
+  process.exit(1);
+}
+const serviceAccount = require(keyPath);
+// A key saved under the wrong filename would otherwise silently write one
+// project's catalog into the other.
+if (serviceAccount.project_id !== ENV.projectId) {
+  console.error(
+    `✗ ${ENV.keyFile} belongs to "${serviceAccount.project_id}", ` +
+      `expected "${ENV.projectId}". Refusing to sync.`
+  );
+  process.exit(1);
+}
+console.log(`→ Target: ${ENV_NAME} (${ENV.projectId})`);
+
 admin.initializeApp({
-  credential: admin.credential.cert(require("./serviceAccountKey.json")),
+  credential: admin.credential.cert(serviceAccount),
 });
 const db = admin.firestore();
 

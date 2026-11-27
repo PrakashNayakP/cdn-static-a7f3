@@ -5,7 +5,10 @@
   "description": "Sticker & template images for Kannada Poster Maker, synced to Firestore.",
   "scripts": {
     "sync": "node sync.js",
-    "sync:prune": "node sync.js --prune"
+    "sync:prune": "node sync.js --prune",
+    "sync:staging": "node sync.js --env staging",
+    "sync:staging:prune": "node sync.js --env staging --prune",
+    "rules:staging": "firebase deploy --only firestore:rules --config firebase.staging.json --project kannada-poster-maker-stg"
   },
   "dependencies": {
     "firebase-admin": "^12.7.0"
