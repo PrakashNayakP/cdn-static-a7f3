@@ -8,7 +8,6 @@
     "sync:prune": "node sync.js --prune",
     "sync:staging": "node sync.js --env staging",
     "sync:staging:prune": "node sync.js --env staging --prune",
-    "rules:staging": "firebase deploy --only firestore:rules --config firebase.staging.json --project kannada-poster-maker-stg",
     "sync:staging:dry": "node sync.js --env staging --dry-run"
   },
   "dependencies": {
