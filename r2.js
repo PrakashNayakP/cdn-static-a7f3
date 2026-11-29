@@ -9,7 +9,8 @@
  * URLs inside it at load time).
  *
  * Then it writes Firestore config/assets:
- *   { enabled, base, files: ["stickers/actors/Appu.png|3fa9c1e2b4", ...] }
+ *   { enabled, thumbnails, base, files: ["stickers/actors/Appu.png|3fa9c1e2b4", ...] }
+ * (enabled/thumbnails only when missing — see SWITCH_DEFAULTS.)
  * The app only redirects a jsDelivr URL to R2 when its repo path is listed in
  * `files`, so anything not uploaded keeps loading from jsDelivr. The value
  * after "|" is a content version; the app appends it as ?v= so an edited image
@@ -40,6 +41,11 @@ const FULL_MAX_SIDE = 2560; // poster export long side (PosterExporter)
 const FULL_OPTS = { quality: 90, alphaQuality: 100, effort: 6 };
 const THUMB_MAX_SIDE = 360;
 const THUMB_OPTS = { quality: 80, alphaQuality: 90, effort: 6 };
+
+// config/assets switches, written only when the document doesn't have them.
+//   enabled    — app loads from R2 at all (false = everything from jsDelivr)
+//   thumbnails — grids use R2 thumbnails (false = full images in grids too)
+const SWITCH_DEFAULTS = { enabled: true, thumbnails: false };
 
 const CACHE_DIR = ".r2-cache";
 const CACHE_CONTROL = "public, max-age=31536000, immutable";
@@ -231,12 +237,20 @@ async function publishToR2({ db, envFile, dryRun }) {
   if (pending.length) console.log(`  R2: uploaded ${done}`);
 
   // Written last, so the app never lists a file that isn't in the bucket yet.
-  await db.collection("config").doc("assets").set({
-    enabled: true,
-    base: env.R2_PUBLIC_BASE,
-    files,
-  });
-  console.log(`  config/assets: written (${files.length} files)`);
+  // The switches are console-owned: only filled in when missing, never
+  // overwritten, so turning R2 or thumbnails off in the console survives the
+  // next sync. base and files are always refreshed.
+  const ref = db.collection("config").doc("assets");
+  const current = (await ref.get()).data() || {};
+  const update = { base: env.R2_PUBLIC_BASE, files };
+  for (const [k, v] of Object.entries(SWITCH_DEFAULTS)) {
+    if (typeof current[k] !== "boolean") update[k] = v;
+  }
+  await ref.set(update, { merge: true });
+  const switches = Object.keys(SWITCH_DEFAULTS)
+    .map((k) => `${k}=${k in update ? update[k] + " (default)" : current[k] + " (kept)"}`)
+    .join(", ");
+  console.log(`  config/assets: written (${files.length} files; ${switches})`);
 }
 
 module.exports = { publishToR2, listAssets, fullKey, thumbKey };
