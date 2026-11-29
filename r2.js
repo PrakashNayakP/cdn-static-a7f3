@@ -4,7 +4,7 @@
  *
  * For every image under stickers/, templates/ and designs/ it publishes:
  *   <path-without-ext>.webp          full image: WebP q90, long side <= 2560px
- *   thumbs/<path-without-ext>.webp   grid thumbnail: WebP q80, long side <= 360px
+ *   thumbs/<path-without-ext>.webp   grid thumbnail: WebP q80, fits inside 720x1280
  * and every designs/**.json is published as-is (the app rewrites the jsDelivr
  * URLs inside it at load time).
  *
@@ -33,13 +33,18 @@ const {
 const ROOTS = ["stickers", "templates", "designs"];
 const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp"];
 
-// Encoding settings, reviewed and approved 2026-11-27 (webp-review).
+// Encoding settings. Full: approved 2026-11-27 (webp-review). Thumbnails:
+// 720×1280 box chosen 2026-11-29. A 2-column grid tile is ~480px wide on a
+// 1080p phone and ~630px on a 1440p one; Coil shrinks anything bigger to
+// the tile anyway, so this looks the same as the full image in every grid
+// at ~30% of its size. (v1 used a 360px long side: tall templates came out
+// 203px wide and looked blurry.)
 // Bump PIPELINE when any of these change: it is part of every file's version,
 // so all URLs change and no device keeps an image made with the old settings.
-const PIPELINE = "full-q90-2560_thumb-q80-360_v1";
+const PIPELINE = "full-q90-2560_thumb-q80-720x1280_v2";
 const FULL_MAX_SIDE = 2560; // poster export long side (PosterExporter)
 const FULL_OPTS = { quality: 90, alphaQuality: 100, effort: 6 };
-const THUMB_MAX_SIDE = 360;
+const THUMB_BOX = { width: 720, height: 1280 }; // fit inside, never enlarge
 const THUMB_OPTS = { quality: 80, alphaQuality: 90, effort: 6 };
 
 // config/assets switches, written only when the document doesn't have them.
@@ -118,7 +123,7 @@ async function convert(repoPath, version) {
       .toFile(fullCache);
     await sharp(repoPath)
       .rotate()
-      .resize({ width: THUMB_MAX_SIDE, height: THUMB_MAX_SIDE, fit: "inside", withoutEnlargement: true })
+      .resize({ ...THUMB_BOX, fit: "inside", withoutEnlargement: true })
       .webp(THUMB_OPTS)
       .toFile(thumbCache);
   }
