@@ -351,6 +351,83 @@
       "license": "SIL Open Font License 1.1",
       "licenseFile": "fonts/licenses/sriraju.txt",
       "source": "https://github.com/imarunck/Sri-Raju-Fonts"
+    },
+    {
+      "id": "KOLAR_LIGHT",
+      "name": "Kolar Light",
+      "category": "body",
+      "file": "fonts/files/kolar-light.ttf",
+      "size": 201348,
+      "designer": "Indian Type Foundry",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "fonts/licenses/kolar.txt",
+      "source": "https://github.com/itfoundry/kolar"
+    },
+    {
+      "id": "KOLAR",
+      "name": "Kolar",
+      "category": "body",
+      "file": "fonts/files/kolar.ttf",
+      "size": 201608,
+      "designer": "Indian Type Foundry",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "fonts/licenses/kolar.txt",
+      "source": "https://github.com/itfoundry/kolar"
+    },
+    {
+      "id": "KOLAR_MEDIUM",
+      "name": "Kolar Medium",
+      "category": "body",
+      "file": "fonts/files/kolar-medium.ttf",
+      "size": 200348,
+      "designer": "Indian Type Foundry",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "fonts/licenses/kolar.txt",
+      "source": "https://github.com/itfoundry/kolar"
+    },
+    {
+      "id": "KOLAR_SEMIBOLD",
+      "name": "Kolar SemiBold",
+      "category": "headline",
+      "file": "fonts/files/kolar-semibold.ttf",
+      "size": 200384,
+      "designer": "Indian Type Foundry",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "fonts/licenses/kolar.txt",
+      "source": "https://github.com/itfoundry/kolar"
+    },
+    {
+      "id": "KOLAR_BOLD",
+      "name": "Kolar Bold",
+      "category": "headline",
+      "file": "fonts/files/kolar-bold.ttf",
+      "size": 201408,
+      "designer": "Indian Type Foundry",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "fonts/licenses/kolar.txt",
+      "source": "https://github.com/itfoundry/kolar"
+    },
+    {
+      "id": "KOLAR_EXTRABOLD",
+      "name": "Kolar ExtraBold",
+      "category": "headline",
+      "file": "fonts/files/kolar-extrabold.ttf",
+      "size": 201408,
+      "designer": "Indian Type Foundry",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "fonts/licenses/kolar.txt",
+      "source": "https://github.com/itfoundry/kolar"
+    },
+    {
+      "id": "LOHIT_KANNADA",
+      "name": "Lohit Kannada",
+      "category": "body",
+      "file": "fonts/files/lohit-kannada.ttf",
+      "size": 197808,
+      "designer": "Lohit Fonts Project (Red Hat, Modular Infotech)",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "fonts/licenses/lohit-kannada.txt",
+      "source": "https://github.com/lohit-fonts/lohit-kannada-fonts"
     }
   ]
 }
