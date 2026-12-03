@@ -23,6 +23,7 @@ const admin = require("firebase-admin");
 const fs = require("fs");
 const path = require("path");
 const { publishToR2 } = require("./r2");
+const { syncFonts } = require("./fonts");
 
 // ===== EDIT THESE =========================================================
 const CONFIG = {
@@ -313,11 +314,14 @@ async function syncAppConfig() {
     await syncConfig();
     await syncAppConfig();
   }
+  // Fonts are served from R2 where the environment has it, else from jsDelivr.
+  let fontBase = cdnUrl("").replace(/\/$/, "");
   if (ENV.r2EnvFile) {
-    await publishToR2({ db, envFile: ENV.r2EnvFile, dryRun: DRY_RUN });
+    fontBase = await publishToR2({ db, envFile: ENV.r2EnvFile, dryRun: DRY_RUN });
   } else {
     console.log(`  R2: not configured for ${ENV_NAME} — skipped`);
   }
+  await syncFonts({ db, base: fontBase, dryRun: DRY_RUN });
   console.log(DRY_RUN ? "✓ Dry run complete (nothing written)." : "✓ Sync complete.");
   process.exit(0);
 })().catch((e) => {

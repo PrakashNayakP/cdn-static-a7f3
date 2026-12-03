@@ -30,8 +30,15 @@ const {
   PutObjectCommand,
 } = require("@aws-sdk/client-s3");
 
-const ROOTS = ["stickers", "templates", "designs"];
+const ROOTS = ["stickers", "templates", "designs", "fonts"];
 const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp"];
+// Published as-is (no conversion): font files and their licences.
+const RAW_TYPES = {
+  ".ttf": "font/ttf",
+  ".otf": "font/otf",
+  ".txt": "text/plain; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+};
 
 // Encoding settings. Full: approved 2026-11-27 (webp-review). Thumbnails:
 // 720×1280 box chosen 2026-11-29. A 2-column grid tile is ~480px wide on a
@@ -96,7 +103,9 @@ function listAssets() {
       else {
         const ext = path.extname(entry.name).toLowerCase();
         const posix = p.split(path.sep).join("/");
-        if (IMAGE_EXT.includes(ext)) out.push(posix);
+        if (posix.startsWith("fonts/")) {
+          if ([".ttf", ".otf"].includes(ext) || (ext === ".txt" && posix.startsWith("fonts/licenses/"))) out.push(posix);
+        } else if (IMAGE_EXT.includes(ext)) out.push(posix);
         else if (ext === ".json" && posix.startsWith("designs/")) out.push(posix);
       }
     }
@@ -105,7 +114,7 @@ function listAssets() {
   return out.sort();
 }
 
-const isImage = (p) => IMAGE_EXT.includes(path.extname(p).toLowerCase());
+const isImage = (p) => !p.startsWith("fonts/") && IMAGE_EXT.includes(path.extname(p).toLowerCase());
 const fullKey = (p) => (isImage(p) ? p.replace(/\.[^.\/]+$/, "") + ".webp" : p);
 const thumbKey = (p) => "thumbs/" + fullKey(p);
 
@@ -193,7 +202,7 @@ async function publishToR2({ db, envFile, dryRun }) {
       objects.push({ key: thumbKey(p), body: thumb, type: "image/webp" });
     } else {
       fullTotal += src.length;
-      objects.push({ key: p, body: src, type: "application/json; charset=utf-8" });
+      objects.push({ key: p, body: src, type: RAW_TYPES[path.extname(p).toLowerCase()] || "application/octet-stream" });
     }
     if (++n % 25 === 0) console.log(`  R2: prepared ${n}/${assets.length}`);
   }
@@ -223,7 +232,7 @@ async function publishToR2({ db, envFile, dryRun }) {
 
   if (dryRun) {
     console.log("  R2: dry run — nothing uploaded, config/assets not written");
-    return;
+    return env.R2_PUBLIC_BASE;
   }
 
   let done = 0;
@@ -256,6 +265,7 @@ async function publishToR2({ db, envFile, dryRun }) {
     .map((k) => `${k}=${k in update ? update[k] + " (default)" : current[k] + " (kept)"}`)
     .join(", ");
   console.log(`  config/assets: written (${files.length} files; ${switches})`);
+  return env.R2_PUBLIC_BASE;
 }
 
 module.exports = { publishToR2, listAssets, fullKey, thumbKey };
