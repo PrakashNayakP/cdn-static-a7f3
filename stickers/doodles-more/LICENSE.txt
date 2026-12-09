@@ -1,0 +1,7 @@
+Doodle Icons by Khushmeen Sidhu (https://khushmeen.gumroad.com/l/doodleicons),
+released under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
+Source used: CTAN package doodle-icons (https://ctan.org/pkg/doodle-icons),
+whose README states "License (icons): CC0 1.0 Universal".
+Belaku changes: the remaining 367 icons of the set (the other 72 are in
+stickers/doodles), trimmed and recoloured white. Kept for review in the app;
+brand logos in this folder are trademarks of their owners.
