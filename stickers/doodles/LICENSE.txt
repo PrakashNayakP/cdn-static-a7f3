@@ -1,0 +1,5 @@
+Doodle Icons by Khushmeen Sidhu (https://khushmeen.gumroad.com/l/doodleicons),
+released under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
+Source used: CTAN package doodle-icons (https://ctan.org/pkg/doodle-icons),
+whose README states "License (icons): CC0 1.0 Universal".
+Belaku changes: 72 decorative icons selected, trimmed, recoloured white.
