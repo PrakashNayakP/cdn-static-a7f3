@@ -17,3 +17,6 @@ pubmatic.com, 156931, RESELLER, 5d62403b186f2ace
 algorix.co, 54190, RESELLER, 5b394c12fea27a1d
 bidmachine.io, 100, RESELLER
 vidazoo.com, 6ab4e4454da99de3c4d515c9, RESELLER, b6ada874b4d7d0b2
+
+# Meta Audience Network (via AdMob mediation bidding)
+facebook.com, 1168491195922079, DIRECT, c3e20eee3f780d68
