@@ -40,6 +40,7 @@ const RAW_TYPES = {
   ".txt": "text/plain; charset=utf-8",
   ".json": "application/json; charset=utf-8",
   ".ogg": "audio/ogg",
+  ".m4a": "audio/mp4",
 };
 
 // Encoding settings. Full: approved 2026-11-27 (webp-review). Thumbnails:
@@ -108,7 +109,7 @@ function listAssets() {
         if (posix.startsWith("fonts/")) {
           if ([".ttf", ".otf"].includes(ext) || (ext === ".txt" && posix.startsWith("fonts/licenses/"))) out.push(posix);
         } else if (posix.startsWith("video/")) {
-          if ([".ogg", ".json"].includes(ext)) out.push(posix);
+          if ([".ogg", ".m4a", ".json"].includes(ext)) out.push(posix);
         } else if (IMAGE_EXT.includes(ext)) out.push(posix);
         else if (ext === ".json" && posix.startsWith("designs/")) out.push(posix);
       }

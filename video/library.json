@@ -1354,6 +1354,32 @@
   "psychology": "robot ai ರೋಬೋಟ್",
   "model_training": "robot ai ರೋಬೋಟ್"
  },
+ "loops": {
+  "action": "b655520ba7",
+  "calm": "dc0d250153",
+  "comedy": "772e72a26e",
+  "corporate": "5cf3ec46ea",
+  "curious": "8d7b01528f",
+  "devotional": "76748aa52d",
+  "emotional": "b958cf01ea",
+  "epic": "51c8d84f51",
+  "festive": "77d3f377f3",
+  "folk": "ee41d5b590",
+  "happy": "f5928da755",
+  "inspiring": "fe3671ce5e",
+  "kids": "65e34c1223",
+  "lofi": "6d5705b2ca",
+  "morning": "a4e1d068ab",
+  "motivational": "f794aa93e6",
+  "mystery": "6c46a13564",
+  "news": "a50239ac5c",
+  "patriotic": "d984e673a5",
+  "romantic": "69d46fe77a",
+  "sad": "8b04de03fa",
+  "suspense": "28707b6a5a",
+  "tech": "4ce90bee80",
+  "tense": "295f68c778"
+ },
  "sounds": [
   {
    "kind": "music",
