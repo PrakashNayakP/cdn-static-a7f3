@@ -6,7 +6,8 @@
  *   <path-without-ext>.webp          full image: WebP q90, long side <= 2560px
  *   thumbs/<path-without-ext>.webp   grid thumbnail: WebP q80, fits inside 720x1280
  * and every designs/**.json is published as-is (the app rewrites the jsDelivr
- * URLs inside it at load time).
+ * URLs inside it at load time). video/ (music, sounds, icons and their list for
+ * AI videos) is published as-is too.
  *
  * Then it writes Firestore config/assets:
  *   { enabled, thumbnails, base, files: ["stickers/actors/Appu.png|3fa9c1e2b4", ...] }
@@ -30,7 +31,7 @@ const {
   PutObjectCommand,
 } = require("@aws-sdk/client-s3");
 
-const ROOTS = ["stickers", "templates", "designs", "fonts"];
+const ROOTS = ["stickers", "templates", "designs", "fonts", "video"];
 const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp"];
 // Published as-is (no conversion): font files and their licences.
 const RAW_TYPES = {
@@ -38,6 +39,7 @@ const RAW_TYPES = {
   ".otf": "font/otf",
   ".txt": "text/plain; charset=utf-8",
   ".json": "application/json; charset=utf-8",
+  ".ogg": "audio/ogg",
 };
 
 // Encoding settings. Full: approved 2026-11-27 (webp-review). Thumbnails:
@@ -105,6 +107,8 @@ function listAssets() {
         const posix = p.split(path.sep).join("/");
         if (posix.startsWith("fonts/")) {
           if ([".ttf", ".otf"].includes(ext) || (ext === ".txt" && posix.startsWith("fonts/licenses/"))) out.push(posix);
+        } else if (posix.startsWith("video/")) {
+          if ([".ogg", ".json"].includes(ext)) out.push(posix);
         } else if (IMAGE_EXT.includes(ext)) out.push(posix);
         else if (ext === ".json" && posix.startsWith("designs/")) out.push(posix);
       }

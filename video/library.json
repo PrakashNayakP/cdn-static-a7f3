@@ -1,0 +1,915 @@
+{
+ "icons": "e85296789e",
+ "sounds": [
+  {
+   "kind": "music",
+   "name": "happy",
+   "about": "light, cheerful: plucked strings, whistle, claps",
+   "hash": "bfd413f42b"
+  },
+  {
+   "kind": "music",
+   "name": "inspiring",
+   "about": "hope and success, builds up: piano, strings",
+   "hash": "bf7bd16fdf"
+  },
+  {
+   "kind": "music",
+   "name": "motivational",
+   "about": "hard-hitting: deep bass, strings, brass",
+   "hash": "d58cd063ba"
+  },
+  {
+   "kind": "music",
+   "name": "corporate",
+   "about": "clean and positive: business, how-to",
+   "hash": "e8af6eb2f9"
+  },
+  {
+   "kind": "music",
+   "name": "news",
+   "about": "urgent headline pulse",
+   "hash": "fbad005c60"
+  },
+  {
+   "kind": "music",
+   "name": "tech",
+   "about": "modern electronic: gadgets, AI",
+   "hash": "8191c82b44"
+  },
+  {
+   "kind": "music",
+   "name": "lofi",
+   "about": "relaxed electric piano, vinyl crackle",
+   "hash": "d48c9e2045"
+  },
+  {
+   "kind": "music",
+   "name": "emotional",
+   "about": "touching story: slow piano, strings",
+   "hash": "9e9a4e9d52"
+  },
+  {
+   "kind": "music",
+   "name": "sad",
+   "about": "loss, sorrow: slow flute",
+   "hash": "98729ee101"
+  },
+  {
+   "kind": "music",
+   "name": "romantic",
+   "about": "love: guitar, flute, light tabla",
+   "hash": "3302c202d6"
+  },
+  {
+   "kind": "music",
+   "name": "devotional",
+   "about": "temple, gods, festivals: tanpura, flute, veena, bells",
+   "hash": "5bc0640d8b"
+  },
+  {
+   "kind": "music",
+   "name": "festive",
+   "about": "weddings, Ugadi, Dasara: nadaswara, dhol",
+   "hash": "07c98a3f81"
+  },
+  {
+   "kind": "music",
+   "name": "folk",
+   "about": "janapada, village, farming: dhol, flute, fast",
+   "hash": "11e64f08ba"
+  },
+  {
+   "kind": "music",
+   "name": "patriotic",
+   "about": "nation, Kannada pride: march drums, brass",
+   "hash": "f3055b4fb7"
+  },
+  {
+   "kind": "music",
+   "name": "morning",
+   "about": "peaceful nature: flute, birds",
+   "hash": "8878d9f150"
+  },
+  {
+   "kind": "music",
+   "name": "kids",
+   "about": "playful: xylophone, children",
+   "hash": "a8df97eb51"
+  },
+  {
+   "kind": "music",
+   "name": "comedy",
+   "about": "funny, sneaky: marimba, plucks",
+   "hash": "67a5f0c1ff"
+  },
+  {
+   "kind": "music",
+   "name": "mystery",
+   "about": "secrets, unknown facts: bells, pads",
+   "hash": "4d8199d86d"
+  },
+  {
+   "kind": "music",
+   "name": "suspense",
+   "about": "crime, something is coming: ticking, low strings",
+   "hash": "51aacf4996"
+  },
+  {
+   "kind": "music",
+   "name": "epic",
+   "about": "history, kings, war: big drums, brass",
+   "hash": "f14815efad"
+  },
+  {
+   "kind": "music",
+   "name": "action",
+   "about": "chase, sport: fast drums, strings",
+   "hash": "76e4460c2e"
+  },
+  {
+   "kind": "sfx",
+   "name": "swish",
+   "about": "quick light swipe",
+   "group": "Moves",
+   "seconds": 0.27,
+   "hash": "1f2e02b535"
+  },
+  {
+   "kind": "sfx",
+   "name": "swoosh_up",
+   "about": "fast move upwards",
+   "group": "Moves",
+   "seconds": 0.48,
+   "hash": "af17ea52fe"
+  },
+  {
+   "kind": "sfx",
+   "name": "swoosh_down",
+   "about": "fast move downwards",
+   "group": "Moves",
+   "seconds": 0.47,
+   "hash": "386a785991"
+  },
+  {
+   "kind": "sfx",
+   "name": "whoosh_long",
+   "about": "slow camera move or big reveal, 1.2 s",
+   "group": "Moves",
+   "seconds": 1.66,
+   "hash": "354f2e3470"
+  },
+  {
+   "kind": "sfx",
+   "name": "wind_gust",
+   "about": "gust of wind",
+   "group": "Moves",
+   "seconds": 2.0,
+   "hash": "a29b1edf73"
+  },
+  {
+   "kind": "sfx",
+   "name": "reverse",
+   "about": "reverse cymbal into a cut: start 1.2 s before",
+   "group": "Moves",
+   "seconds": 1.2,
+   "hash": "17abee2c24"
+  },
+  {
+   "kind": "sfx",
+   "name": "riser_long",
+   "about": "3 s build-up: start 3 s before the hit",
+   "group": "Moves",
+   "seconds": 3.0,
+   "hash": "650ecc5490"
+  },
+  {
+   "kind": "sfx",
+   "name": "riser_short",
+   "about": "0.8 s build-up: start 0.8 s before the hit",
+   "group": "Moves",
+   "seconds": 0.8,
+   "hash": "f2db5e620f"
+  },
+  {
+   "kind": "sfx",
+   "name": "impact",
+   "about": "cinematic hit for a big fact",
+   "group": "Hits",
+   "seconds": 2.09,
+   "hash": "0798785412"
+  },
+  {
+   "kind": "sfx",
+   "name": "braam",
+   "about": "huge film-trailer horn",
+   "group": "Hits",
+   "seconds": 3.65,
+   "hash": "17367e3e95"
+  },
+  {
+   "kind": "sfx",
+   "name": "drop",
+   "about": "bass drop",
+   "group": "Hits",
+   "seconds": 1.6,
+   "hash": "e8063d0b90"
+  },
+  {
+   "kind": "sfx",
+   "name": "punch",
+   "about": "punch or strong word",
+   "group": "Hits",
+   "seconds": 0.3,
+   "hash": "fd6210b67c"
+  },
+  {
+   "kind": "sfx",
+   "name": "stamp",
+   "about": "rubber stamp landing",
+   "group": "Hits",
+   "seconds": 0.35,
+   "hash": "2b4160735a"
+  },
+  {
+   "kind": "sfx",
+   "name": "slam",
+   "about": "door or heavy thing slams",
+   "group": "Hits",
+   "seconds": 1.16,
+   "hash": "e4e4adf34a"
+  },
+  {
+   "kind": "sfx",
+   "name": "explosion",
+   "about": "explosion",
+   "group": "Hits",
+   "seconds": 3.06,
+   "hash": "2d0c7ba5a7"
+  },
+  {
+   "kind": "sfx",
+   "name": "tap",
+   "about": "finger tap",
+   "group": "Phone",
+   "seconds": 0.08,
+   "hash": "2a77977072"
+  },
+  {
+   "kind": "sfx",
+   "name": "toggle",
+   "about": "switch flips",
+   "group": "Phone",
+   "seconds": 0.14,
+   "hash": "12e4d9fa54"
+  },
+  {
+   "kind": "sfx",
+   "name": "select",
+   "about": "soft positive blip",
+   "group": "Phone",
+   "seconds": 0.17,
+   "hash": "afb73f9d34"
+  },
+  {
+   "kind": "sfx",
+   "name": "cancel",
+   "about": "soft negative blip",
+   "group": "Phone",
+   "seconds": 0.22,
+   "hash": "fab42b9e52"
+  },
+  {
+   "kind": "sfx",
+   "name": "notify",
+   "about": "phone notification",
+   "group": "Phone",
+   "seconds": 1.29,
+   "hash": "aac93b3689"
+  },
+  {
+   "kind": "sfx",
+   "name": "message",
+   "about": "chat message arrives",
+   "group": "Phone",
+   "seconds": 0.18,
+   "hash": "a39899f4a3"
+  },
+  {
+   "kind": "sfx",
+   "name": "send",
+   "about": "message sent",
+   "group": "Phone",
+   "seconds": 0.34,
+   "hash": "a715535501"
+  },
+  {
+   "kind": "sfx",
+   "name": "phone_ring",
+   "about": "old phone rings once",
+   "group": "Phone",
+   "seconds": 1.22,
+   "hash": "098117041e"
+  },
+  {
+   "kind": "sfx",
+   "name": "ringtone",
+   "about": "mobile ringtone",
+   "group": "Phone",
+   "seconds": 1.76,
+   "hash": "6ff1d88c96"
+  },
+  {
+   "kind": "sfx",
+   "name": "vibrate",
+   "about": "phone vibrating",
+   "group": "Phone",
+   "seconds": 1.0,
+   "hash": "5602f9094a"
+  },
+  {
+   "kind": "sfx",
+   "name": "camera",
+   "about": "camera shutter",
+   "group": "Phone",
+   "seconds": 0.12,
+   "hash": "24d6b17ac9"
+  },
+  {
+   "kind": "sfx",
+   "name": "mouse_click",
+   "about": "mouse click",
+   "group": "Phone",
+   "seconds": 0.12,
+   "hash": "d3bb2a5ad6"
+  },
+  {
+   "kind": "sfx",
+   "name": "keyboard",
+   "about": "typing on a keyboard, 1.5 s",
+   "group": "Phone",
+   "seconds": 1.32,
+   "hash": "2bcbae19d0"
+  },
+  {
+   "kind": "sfx",
+   "name": "scan",
+   "about": "scanner passes",
+   "group": "Phone",
+   "seconds": 0.5,
+   "hash": "d99eb437d9"
+  },
+  {
+   "kind": "sfx",
+   "name": "data",
+   "about": "computer working: fast blips, 1 s",
+   "group": "Phone",
+   "seconds": 0.91,
+   "hash": "2d8cec78e4"
+  },
+  {
+   "kind": "sfx",
+   "name": "unlock",
+   "about": "lock opens",
+   "group": "Phone",
+   "seconds": 0.38,
+   "hash": "d9e74ffe28"
+  },
+  {
+   "kind": "sfx",
+   "name": "lock",
+   "about": "lock closes",
+   "group": "Phone",
+   "seconds": 0.3,
+   "hash": "ad16964aa1"
+  },
+  {
+   "kind": "sfx",
+   "name": "loading",
+   "about": "loading tick-tock blips, 1.2 s",
+   "group": "Phone",
+   "seconds": 1.07,
+   "hash": "d70379f667"
+  },
+  {
+   "kind": "sfx",
+   "name": "laser",
+   "about": "laser shot",
+   "group": "Phone",
+   "seconds": 0.35,
+   "hash": "048b55d2c5"
+  },
+  {
+   "kind": "sfx",
+   "name": "electric",
+   "about": "electric sparks",
+   "group": "Phone",
+   "seconds": 1.0,
+   "hash": "f73d8670f0"
+  },
+  {
+   "kind": "sfx",
+   "name": "robot",
+   "about": "robot chirp",
+   "group": "Phone",
+   "seconds": 0.64,
+   "hash": "2df9ce29df"
+  },
+  {
+   "kind": "sfx",
+   "name": "correct",
+   "about": "right answer",
+   "group": "Score",
+   "seconds": 1.32,
+   "hash": "4132ee5035"
+  },
+  {
+   "kind": "sfx",
+   "name": "wrong",
+   "about": "wrong answer buzzer",
+   "group": "Score",
+   "seconds": 0.7,
+   "hash": "524f8ead50"
+  },
+  {
+   "kind": "sfx",
+   "name": "level_up",
+   "about": "win or progress",
+   "group": "Score",
+   "seconds": 1.64,
+   "hash": "248627e2b2"
+  },
+  {
+   "kind": "sfx",
+   "name": "coin",
+   "about": "one coin",
+   "group": "Score",
+   "seconds": 0.67,
+   "hash": "72349b00f4"
+  },
+  {
+   "kind": "sfx",
+   "name": "coins",
+   "about": "many coins falling",
+   "group": "Score",
+   "seconds": 1.3,
+   "hash": "233b73a79e"
+  },
+  {
+   "kind": "sfx",
+   "name": "cash",
+   "about": "cash register: money, price",
+   "group": "Score",
+   "seconds": 1.27,
+   "hash": "48c0e3fe27"
+  },
+  {
+   "kind": "sfx",
+   "name": "countdown",
+   "about": "3-2-1 beeps, one a second, last one high",
+   "group": "Score",
+   "seconds": 3.5,
+   "hash": "32eb2eed40"
+  },
+  {
+   "kind": "sfx",
+   "name": "clock",
+   "about": "clock ticking, 2 s",
+   "group": "Score",
+   "seconds": 1.78,
+   "hash": "a5c3970994"
+  },
+  {
+   "kind": "sfx",
+   "name": "alarm",
+   "about": "alarm clock",
+   "group": "Score",
+   "seconds": 1.07,
+   "hash": "3c754e1cac"
+  },
+  {
+   "kind": "sfx",
+   "name": "siren",
+   "about": "police or danger siren, 2.4 s",
+   "group": "Score",
+   "seconds": 3.19,
+   "hash": "a124ca9bd4"
+  },
+  {
+   "kind": "sfx",
+   "name": "alert",
+   "about": "warning: urgent double beep",
+   "group": "Score",
+   "seconds": 0.52,
+   "hash": "8452d95d82"
+  },
+  {
+   "kind": "sfx",
+   "name": "boing",
+   "about": "spring bounce, funny",
+   "group": "Funny",
+   "seconds": 0.7,
+   "hash": "57e029956b"
+  },
+  {
+   "kind": "sfx",
+   "name": "bounce",
+   "about": "ball bouncing to a stop",
+   "group": "Funny",
+   "seconds": 1.4,
+   "hash": "9bbe4370f6"
+  },
+  {
+   "kind": "sfx",
+   "name": "slide_up",
+   "about": "slide whistle up, funny",
+   "group": "Funny",
+   "seconds": 0.6,
+   "hash": "99245b1d62"
+  },
+  {
+   "kind": "sfx",
+   "name": "slide_down",
+   "about": "slide whistle down, something falls",
+   "group": "Funny",
+   "seconds": 0.8,
+   "hash": "cd6c7d50ea"
+  },
+  {
+   "kind": "sfx",
+   "name": "fail",
+   "about": "sad trombone: failure, funny",
+   "group": "Funny",
+   "seconds": 2.59,
+   "hash": "d2f8c1cc48"
+  },
+  {
+   "kind": "sfx",
+   "name": "rimshot",
+   "about": "ba-dum-tss after a joke",
+   "group": "Funny",
+   "seconds": 1.91,
+   "hash": "88f6774404"
+  },
+  {
+   "kind": "sfx",
+   "name": "bubble",
+   "about": "bubbles",
+   "group": "Funny",
+   "seconds": 0.71,
+   "hash": "602b9bd9b8"
+  },
+  {
+   "kind": "sfx",
+   "name": "squeak",
+   "about": "rubber toy squeak",
+   "group": "Funny",
+   "seconds": 0.36,
+   "hash": "6683247736"
+  },
+  {
+   "kind": "sfx",
+   "name": "tada",
+   "about": "ta-da! reveal",
+   "group": "Mood",
+   "seconds": 2.45,
+   "hash": "4573218f0e"
+  },
+  {
+   "kind": "sfx",
+   "name": "drum_roll",
+   "about": "drum roll then hit at 1.8 s",
+   "group": "Mood",
+   "seconds": 2.75,
+   "hash": "881da570e9"
+  },
+  {
+   "kind": "sfx",
+   "name": "applause",
+   "about": "audience clapping, 3 s",
+   "group": "Mood",
+   "seconds": 3.14,
+   "hash": "b4e3c779b9"
+  },
+  {
+   "kind": "sfx",
+   "name": "clap",
+   "about": "one hand clap",
+   "group": "Mood",
+   "seconds": 0.37,
+   "hash": "df3b15d316"
+  },
+  {
+   "kind": "sfx",
+   "name": "claps",
+   "about": "slow claps x3",
+   "group": "Mood",
+   "seconds": 1.37,
+   "hash": "740ec98d34"
+  },
+  {
+   "kind": "sfx",
+   "name": "snap",
+   "about": "finger snap",
+   "group": "Mood",
+   "seconds": 0.31,
+   "hash": "770e3aeba7"
+  },
+  {
+   "kind": "sfx",
+   "name": "firework",
+   "about": "firework goes up and bursts at 0.9 s",
+   "group": "Mood",
+   "seconds": 3.08,
+   "hash": "b0af148b82"
+  },
+  {
+   "kind": "sfx",
+   "name": "chime_up",
+   "about": "rising chimes: good news, magic",
+   "group": "Mood",
+   "seconds": 2.11,
+   "hash": "9a631ea73a"
+  },
+  {
+   "kind": "sfx",
+   "name": "chime_down",
+   "about": "falling chimes",
+   "group": "Mood",
+   "seconds": 2.03,
+   "hash": "d7839ca99a"
+  },
+  {
+   "kind": "sfx",
+   "name": "harp",
+   "about": "harp sweep: dream, memory",
+   "group": "Mood",
+   "seconds": 2.44,
+   "hash": "e789bd36cc"
+  },
+  {
+   "kind": "sfx",
+   "name": "sting",
+   "about": "suspense sting: shock, twist",
+   "group": "Mood",
+   "seconds": 3.14,
+   "hash": "85dbd490b0"
+  },
+  {
+   "kind": "sfx",
+   "name": "gong",
+   "about": "big gong",
+   "group": "Mood",
+   "seconds": 3.91,
+   "hash": "38a617dda0"
+  },
+  {
+   "kind": "sfx",
+   "name": "pulse",
+   "about": "deep suspense pulse x2",
+   "group": "Mood",
+   "seconds": 1.56,
+   "hash": "4391a9add3"
+  },
+  {
+   "kind": "sfx",
+   "name": "drone",
+   "about": "dark low drone, 4 s",
+   "group": "Mood",
+   "seconds": 4.9,
+   "hash": "e8a3a7d569"
+  },
+  {
+   "kind": "sfx",
+   "name": "news_sting",
+   "about": "news headline sting",
+   "group": "Mood",
+   "seconds": 2.16,
+   "hash": "bfd215f31e"
+  },
+  {
+   "kind": "sfx",
+   "name": "sunrise",
+   "about": "warm swell: hope, new start",
+   "group": "Mood",
+   "seconds": 4.13,
+   "hash": "e3bd794e2c"
+  },
+  {
+   "kind": "sfx",
+   "name": "temple_bell",
+   "about": "temple bell, one ring",
+   "group": "Karnataka",
+   "seconds": 4.11,
+   "hash": "120eef6466"
+  },
+  {
+   "kind": "sfx",
+   "name": "hand_bell",
+   "about": "small pooja bell shaken, 1.6 s",
+   "group": "Karnataka",
+   "seconds": 2.78,
+   "hash": "6b990a1658"
+  },
+  {
+   "kind": "sfx",
+   "name": "shankha",
+   "about": "conch blown: auspicious start",
+   "group": "Karnataka",
+   "seconds": 3.97,
+   "hash": "6f487f903d"
+  },
+  {
+   "kind": "sfx",
+   "name": "dhol",
+   "about": "dhol beat, 1.5 s",
+   "group": "Karnataka",
+   "seconds": 2.05,
+   "hash": "e2c782f021"
+  },
+  {
+   "kind": "sfx",
+   "name": "tabla",
+   "about": "tabla fill, 1.5 s",
+   "group": "Karnataka",
+   "seconds": 2.14,
+   "hash": "fccc974d54"
+  },
+  {
+   "kind": "sfx",
+   "name": "ghungroo",
+   "about": "anklet bells, 1 s",
+   "group": "Karnataka",
+   "seconds": 1.13,
+   "hash": "90724225ab"
+  },
+  {
+   "kind": "sfx",
+   "name": "nadaswara",
+   "about": "auspicious nadaswara phrase, 2 s",
+   "group": "Karnataka",
+   "seconds": 3.23,
+   "hash": "ea40111a2b"
+  },
+  {
+   "kind": "sfx",
+   "name": "veena",
+   "about": "veena flourish",
+   "group": "Karnataka",
+   "seconds": 2.67,
+   "hash": "ef2bdaa34f"
+  },
+  {
+   "kind": "sfx",
+   "name": "water_drop",
+   "about": "single water drop",
+   "group": "World",
+   "seconds": 0.97,
+   "hash": "bdcf4a9981"
+  },
+  {
+   "kind": "sfx",
+   "name": "rain",
+   "about": "rain, 4 s",
+   "group": "World",
+   "seconds": 3.99,
+   "hash": "971a1d4ffb"
+  },
+  {
+   "kind": "sfx",
+   "name": "thunder",
+   "about": "thunder",
+   "group": "World",
+   "seconds": 3.51,
+   "hash": "1f4219fcac"
+  },
+  {
+   "kind": "sfx",
+   "name": "fire",
+   "about": "fire crackling, 3 s",
+   "group": "World",
+   "seconds": 2.98,
+   "hash": "dbbe39e8fe"
+  },
+  {
+   "kind": "sfx",
+   "name": "waves",
+   "about": "sea wave, 4 s",
+   "group": "World",
+   "seconds": 3.87,
+   "hash": "0fae5e4ccd"
+  },
+  {
+   "kind": "sfx",
+   "name": "birds",
+   "about": "birds chirping, 2 s",
+   "group": "World",
+   "seconds": 2.14,
+   "hash": "afd589016f"
+  },
+  {
+   "kind": "sfx",
+   "name": "car_horn",
+   "about": "car horn",
+   "group": "World",
+   "seconds": 0.93,
+   "hash": "4b6b617cba"
+  },
+  {
+   "kind": "sfx",
+   "name": "train_horn",
+   "about": "train horn",
+   "group": "World",
+   "seconds": 2.88,
+   "hash": "e016352291"
+  },
+  {
+   "kind": "sfx",
+   "name": "engine",
+   "about": "engine starts and revs, 2 s",
+   "group": "World",
+   "seconds": 2.0,
+   "hash": "59e09276a8"
+  },
+  {
+   "kind": "sfx",
+   "name": "footsteps",
+   "about": "four footsteps",
+   "group": "World",
+   "seconds": 1.64,
+   "hash": "6d4af39c91"
+  },
+  {
+   "kind": "sfx",
+   "name": "door_knock",
+   "about": "knock on a door x3",
+   "group": "World",
+   "seconds": 0.76,
+   "hash": "75befd28ad"
+  },
+  {
+   "kind": "sfx",
+   "name": "glass_break",
+   "about": "glass breaks",
+   "group": "World",
+   "seconds": 1.13,
+   "hash": "d78935d2b4"
+  },
+  {
+   "kind": "sfx",
+   "name": "page_turn",
+   "about": "page turns",
+   "group": "World",
+   "seconds": 0.39,
+   "hash": "0073a7dff2"
+  },
+  {
+   "kind": "sfx",
+   "name": "paper",
+   "about": "paper crumpled",
+   "group": "World",
+   "seconds": 0.75,
+   "hash": "4fdcb1f030"
+  },
+  {
+   "kind": "sfx",
+   "name": "cut",
+   "about": "scissors cut",
+   "group": "World",
+   "seconds": 0.21,
+   "hash": "d7eeb2444e"
+  },
+  {
+   "kind": "sfx",
+   "name": "splash",
+   "about": "splash in water",
+   "group": "World",
+   "seconds": 0.79,
+   "hash": "28c9aa29e1"
+  },
+  {
+   "kind": "sfx",
+   "name": "gavel",
+   "about": "judge gavel: court, law",
+   "group": "World",
+   "seconds": 1.07,
+   "hash": "c858a683d2"
+  },
+  {
+   "kind": "sfx",
+   "name": "whistle",
+   "about": "referee whistle",
+   "group": "World",
+   "seconds": 0.7,
+   "hash": "a880ba3501"
+  },
+  {
+   "kind": "sfx",
+   "name": "crowd",
+   "about": "crowd murmur swelling, 2.5 s",
+   "group": "World",
+   "seconds": 3.14,
+   "hash": "18acf5cb82"
+  }
+ ]
+}
