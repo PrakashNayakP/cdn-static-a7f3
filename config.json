@@ -50,6 +50,9 @@
       "removeBackground":  { "adsToWatch": 1, "count": 3 },
       "transparentExport": { "adsToWatch": 2, "count": 3 }
     },
+    "video": {
+      "graphics": { "enabled": true, "adsToWatch": 1 }
+    },
     "unlockPremium": {
       "template": true,
       "sticker": true,
