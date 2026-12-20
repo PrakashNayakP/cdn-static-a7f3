@@ -7,6 +7,8 @@
  *   node sync.js            upsert (add / update; never deletes)
  *   node sync.js --prune    also remove Firestore entries whose files/categories
  *                           no longer exist here (full reconcile)
+ *   --only designs          write the designs list and nothing else (no config,
+ *                           no files: publish those first with r2-staging.js)
  *   --env staging           target the staging project instead of production
  *   --dry-run               write NOTHING: no Firestore, no R2 upload. Converts
  *                           and reports only. Use this to check a change.
@@ -35,6 +37,12 @@ const CONFIG = {
 
 const PRUNE = process.argv.includes("--prune");
 const DRY_RUN = process.argv.includes("--dry-run");
+const onlyFlag = process.argv.indexOf("--only");
+const ONLY = onlyFlag === -1 ? null : process.argv[onlyFlag + 1];
+if (onlyFlag !== -1 && ONLY !== "designs") {
+  console.error('✗ --only supports "designs".');
+  process.exit(1);
+}
 const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp"];
 
 if (CONFIG.githubUser === "YOUR_GITHUB_USERNAME") {
@@ -227,6 +235,8 @@ async function syncDesigns() {
   for (const cat of catalog.designs || []) {
     const items = (cat.items || [])
       .filter((it) =>
+        // `stagingOnly` items wait for an app update that understands them.
+        (ENV_NAME !== "prod" || !it.stagingOnly) &&
         fs.existsSync(path.join("designs", cat.id, `${it.id}.json`))
       )
       .map((it) => ({
@@ -304,6 +314,12 @@ async function syncAppConfig() {
     `Syncing to gh/${CONFIG.githubUser}/${CONFIG.githubRepo}@${CONFIG.branch}` +
       (PRUNE ? "  (prune ON)" : "")
   );
+  if (ONLY === "designs") {
+    if (DRY_RUN) console.log("  DRY RUN — nothing written");
+    else await syncDesigns();
+    console.log("✓ Designs only.");
+    process.exit(0);
+  }
   if (DRY_RUN) {
     console.log("  DRY RUN — Firestore catalog/config writes skipped");
   } else {

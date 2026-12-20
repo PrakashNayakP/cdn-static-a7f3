@@ -1237,6 +1237,20 @@
       "order": 1,
       "items": [
         {
+          "id": "shop-offer",
+          "name": "Shop Offer",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "sale offer discount shop business festival 50% ರಿಯಾಯಿತಿ ಮಾರಾಟ ಅಂಗಡಿ"
+        },
+        {
+          "id": "grand-opening",
+          "name": "Grand Opening",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "opening shop inauguration business shubharambha ಶುಭಾರಂಭ ಅಂಗಡಿ"
+        },
+        {
           "id": "shop-sale",
           "name": "Shop Sale",
           "premium": false,
@@ -1249,6 +1263,27 @@
       "name": "Festival",
       "order": 2,
       "items": [
+        {
+          "id": "new-year",
+          "name": "New Year 2027",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "new year 2027 wishes hosa varsha ಹೊಸ ವರ್ಷ ಶುಭಾಶಯ"
+        },
+        {
+          "id": "sankranti",
+          "name": "Makara Sankranti",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "sankranti pongal kite sugarcane ellu bella festival greeting ಮಕರ ಸಂಕ್ರಾಂತಿ ಎಳ್ಳು ಬೆಲ್ಲ"
+        },
+        {
+          "id": "ugadi",
+          "name": "Ugadi",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "ugadi yugadi new year bevu bella festival greeting ಯುಗಾದಿ ಬೇವು ಬೆಲ್ಲ"
+        },
         {
           "id": "diwali-01",
           "name": "Diwali Greeting",
@@ -1266,13 +1301,55 @@
           "name": "Ganesha Chaturthi Wishes",
           "premium": true,
           "tags": "ganesha chaturthi ganapati vinayaka mouse mushika festival greeting habba shubhashaya ಗಣೇಶ ಚತುರ್ಥಿ"
+        },
+        {
+          "id": "rajyotsava",
+          "name": "Kannada Rajyotsava",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "rajyotsava karnataka kannada november flag ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಕರ್ನಾಟಕ"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "order": 3,
+      "items": [
+        {
+          "id": "birthday",
+          "name": "Birthday",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "birthday wishes balloons huttuhabba ಹುಟ್ಟುಹಬ್ಬ ಶುಭಾಶಯ"
+        },
+        {
+          "id": "wedding",
+          "name": "Wedding Invitation",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "wedding marriage invitation maduve ಮದುವೆ ಆಮಂತ್ರಣ ಲಗ್ನ"
+        },
+        {
+          "id": "housewarming",
+          "name": "Housewarming",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "housewarming gruhapravesha new home invitation ಗೃಹಪ್ರವೇಶ ಮನೆ"
+        },
+        {
+          "id": "naming",
+          "name": "Naming Ceremony",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "naming ceremony baby namakarana cradle ನಾಮಕರಣ ಮಗು"
         }
       ]
     },
     {
       "id": "social",
       "name": "Social",
-      "order": 3,
+      "order": 4,
       "items": []
     }
   ]
