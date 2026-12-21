@@ -1289,6 +1289,7 @@
         "ganesha-chaturthi.png",
         "golden-teal-peacock-feather-glow.jpg",
         "jasmine-garland-brass-bells-parchment.jpg",
+        "new-year-midnight-clock.jpg",
         "ornate-red-and-gold-hanging-scroll.jpg",
         "raksha-bandhan.png",
         "saffron-shivaratri-trishul-poster-background.jpg",
@@ -1380,18 +1381,20 @@
       "name": "Invitation",
       "order": 2,
       "premium": [
+        "burgundy-envelope-and-seal.jpg",
         "elegant-floral-gold-frame-invitation-template.jpg",
         "elegant-south-indian-festival-invitation-border.jpg",
+        "emerald-gold-filigree.jpg",
         "festive-indian-parasol-invitation-frame.jpg",
+        "ivory-arch-with-jasmine.jpg",
         "ivory-lotuses-on-indigo-velvet.jpg",
+        "lotus-pond-moonrise.jpg",
         "navy-and-gold-botanical-invitation-frame.jpg",
         "ornate-teal-arch-with-pink-lotuses.jpg",
+        "peacock-palace-window.jpg",
+        "royal-mantapa-door.jpg",
         "traditional-indian-wedding-kolam-poster.jpg",
         "watercolour-botanical-invitation-frame.jpg",
-        "ivory-arch-with-jasmine.jpg",
-        "emerald-gold-filigree.jpg",
-        "royal-mantapa-door.jpg",
-        "lotus-pond-moonrise.jpg",
         "white-marble-and-gold.jpg"
       ],
       "tags": {
@@ -1474,16 +1477,18 @@
       "name": "Traditional",
       "order": 3,
       "premium": [
+        "bidri-silver-on-black.jpg",
         "burgundy-scrapbook-lotus-poster.jpg",
         "crimson-lotus-and-rangoli-border.jpg",
+        "crimson-silk-and-zari.jpg",
         "ivory-lotuses-on-indigo-velvet.jpg",
         "kalamkari-elephant-on-parchment.jpg",
         "kalamkari-radha-krishna-crimson-border.jpg",
+        "mysuru-gold-painting-frame.jpg",
         "navy-blue-lotus-corner-artwork.jpg",
         "painterly-lotus-on-sage-green.jpg",
         "watercolour-krishna-radha-on-parchment.jpg",
-        "bidri-silver-on-black.jpg",
-        "crimson-silk-and-zari.jpg"
+        "yakshagana-crown.jpg"
       ],
       "tags": {
         "burgundy-scrapbook-lotus-poster.jpg": "burgundy scrapbook lotus poster traditional indian art heritage ethnic folk",
@@ -1563,6 +1568,7 @@
       "premium": [
         "blue-gingham-scrapbook-collage.jpg",
         "burgundy-scrapbook-lotus-poster.jpg",
+        "gold-frames-family-wall.jpg",
         "golden-bow-scrapbook-collage.jpg",
         "pastel-polaroid-scrapbook-collage.jpg",
         "romantic-red-heart-scrapbook-collage.jpg",
@@ -1709,8 +1715,9 @@
         "Uppi-Shivanna.jpg",
         "Yash-Kirataka.jpg",
         "darshan-background.jpg",
+        "golden-cliff-epic.jpg",
         "red-curtain-spotlight.jpg",
-        "golden-cliff-epic.jpg"
+        "theatre-light-board.jpg"
       ],
       "tags": {
         "Funny-Darshan.jpeg": "darshan challenging star funny meme cinema movie actor kannada film",
@@ -1794,7 +1801,9 @@
       "id": "birthday",
       "name": "Birthday",
       "order": 7,
-      "premium": [],
+      "premium": [
+        "royal-crown-birthday.jpg"
+      ],
       "tags": {
         "black-and-gold-balloons.jpg": "birthday black gold balloons gifts party men boss ಹುಟ್ಟುಹಬ್ಬ ಬಲೂನ್ ಕಪ್ಪು ಚಿನ್ನ ಶುಭಾಶಯ",
         "rainbow-and-teddy.jpg": "birthday kids baby first rainbow teddy cloud cake pastel ಮಗು ಹುಟ್ಟುಹಬ್ಬ ಮೊದಲ ಕಾಮನಬಿಲ್ಲು",
@@ -1827,7 +1836,9 @@
       "id": "business",
       "name": "Business",
       "order": 8,
-      "premium": [],
+      "premium": [
+        "jewellery-on-red-velvet.jpg"
+      ],
       "tags": {
         "big-sale-burst.jpg": "sale offer discount shop burst red yellow festival offer ರಿಯಾಯಿತಿ ಮಾರಾಟ ಆಫರ್ ಅಂಗಡಿ",
         "navy-and-gold-corporate.jpg": "business corporate office company navy gold visiting card opening ಕಂಪನಿ ವ್ಯಾಪಾರ ಕಚೇರಿ ಉದ್ಘಾಟನೆ",
@@ -1863,7 +1874,10 @@
       "id": "devotional",
       "name": "Devotional",
       "order": 9,
-      "premium": [],
+      "premium": [
+        "lakshmi-lotus-and-coins.jpg",
+        "shankha-chakra-blue.jpg"
+      ],
       "tags": {
         "kailasa-and-trishula.jpg": "shiva mahadeva kailasa trishul damaru shivaratri himalaya moon ಶಿವ ಮಹಾದೇವ ಕೈಲಾಸ ತ್ರಿಶೂಲ ಡಮರು ಶಿವರಾತ್ರಿ",
         "anjaneya-saffron-dawn.jpg": "hanuman anjaneya jayanti saffron gada flag sunrise bajrangbali ಆಂಜನೇಯ ಹನುಮ ಜಯಂತಿ ಗದೆ ಕೇಸರಿ ಧ್ವಜ",
