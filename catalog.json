@@ -1303,7 +1303,19 @@
         "ornate-red-and-gold-hanging-scroll.jpg": "ornate red and gold hanging scroll festival habba greeting devotional celebration",
         "raksha-bandhan.png": "raksha bandhan festival habba greeting devotional celebration",
         "saffron-shivaratri-trishul-poster-background.jpg": "saffron shivaratri trishul poster background festival habba greeting devotional celebration",
-        "jasmine-garland-brass-bells-parchment.jpg": "jasmine garland brass bells parchment om mandala diya lamp mango leaves festival habba greeting devotional celebration"
+        "jasmine-garland-brass-bells-parchment.jpg": "jasmine garland brass bells parchment om mandala diya lamp mango leaves festival habba greeting devotional celebration",
+        "golden-mango-toran.jpg": "ugadi toran mango leaves marigold kalasha pooja festival gold ಯುಗಾದಿ ತೋರಣ ಹಬ್ಬ ಪೂಜೆ",
+        "deepavali-diya-night.jpg": "deepavali diwali diya lamp lantern night festival of lights ದೀಪಾವಳಿ ದೀಪ ಹಣತೆ ಆಕಾಶ ಬುಟ್ಟಿ",
+        "marigold-curtain.jpg": "marigold garland curtain lamp pooja wedding haldi festival maroon ಚೆಂಡು ಹೂವು ಹಾರ ದೀಪ ಪೂಜೆ",
+        "sankranti-kite-sunset.jpg": "sankranti kite sugarcane sunset pongal harvest festival ಸಂಕ್ರಾಂತಿ ಗಾಳಿಪಟ ಕಬ್ಬು",
+        "holi-powder-burst.jpg": "holi colour powder gulal splash festival white ಹೋಳಿ ಬಣ್ಣ ಓಕುಳಿ",
+        "mysuru-dasara-night.jpg": "dasara dussehra mysuru palace elephant jamboo savari fireworks nadahabba ದಸರಾ ಮೈಸೂರು ಅರಮನೆ ಆನೆ ಅಂಬಾರಿ",
+        "hibiscus-and-durva.jpg": "ganesha chaturthi hibiscus durva grass flower festival ಗಣೇಶ ಚತುರ್ಥಿ ದಾಸವಾಳ ಗರಿಕೆ",
+        "krishna-feather-and-flute.jpg": "krishna janmashtami peacock feather flute butter pot teal ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿ ನವಿಲುಗರಿ ಕೊಳಲು",
+        "eid-moon-and-lanterns.jpg": "eid ramzan ramadan moon lantern mosque bakrid ಈದ್ ರಂಜಾನ್ ಬಕ್ರೀದ್ ಚಂದ್ರ",
+        "christmas-pine-and-baubles.jpg": "christmas xmas pine tree snow gift bauble ಕ್ರಿಸ್‌ಮಸ್ ಕೊಡುಗೆ",
+        "temple-hall-of-bells.jpg": "temple devasthana bells pillar lamp pooja navaratri jatre ದೇವಸ್ಥಾನ ಗಂಟೆ ದೀಪ ನವರಾತ್ರಿ ಜಾತ್ರೆ",
+        "karnataka-red-and-yellow.jpg": "karnataka kannada rajyotsava flag red yellow temple november ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಕರ್ನಾಟಕ ಬಾವುಟ"
       },
       "desc": {
         "antique-ganesha-floral-parchment-poster.jpg": "Antique ganesha floral parchment poster",
@@ -1315,8 +1327,34 @@
         "ornate-red-and-gold-hanging-scroll.jpg": "Ornate red and gold hanging scroll",
         "raksha-bandhan.png": "Raksha bandhan",
         "saffron-shivaratri-trishul-poster-background.jpg": "Saffron shivaratri trishul poster background",
-        "jasmine-garland-brass-bells-parchment.jpg": "Jasmine garland and brass bells on parchment"
-      }
+        "jasmine-garland-brass-bells-parchment.jpg": "Jasmine garland and brass bells on parchment",
+        "golden-mango-toran.jpg": "Golden mango toran",
+        "deepavali-diya-night.jpg": "Deepavali diya night",
+        "marigold-curtain.jpg": "Marigold curtain",
+        "sankranti-kite-sunset.jpg": "Sankranti kite sunset",
+        "holi-powder-burst.jpg": "Holi powder burst",
+        "mysuru-dasara-night.jpg": "Mysuru Dasara night",
+        "hibiscus-and-durva.jpg": "Hibiscus and durva",
+        "krishna-feather-and-flute.jpg": "Krishna's feather and flute",
+        "eid-moon-and-lanterns.jpg": "Eid moon and lanterns",
+        "christmas-pine-and-baubles.jpg": "Christmas pine and baubles",
+        "temple-hall-of-bells.jpg": "Temple hall of bells",
+        "karnataka-red-and-yellow.jpg": "Karnataka red and yellow"
+      },
+      "stagingOnly": [
+        "golden-mango-toran.jpg",
+        "deepavali-diya-night.jpg",
+        "marigold-curtain.jpg",
+        "sankranti-kite-sunset.jpg",
+        "holi-powder-burst.jpg",
+        "mysuru-dasara-night.jpg",
+        "hibiscus-and-durva.jpg",
+        "krishna-feather-and-flute.jpg",
+        "eid-moon-and-lanterns.jpg",
+        "christmas-pine-and-baubles.jpg",
+        "temple-hall-of-bells.jpg",
+        "karnataka-red-and-yellow.jpg"
+      ]
     },
     {
       "id": "invitation",
@@ -1342,7 +1380,17 @@
         "ornate-teal-arch-with-pink-lotuses.jpg": "ornate teal arch with pink lotuses invitation card wedding function ceremony border frame",
         "pastel-om-lotus-invitation-card.jpg": "pastel om lotus invitation card invitation card wedding function ceremony border frame",
         "traditional-indian-wedding-kolam-poster.jpg": "traditional indian wedding kolam poster invitation card wedding function ceremony border frame",
-        "watercolour-botanical-invitation-frame.jpg": "watercolour botanical invitation frame invitation card wedding function ceremony border frame"
+        "watercolour-botanical-invitation-frame.jpg": "watercolour botanical invitation frame invitation card wedding function ceremony border frame",
+        "ivory-arch-with-jasmine.jpg": "wedding invitation ivory gold arch jasmine mallige lotus ಮದುವೆ ಆಮಂತ್ರಣ ಮಲ್ಲಿಗೆ ಕಮಲ",
+        "emerald-gold-filigree.jpg": "invitation emerald green gold mandala wedding reception royal ಆಮಂತ್ರಣ ಮದುವೆ ಆರತಕ್ಷತೆ",
+        "blush-roses-gold-frame.jpg": "invitation rose floral gold frame engagement save the date pink ಆಮಂತ್ರಣ ಗುಲಾಬಿ ನಿಶ್ಚಿತಾರ್ಥ",
+        "royal-mantapa-door.jpg": "wedding mantapa banana tree toran kalasha maroon invitation maduve ಮದುವೆ ಮಂಟಪ ಬಾಳೆ ಕಳಶ ಆಮಂತ್ರಣ",
+        "eucalyptus-and-gold.jpg": "invitation green leaf eucalyptus gold frame minimal wedding ಆಮಂತ್ರಣ ಹಸಿರು ಎಲೆ",
+        "starry-navy-and-gold.jpg": "invitation night sky stars moon navy gold reception save the date ಆರತಕ್ಷತೆ ನಕ್ಷತ್ರ ಚಂದ್ರ ರಾತ್ರಿ",
+        "baby-moon-and-clouds.jpg": "baby naming ceremony namakarana cradle birthday teddy moon cloud pastel ನಾಮಕರಣ ಮಗು ತೊಟ್ಟಿಲು",
+        "lotus-pond-moonrise.jpg": "lotus pond moon teal invitation satyanarayana pooja kamala ಕಮಲ ಕೊಳ ಪೂಜೆ ಆಮಂತ್ರಣ",
+        "terracotta-kolam-threshold.jpg": "housewarming gruhapravesha kolam rangoli kalasha terracotta home pooja ಗೃಹಪ್ರವೇಶ ರಂಗೋಲಿ ಕಳಶ ಮನೆ",
+        "white-marble-and-gold.jpg": "marble white gold frame invitation business elegant opening ಆಮಂತ್ರಣ ಶುಭಾರಂಭ"
       },
       "desc": {
         "dreamy-lotus-parchment-stationery-background.jpg": "Dreamy lotus parchment stationery background",
@@ -1354,8 +1402,30 @@
         "ornate-teal-arch-with-pink-lotuses.jpg": "Ornate teal arch with pink lotuses",
         "pastel-om-lotus-invitation-card.jpg": "Pastel om lotus invitation card",
         "traditional-indian-wedding-kolam-poster.jpg": "Traditional indian wedding kolam poster",
-        "watercolour-botanical-invitation-frame.jpg": "Watercolour botanical invitation frame"
-      }
+        "watercolour-botanical-invitation-frame.jpg": "Watercolour botanical invitation frame",
+        "ivory-arch-with-jasmine.jpg": "Ivory arch with jasmine",
+        "emerald-gold-filigree.jpg": "Emerald gold filigree",
+        "blush-roses-gold-frame.jpg": "Blush roses gold frame",
+        "royal-mantapa-door.jpg": "Royal mantapa door",
+        "eucalyptus-and-gold.jpg": "Eucalyptus and gold",
+        "starry-navy-and-gold.jpg": "Starry navy and gold",
+        "baby-moon-and-clouds.jpg": "Baby moon and clouds",
+        "lotus-pond-moonrise.jpg": "Lotus pond moonrise",
+        "terracotta-kolam-threshold.jpg": "Terracotta kolam threshold",
+        "white-marble-and-gold.jpg": "White marble and gold"
+      },
+      "stagingOnly": [
+        "ivory-arch-with-jasmine.jpg",
+        "emerald-gold-filigree.jpg",
+        "blush-roses-gold-frame.jpg",
+        "royal-mantapa-door.jpg",
+        "eucalyptus-and-gold.jpg",
+        "starry-navy-and-gold.jpg",
+        "baby-moon-and-clouds.jpg",
+        "lotus-pond-moonrise.jpg",
+        "terracotta-kolam-threshold.jpg",
+        "white-marble-and-gold.jpg"
+      ]
     },
     {
       "id": "traditional",
@@ -1382,7 +1452,15 @@
         "navy-blue-lotus-corner-artwork.jpg": "navy blue lotus corner artwork traditional indian art heritage ethnic folk",
         "painterly-lotus-on-sage-green.jpg": "painterly lotus on sage green traditional indian art heritage ethnic folk",
         "peacock-feathers-on-dark-marble.jpg": "peacock feathers on dark marble traditional indian art heritage ethnic folk",
-        "watercolour-krishna-radha-on-parchment.jpg": "watercolour krishna radha on parchment traditional indian art heritage ethnic folk"
+        "watercolour-krishna-radha-on-parchment.jpg": "watercolour krishna radha on parchment traditional indian art heritage ethnic folk",
+        "kasuti-on-indigo.jpg": "kasuti embroidery dharwad handloom indigo karnataka folk stitch ಕಸೂತಿ ಕೈಮಗ್ಗ ಜಾನಪದ",
+        "folk-dance-on-mud-wall.jpg": "warli tribal folk art village dance terracotta mud wall ಜಾನಪದ ಹಳ್ಳಿ ಕಲೆ ಕುಣಿತ",
+        "bidri-silver-on-black.jpg": "bidriware bidar silver inlay black metal royal karnataka craft ಬಿದರಿ ಬೆಳ್ಳಿ ಕರಕುಶಲ",
+        "crimson-silk-and-zari.jpg": "mysore silk saree ilkal zari border gold crimson traditional ರೇಷ್ಮೆ ಸೀರೆ ಜರಿ ಮೈಸೂರು ಇಳಕಲ್",
+        "kolam-on-red-oxide-floor.jpg": "kolam rangoli red oxide floor malnad house morning diya ರಂಗೋಲಿ ಮನೆ ಅಂಗಳ ದೀಪ",
+        "hampi-chariot-at-dusk.jpg": "hampi stone chariot vijayanagara heritage sunset karnataka history ಹಂಪಿ ಕಲ್ಲಿನ ರಥ ವಿಜಯನಗರ",
+        "banana-leaf-and-flowers.jpg": "banana leaf flower garland diya brass plate pooja south indian ಬಾಳೆ ಎಲೆ ಹೂವು ಹಾರ ಪೂಜೆ",
+        "malnad-misty-hills.jpg": "malnad western ghats coorg chikmagalur coffee mist hills nature morning ಮಲೆನಾಡು ಪಶ್ಚಿಮ ಘಟ್ಟ ಕಾಫಿ ಬೆಟ್ಟ"
       },
       "desc": {
         "burgundy-scrapbook-lotus-poster.jpg": "Burgundy scrapbook lotus poster",
@@ -1395,8 +1473,26 @@
         "navy-blue-lotus-corner-artwork.jpg": "Navy blue lotus corner artwork",
         "painterly-lotus-on-sage-green.jpg": "Painterly lotus on sage green",
         "peacock-feathers-on-dark-marble.jpg": "Peacock feathers on dark marble",
-        "watercolour-krishna-radha-on-parchment.jpg": "Watercolour krishna radha on parchment"
-      }
+        "watercolour-krishna-radha-on-parchment.jpg": "Watercolour krishna radha on parchment",
+        "kasuti-on-indigo.jpg": "Kasuti on indigo handloom",
+        "folk-dance-on-mud-wall.jpg": "Folk dance on mud wall",
+        "bidri-silver-on-black.jpg": "Bidri silver on black",
+        "crimson-silk-and-zari.jpg": "Crimson silk and zari",
+        "kolam-on-red-oxide-floor.jpg": "Kolam on red oxide floor",
+        "hampi-chariot-at-dusk.jpg": "Hampi chariot at dusk",
+        "banana-leaf-and-flowers.jpg": "Banana leaf and flowers",
+        "malnad-misty-hills.jpg": "Malnad misty hills"
+      },
+      "stagingOnly": [
+        "kasuti-on-indigo.jpg",
+        "folk-dance-on-mud-wall.jpg",
+        "bidri-silver-on-black.jpg",
+        "crimson-silk-and-zari.jpg",
+        "kolam-on-red-oxide-floor.jpg",
+        "hampi-chariot-at-dusk.jpg",
+        "banana-leaf-and-flowers.jpg",
+        "malnad-misty-hills.jpg"
+      ]
     },
     {
       "id": "collage",
@@ -1422,7 +1518,14 @@
         "sage-torn-paper-floral-photo-collage.jpg": "sage torn paper floral photo collage collage scrapbook photo frame memories",
         "sunflower-scrapbook-photo-template.jpg": "sunflower scrapbook photo template collage scrapbook photo frame memories",
         "vintage-lotus-music-player.jpg": "vintage lotus music player collage scrapbook photo frame memories",
-        "vintage-pink-ribbon-scrapbook-collage.jpg": "vintage pink ribbon scrapbook collage collage scrapbook photo frame memories"
+        "vintage-pink-ribbon-scrapbook-collage.jpg": "vintage pink ribbon scrapbook collage collage scrapbook photo frame memories",
+        "kraft-photos-on-twine.jpg": "collage three photos polaroid kraft twine clips memories ಫೋಟೋ ಕೊಲಾಜ್ ನೆನಪು",
+        "black-film-strips.jpg": "collage film strip negative photos black camera reel ಫಿಲ್ಮ್ ಫೋಟೋ ಕೊಲಾಜ್",
+        "sage-torn-paper-duo.jpg": "collage two photos torn paper sage green leaves flowers couple ಜೋಡಿ ಫೋಟೋ ಕೊಲಾಜ್",
+        "pink-gingham-and-bow.jpg": "collage pink gingham bow hearts girl birthday love photos ಗುಲಾಬಿ ಹುಟ್ಟುಹಬ್ಬ ಫೋಟೋ",
+        "denim-pocket-scrapbook.jpg": "collage denim jeans pocket patches friends college photos ಗೆಳೆಯರು ಕಾಲೇಜು ಫೋಟೋ",
+        "travel-map-and-stamps.jpg": "collage travel trip map stamps postcard vacation photos ಪ್ರವಾಸ ಫೋಟೋ ಕೊಲಾಜ್",
+        "corkboard-memories.jpg": "collage corkboard pins sticky notes five photos memories friends family ನೆನಪು ಫೋಟೋ ಕೊಲಾಜ್"
       },
       "desc": {
         "blue-gingham-scrapbook-collage.jpg": "Blue gingham scrapbook collage",
@@ -1434,8 +1537,24 @@
         "sage-torn-paper-floral-photo-collage.jpg": "Sage torn paper floral photo collage",
         "sunflower-scrapbook-photo-template.jpg": "Sunflower scrapbook photo template",
         "vintage-lotus-music-player.jpg": "Vintage lotus music player",
-        "vintage-pink-ribbon-scrapbook-collage.jpg": "Vintage pink ribbon scrapbook collage"
-      }
+        "vintage-pink-ribbon-scrapbook-collage.jpg": "Vintage pink ribbon scrapbook collage",
+        "kraft-photos-on-twine.jpg": "Kraft photos on twine",
+        "black-film-strips.jpg": "Black film strips",
+        "sage-torn-paper-duo.jpg": "Sage torn paper duo",
+        "pink-gingham-and-bow.jpg": "Pink gingham and bow",
+        "denim-pocket-scrapbook.jpg": "Denim pocket scrapbook",
+        "travel-map-and-stamps.jpg": "Travel map and stamps",
+        "corkboard-memories.jpg": "Corkboard memories"
+      },
+      "stagingOnly": [
+        "kraft-photos-on-twine.jpg",
+        "black-film-strips.jpg",
+        "sage-torn-paper-duo.jpg",
+        "pink-gingham-and-bow.jpg",
+        "denim-pocket-scrapbook.jpg",
+        "travel-map-and-stamps.jpg",
+        "corkboard-memories.jpg"
+      ]
     },
     {
       "id": "paper",
@@ -1448,13 +1567,36 @@
       "tags": {
         "vintage-scrapbook-collage-with-blank-journal-space.jpg": "vintage scrapbook collage with blank journal space paper texture stationery plain background",
         "vintage-scrapbook-stationery-collage.jpg": "vintage scrapbook stationery collage paper texture stationery plain background",
-        "watercolor-heart-on-textured-paper.jpg": "watercolor heart on textured paper paper texture stationery plain background"
+        "watercolor-heart-on-textured-paper.jpg": "watercolor heart on textured paper paper texture stationery plain background",
+        "royal-letter-with-seal.jpg": "old paper parchment letter burnt edge wax seal vintage king ಹಳೆಯ ಪತ್ರ ಓಲೆ ಮುದ್ರೆ",
+        "ruled-notebook-and-pencil.jpg": "paper notebook ruled lines pencil school notes study ನೋಟ್‌ಬುಕ್ ಶಾಲೆ ಪೆನ್ಸಿಲ್ ಪುಟ",
+        "crumpled-white-paper.jpg": "paper crumpled white plain texture background minimal ಬಿಳಿ ಕಾಗದ ಖಾಲಿ",
+        "kraft-and-pressed-leaves.jpg": "paper kraft brown dried leaves pressed flower rustic quote ಕಂದು ಕಾಗದ ಎಲೆ ಕವನ",
+        "handmade-petal-paper.jpg": "paper handmade petals flower natural texture invitation letter ಹೂವಿನ ದಳ ಕೈಕಾಗದ",
+        "blue-watercolour-wash.jpg": "paper watercolour blue wash paint art quote calm ಜಲವರ್ಣ ನೀಲಿ ಬಣ್ಣ ಕವನ",
+        "coffee-journal-page.jpg": "paper grid journal coffee stain cup beans morning quote cafe ಕಾಫಿ ಡೈರಿ ಪುಟ ಬೆಳಗ್ಗೆ"
       },
       "desc": {
         "vintage-scrapbook-collage-with-blank-journal-space.jpg": "Vintage scrapbook collage with blank journal space",
         "vintage-scrapbook-stationery-collage.jpg": "Vintage scrapbook stationery collage",
-        "watercolor-heart-on-textured-paper.jpg": "Watercolor heart on textured paper"
-      }
+        "watercolor-heart-on-textured-paper.jpg": "Watercolor heart on textured paper",
+        "royal-letter-with-seal.jpg": "Royal letter with seal",
+        "ruled-notebook-and-pencil.jpg": "Ruled notebook and pencil",
+        "crumpled-white-paper.jpg": "Crumpled white paper",
+        "kraft-and-pressed-leaves.jpg": "Kraft and pressed leaves",
+        "handmade-petal-paper.jpg": "Handmade petal paper",
+        "blue-watercolour-wash.jpg": "Blue watercolour wash",
+        "coffee-journal-page.jpg": "Coffee journal page"
+      },
+      "stagingOnly": [
+        "royal-letter-with-seal.jpg",
+        "ruled-notebook-and-pencil.jpg",
+        "crumpled-white-paper.jpg",
+        "kraft-and-pressed-leaves.jpg",
+        "handmade-petal-paper.jpg",
+        "blue-watercolour-wash.jpg",
+        "coffee-journal-page.jpg"
+      ]
     },
     {
       "id": "cinema",
@@ -1495,7 +1637,13 @@
         "Uppi-1.jpg": "upendra uppi real star actor cinema movie actor kannada film",
         "Uppi-Shivanna.jpg": "upendra uppi shivarajkumar shivanna hat trick cinema movie actor kannada film",
         "Yash-Kirataka.jpg": "yash rocking star kirataka kgf cinema movie actor kannada film",
-        "darshan-background.jpg": "darshan challenging star backdrop cinema movie actor kannada film"
+        "darshan-background.jpg": "darshan challenging star backdrop cinema movie actor kannada film",
+        "red-curtain-spotlight.jpg": "cinema theatre stage curtain spotlight drama award show ರಂಗಮಂದಿರ ನಾಟಕ ಸಿನಿಮಾ ವೇದಿಕೆ",
+        "fire-and-embers.jpg": "cinema mass action poster fire embers smoke dark birthday hero ಮಾಸ್ ಬೆಂಕಿ ಸಿನಿಮಾ ಪೋಸ್ಟರ್",
+        "reel-clapper-and-tickets.jpg": "cinema film reel clapper ticket movie night short film retro ಸಿನಿಮಾ ರೀಲ್ ಟಿಕೆಟ್ ಚಿತ್ರ",
+        "neon-city-rain.jpg": "cinema city night rain neon thriller love bengaluru bokeh ನಗರ ಮಳೆ ರಾತ್ರಿ ಬೆಂಗಳೂರು ಸಿನಿಮಾ",
+        "golden-cliff-epic.jpg": "cinema epic war king flag cliff sun rays historic birthday hero ವೀರ ರಾಜ ಯುದ್ಧ ಸಿನಿಮಾ ಪೋಸ್ಟರ್",
+        "retro-talkies-sunburst.jpg": "cinema retro vintage 70s old poster talkies sunburst circle photo ಹಳೆಯ ಸಿನಿಮಾ ಪೋಸ್ಟರ್ ಟಾಕೀಸ್"
       },
       "desc": {
         "Funny-Darshan.jpeg": "Darshan, funny",
@@ -1516,8 +1664,22 @@
         "Uppi-1.jpg": "Upendra",
         "Uppi-Shivanna.jpg": "Upendra with Shivanna",
         "Yash-Kirataka.jpg": "Yash — Kirataka",
-        "darshan-background.jpg": "Darshan backdrop"
-      }
+        "darshan-background.jpg": "Darshan backdrop",
+        "red-curtain-spotlight.jpg": "Red curtain spotlight",
+        "fire-and-embers.jpg": "Fire and embers",
+        "reel-clapper-and-tickets.jpg": "Reel, clapper and tickets",
+        "neon-city-rain.jpg": "Neon city rain",
+        "golden-cliff-epic.jpg": "Golden cliff epic",
+        "retro-talkies-sunburst.jpg": "Retro talkies sunburst"
+      },
+      "stagingOnly": [
+        "red-curtain-spotlight.jpg",
+        "fire-and-embers.jpg",
+        "reel-clapper-and-tickets.jpg",
+        "neon-city-rain.jpg",
+        "golden-cliff-epic.jpg",
+        "retro-talkies-sunburst.jpg"
+      ]
     }
   ],
   "designs": [

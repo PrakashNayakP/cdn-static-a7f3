@@ -7,7 +7,7 @@
  *   node sync.js            upsert (add / update; never deletes)
  *   node sync.js --prune    also remove Firestore entries whose files/categories
  *                           no longer exist here (full reconcile)
- *   --only designs          write the designs list (or: stickers) and nothing else (no config,
+ *   --only designs          write the designs list (or: stickers, templates) and nothing else (no config,
  *                           no files: publish those first with r2-staging.js)
  *   --env staging           target the staging project instead of production
  *   --dry-run               write NOTHING: no Firestore, no R2 upload. Converts
@@ -39,8 +39,8 @@ const PRUNE = process.argv.includes("--prune");
 const DRY_RUN = process.argv.includes("--dry-run");
 const onlyFlag = process.argv.indexOf("--only");
 const ONLY = onlyFlag === -1 ? null : process.argv[onlyFlag + 1];
-if (onlyFlag !== -1 && !["designs", "stickers"].includes(ONLY)) {
-  console.error('✗ --only supports "designs" and "stickers".');
+if (onlyFlag !== -1 && !["designs", "stickers", "templates"].includes(ONLY)) {
+  console.error('✗ --only supports "designs", "stickers" and "templates".');
   process.exit(1);
 }
 const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp"];
@@ -198,9 +198,11 @@ async function syncTemplates() {
   const docs = {};
 
   for (const cat of catalog.templates || []) {
-    const imageUrls = listImages(path.join("templates", cat.id)).map((f) =>
-      cdnUrl(path.join("templates", cat.id, f))
-    );
+    // `stagingOnly` files stay out of production until they are taken off that list.
+    const held = new Set(ENV_NAME === "prod" ? cat.stagingOnly || [] : []);
+    const imageUrls = listImages(path.join("templates", cat.id))
+      .filter((f) => !held.has(f))
+      .map((f) => cdnUrl(path.join("templates", cat.id, f)));
 
     // Skip empty categories so the app doesn't show a blank tab.
     if (imageUrls.length === 0) continue;
@@ -318,7 +320,7 @@ async function syncAppConfig() {
   );
   if (ONLY) {
     if (DRY_RUN) console.log("  DRY RUN — nothing written");
-    else await (ONLY === "designs" ? syncDesigns() : syncStickers());
+    else await { designs: syncDesigns, stickers: syncStickers, templates: syncTemplates }[ONLY]();
     console.log(`✓ Only ${ONLY}.`);
     process.exit(0);
   }
