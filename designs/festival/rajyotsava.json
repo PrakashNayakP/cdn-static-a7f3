@@ -10,7 +10,7 @@
  "canvasHeight": 1350,
  "textLayers": [
   {
-   "id": "1797800000300",
+   "id": "1797800003700",
    "text": "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ",
    "offsetX": 0.0,
    "offsetY": 355.0,
@@ -28,7 +28,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000301",
+   "id": "1797800003701",
    "text": "ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
    "offsetX": 0.0,
    "offsetY": 487.0,
@@ -46,7 +46,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000302",
+   "id": "1797800003702",
    "text": "ನವೆಂಬರ್ 1",
    "offsetX": 0.0,
    "offsetY": -495.0,
@@ -64,7 +64,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000303",
+   "id": "1797800003703",
    "text": "ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ",
    "offsetX": 0.0,
    "offsetY": 597.0,
@@ -84,7 +84,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000350",
+   "id": "1797800003750",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/rajyotsava_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/rajyotsava_photo.png",
    "offsetX": 0.0,
@@ -95,9 +95,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000370",
+   "id": "1797800003770",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000350",
+   "hintFor": "1797800003750",
    "offsetX": 0.0,
    "offsetY": 41.0,
    "size": 236,

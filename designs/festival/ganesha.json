@@ -1,0 +1,79 @@
+{
+ "version": 1,
+ "name": "Ganesha Chaturthi",
+ "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/ganesha_bg.jpg",
+ "ratio": "ORIGINAL",
+ "bgColor": -16777216,
+ "solidCanvas": false,
+ "updatedAt": 0,
+ "canvasWidth": 1080,
+ "canvasHeight": 1350,
+ "textLayers": [
+  {
+   "id": "1797800003400",
+   "text": "ಗಣೇಶ ಚತುರ್ಥಿ",
+   "offsetX": 0.0,
+   "offsetY": 375.0,
+   "fontSize": 47.333333333333336,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -7859,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "NONE",
+   "strokeColor": -10876406,
+   "strokeWidth": 10,
+   "font": "BALOO"
+  },
+  {
+   "id": "1797800003401",
+   "text": "ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
+   "offsetX": 0.0,
+   "offsetY": 491.0,
+   "fontSize": 22.0,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -1,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "NONE",
+   "strokeColor": -16777216,
+   "strokeWidth": 0,
+   "font": "BALOO"
+  },
+  {
+   "id": "1797800003402",
+   "text": "ಶುಭ ಕೋರುವವರು: ನಿಮ್ಮ ಹೆಸರು",
+   "offsetX": 0.0,
+   "offsetY": 609.0,
+   "fontSize": 13.333333333333334,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -5704,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "NONE",
+   "strokeColor": -16777216,
+   "strokeWidth": 0,
+   "font": "NOTO"
+  }
+ ],
+ "stickers": [
+  {
+   "id": "1797800003440",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/ganesha_art1.png",
+   "offsetX": 0.0,
+   "offsetY": -95.0,
+   "size": 680,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  }
+ ]
+}

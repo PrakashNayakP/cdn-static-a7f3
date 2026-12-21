@@ -1,6 +1,6 @@
 {
  "version": 1,
- "name": "Wedding invitation",
+ "name": "Wedding Invitation",
  "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/wedding_bg.jpg",
  "ratio": "ORIGINAL",
  "bgColor": -16777216,
@@ -10,7 +10,7 @@
  "canvasHeight": 1920,
  "textLayers": [
   {
-   "id": "1797800000100",
+   "id": "1797800004100",
    "text": "॥ ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ॥",
    "offsetX": 0.0,
    "offsetY": 330.0,
@@ -28,7 +28,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000101",
+   "id": "1797800004101",
    "text": "ಮದುವೆಯ ಆಮಂತ್ರಣ",
    "offsetX": 0.0,
    "offsetY": 412.0,
@@ -46,7 +46,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000102",
+   "id": "1797800004102",
    "text": "ಅರ್ಜುನ್ & ಮೇಘನಾ",
    "offsetX": 0.0,
    "offsetY": 542.0,
@@ -64,7 +64,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000103",
+   "id": "1797800004103",
    "text": "14 ಫೆಬ್ರವರಿ 2027, ಭಾನುವಾರ",
    "offsetX": 0.0,
    "offsetY": 674.0,
@@ -82,7 +82,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000104",
+   "id": "1797800004104",
    "text": "ಮುಹೂರ್ತ: ಬೆಳಿಗ್ಗೆ 10:30",
    "offsetX": 0.0,
    "offsetY": 744.0,
@@ -100,7 +100,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000105",
+   "id": "1797800004105",
    "text": "ಶ್ರೀ ಲಕ್ಷ್ಮಿ ಕಲ್ಯಾಣ ಮಂಟಪ, ಮೈಸೂರು",
    "offsetX": 0.0,
    "offsetY": 814.0,
@@ -118,7 +118,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000106",
+   "id": "1797800004106",
    "text": "ತಮಗೆಲ್ಲರಿಗೂ ಆದರದ ಸ್ವಾಗತ",
    "offsetX": 0.0,
    "offsetY": 896.0,
@@ -138,7 +138,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000150",
+   "id": "1797800004150",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/wedding_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/wedding_photo.png",
    "offsetX": 0.0,
@@ -149,9 +149,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000170",
+   "id": "1797800004170",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000150",
+   "hintFor": "1797800004150",
    "offsetX": 0.0,
    "offsetY": 144.29999999999995,
    "size": 236,

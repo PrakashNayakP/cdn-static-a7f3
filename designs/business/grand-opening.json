@@ -1,6 +1,6 @@
 {
  "version": 1,
- "name": "Grand opening",
+ "name": "Grand Opening",
  "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/grand-opening_bg.jpg",
  "ratio": "ORIGINAL",
  "bgColor": -16777216,
@@ -10,7 +10,7 @@
  "canvasHeight": 1350,
  "textLayers": [
   {
-   "id": "1797800000600",
+   "id": "1797800000100",
    "text": "ಶುಭಾರಂಭ",
    "offsetX": 0.0,
    "offsetY": -393.0,
@@ -28,7 +28,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000601",
+   "id": "1797800000101",
    "text": "ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಹೃತ್ಪೂರ್ವಕ ಸ್ವಾಗತ",
    "offsetX": 0.0,
    "offsetY": -275.0,
@@ -46,7 +46,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000602",
+   "id": "1797800000102",
    "text": "ಶ್ರೀ ಗಣೇಶ ಸ್ಟೋರ್ಸ್",
    "offsetX": 0.0,
    "offsetY": 475.0,
@@ -64,7 +64,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000603",
+   "id": "1797800000103",
    "text": "25 ಜನವರಿ 2027, ಬೆಳಿಗ್ಗೆ 10:00",
    "offsetX": 0.0,
    "offsetY": 567.0,
@@ -82,7 +82,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000604",
+   "id": "1797800000104",
    "text": "ಜಯನಗರ 4ನೇ ಬ್ಲಾಕ್, ಬೆಂಗಳೂರು",
    "offsetX": 0.0,
    "offsetY": 629.0,
@@ -102,7 +102,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000650",
+   "id": "1797800000150",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/grand-opening_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/grand-opening_photo.png",
    "offsetX": 0.0,
@@ -113,9 +113,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000670",
+   "id": "1797800000170",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000650",
+   "hintFor": "1797800000150",
    "offsetX": 0.0,
    "offsetY": 170.0,
    "size": 236,

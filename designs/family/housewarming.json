@@ -10,7 +10,7 @@
  "canvasHeight": 1350,
  "textLayers": [
   {
-   "id": "1797800000700",
+   "id": "1797800004200",
    "text": "ಗೃಹಪ್ರವೇಶ",
    "offsetX": 0.0,
    "offsetY": -545.0,
@@ -28,7 +28,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000701",
+   "id": "1797800004201",
    "text": "ನಮ್ಮ ಹೊಸ ಮನೆಗೆ ಆತ್ಮೀಯ ಆಮಂತ್ರಣ",
    "offsetX": 0.0,
    "offsetY": -411.0,
@@ -46,7 +46,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000702",
+   "id": "1797800004202",
    "text": "7 ಫೆಬ್ರವರಿ 2027, ಭಾನುವಾರ  •  ಬೆಳಿಗ್ಗೆ 9:00",
    "offsetX": 0.0,
    "offsetY": 575.0,
@@ -64,7 +64,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000703",
+   "id": "1797800004203",
    "text": "ಶರ್ಮಾ ಕುಟುಂಬ, ವಿಜಯನಗರ, ಮೈಸೂರು",
    "offsetX": 0.0,
    "offsetY": 637.0,
@@ -84,7 +84,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000750",
+   "id": "1797800004250",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/housewarming_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/housewarming_photo.png",
    "offsetX": 0.0,
@@ -95,9 +95,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000770",
+   "id": "1797800004270",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000750",
+   "hintFor": "1797800004250",
    "offsetX": 0.0,
    "offsetY": 327.8,
    "size": 236,

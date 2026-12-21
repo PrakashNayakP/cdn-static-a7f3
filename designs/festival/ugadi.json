@@ -10,7 +10,7 @@
  "canvasHeight": 1350,
  "textLayers": [
   {
-   "id": "1797800000200",
+   "id": "1797800002500",
    "text": "ಯುಗಾದಿ",
    "offsetX": 0.0,
    "offsetY": -255.0,
@@ -28,7 +28,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000201",
+   "id": "1797800002501",
    "text": "ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
    "offsetX": 0.0,
    "offsetY": -103.0,
@@ -46,7 +46,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000202",
+   "id": "1797800002502",
    "text": "ಬೇವು ಬೆಲ್ಲದಂತೆ ಸಿಹಿ ಕಹಿಗಳನ್ನು\nಸಮನಾಗಿ ಸ್ವೀಕರಿಸೋಣ",
    "offsetX": 0.0,
    "offsetY": 17.0,
@@ -64,7 +64,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000203",
+   "id": "1797800002503",
    "text": "ಶುಭ ಕೋರುವವರು: ನಿಮ್ಮ ಹೆಸರು",
    "offsetX": 0.0,
    "offsetY": 627.0,
@@ -84,7 +84,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000250",
+   "id": "1797800002550",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/ugadi_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/ugadi_photo.png",
    "offsetX": 200.0,
@@ -95,9 +95,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000270",
+   "id": "1797800002570",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000250",
+   "hintFor": "1797800002550",
    "offsetX": 200.0,
    "offsetY": 462.0,
    "size": 203.8181818181818,

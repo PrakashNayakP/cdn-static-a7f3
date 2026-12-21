@@ -10,7 +10,7 @@
  "canvasHeight": 1350,
  "textLayers": [
   {
-   "id": "1797800000900",
+   "id": "1797800002000",
    "text": "2",
    "offsetX": -188.0,
    "offsetY": -239.0,
@@ -28,7 +28,7 @@
    "font": "POPPINS_BOLD"
   },
   {
-   "id": "1797800000901",
+   "id": "1797800002001",
    "text": "2",
    "offsetX": -188.0,
    "offsetY": 125.0,
@@ -46,7 +46,7 @@
    "font": "POPPINS_BOLD"
   },
   {
-   "id": "1797800000902",
+   "id": "1797800002002",
    "text": "7",
    "offsetX": 188.0,
    "offsetY": 125.0,
@@ -64,7 +64,7 @@
    "font": "POPPINS_BOLD"
   },
   {
-   "id": "1797800000903",
+   "id": "1797800002003",
    "text": "ಹೊಸ ವರ್ಷದ",
    "offsetX": 0.0,
    "offsetY": 385.0,
@@ -82,7 +82,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000904",
+   "id": "1797800002004",
    "text": "ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
    "offsetX": 0.0,
    "offsetY": 505.0,
@@ -100,7 +100,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000905",
+   "id": "1797800002005",
    "text": "ಶುಭ ಕೋರುವವರು: ನಿಮ್ಮ ಹೆಸರು",
    "offsetX": 0.0,
    "offsetY": 611.0,
@@ -120,7 +120,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000950",
+   "id": "1797800002050",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/new-year_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/new-year_photo.png",
    "offsetX": 188.0,
@@ -131,9 +131,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000970",
+   "id": "1797800002070",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000950",
+   "hintFor": "1797800002050",
    "offsetX": 188.0,
    "offsetY": -111.0,
    "size": 166.27272727272728,

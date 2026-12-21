@@ -1,0 +1,91 @@
+{
+ "version": 1,
+ "name": "Eid Mubarak",
+ "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/eid_bg.jpg",
+ "ratio": "ORIGINAL",
+ "bgColor": -16777216,
+ "solidCanvas": false,
+ "updatedAt": 0,
+ "canvasWidth": 1080,
+ "canvasHeight": 1350,
+ "textLayers": [
+  {
+   "id": "1797800002900",
+   "text": "ಈದ್ ಮುಬಾರಕ್",
+   "offsetX": 0.0,
+   "offsetY": 455.0,
+   "fontSize": 48.0,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -10402,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "GOLD",
+   "strokeColor": -16777216,
+   "strokeWidth": 0,
+   "font": "BALOO"
+  },
+  {
+   "id": "1797800002901",
+   "text": "ಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು",
+   "offsetX": 0.0,
+   "offsetY": 561.0,
+   "fontSize": 20.666666666666668,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -1,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "NONE",
+   "strokeColor": -16777216,
+   "strokeWidth": 0,
+   "font": "BALOO"
+  },
+  {
+   "id": "1797800002902",
+   "text": "ಶುಭ ಕೋರುವವರು: ನಿಮ್ಮ ಹೆಸರು",
+   "offsetX": 0.0,
+   "offsetY": 631.0,
+   "fontSize": 12.0,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -4200736,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "NONE",
+   "strokeColor": -16777216,
+   "strokeWidth": 0,
+   "font": "NOTO"
+  }
+ ],
+ "stickers": [
+  {
+   "id": "1797800002950",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/eid_photo.png",
+   "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/eid_photo.png",
+   "offsetX": 0.0,
+   "offsetY": -15.0,
+   "size": 426,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800002970",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
+   "hintFor": "1797800002950",
+   "offsetX": 0.0,
+   "offsetY": 155.4,
+   "size": 228.49090909090907,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  }
+ ]
+}

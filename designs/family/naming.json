@@ -1,6 +1,6 @@
 {
  "version": 1,
- "name": "Naming ceremony",
+ "name": "Naming Ceremony",
  "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/naming_bg.jpg",
  "ratio": "ORIGINAL",
  "bgColor": -16777216,
@@ -10,7 +10,7 @@
  "canvasHeight": 1350,
  "textLayers": [
   {
-   "id": "1797800000800",
+   "id": "1797800004300",
    "text": "ನಾಮಕರಣ ಸಮಾರಂಭ",
    "offsetX": 0.0,
    "offsetY": 269.0,
@@ -28,7 +28,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000801",
+   "id": "1797800004301",
    "text": "ನಮ್ಮ ಮುದ್ದು ಕಂದನಿಗೆ ಹೆಸರಿಡುವ ಸಂಭ್ರಮ",
    "offsetX": 0.0,
    "offsetY": 357.0,
@@ -46,7 +46,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000802",
+   "id": "1797800004302",
    "text": "ಆರವ್",
    "offsetX": 0.0,
    "offsetY": 455.0,
@@ -64,7 +64,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000803",
+   "id": "1797800004303",
    "text": "17 ಜನವರಿ 2027, ಭಾನುವಾರ  •  ಸಂಜೆ 5:30",
    "offsetX": 0.0,
    "offsetY": 557.0,
@@ -82,7 +82,7 @@
    "font": "NOTO"
   },
   {
-   "id": "1797800000804",
+   "id": "1797800004304",
    "text": "ಸಮುದಾಯ ಭವನ, ಹುಬ್ಬಳ್ಳಿ",
    "offsetX": 0.0,
    "offsetY": 619.0,
@@ -102,7 +102,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000850",
+   "id": "1797800004350",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/naming_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/naming_photo.png",
    "offsetX": 16.0,
@@ -113,9 +113,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000870",
+   "id": "1797800004370",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000850",
+   "hintFor": "1797800004350",
    "offsetX": 16.0,
    "offsetY": 42.60000000000002,
    "size": 236,

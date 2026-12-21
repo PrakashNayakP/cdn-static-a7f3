@@ -1251,6 +1251,132 @@
           "tags": "opening shop inauguration business shubharambha ಶುಭಾರಂಭ ಅಂಗಡಿ"
         },
         {
+          "id": "card-royal",
+          "name": "Visiting Card: Royal",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "visiting card business card name card contact ವಿಸಿಟಿಂಗ್ ಕಾರ್ಡ್ ವ್ಯಾಪಾರ"
+        },
+        {
+          "id": "card-traditional",
+          "name": "Visiting Card: Traditional",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "visiting card business card shop traditional ವಿಸಿಟಿಂಗ್ ಕಾರ್ಡ್ ಅಂಗಡಿ"
+        },
+        {
+          "id": "card-service",
+          "name": "Visiting Card: Electrician",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "visiting card electrician plumber repair service ವಿಸಿಟಿಂಗ್ ಕಾರ್ಡ್ ಎಲೆಕ್ಟ್ರಿಷಿಯನ್ ಪ್ಲಂಬರ್"
+        },
+        {
+          "id": "hotel-menu",
+          "name": "Hotel Menu",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "hotel menu tiffin dosa idli food restaurant canteen ಹೋಟೆಲ್ ಮೆನು ದೋಸೆ ಊಟ ತಿಂಡಿ"
+        },
+        {
+          "id": "restaurant",
+          "name": "Family Restaurant",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "restaurant hotel food chef biryani veg non veg opening ರೆಸ್ಟೋರೆಂಟ್ ಊಟ ಹೋಟೆಲ್ ಬಾಣಸಿಗ"
+        },
+        {
+          "id": "bakery",
+          "name": "Bakery and Cakes",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "bakery cake sweets birthday cake order ಬೇಕರಿ ಕೇಕ್ ಸಿಹಿ"
+        },
+        {
+          "id": "saree-shop",
+          "name": "Saree Shop",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "saree silk textile cloth shop wedding collection ladies ಸೀರೆ ಬಟ್ಟೆ ಅಂಗಡಿ ರೇಷ್ಮೆ ಸಂಗ್ರಹ"
+        },
+        {
+          "id": "jewellery",
+          "name": "Jewellery Shop",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "jewellery gold ornaments necklace shop akshaya tritiya ಚಿನ್ನ ಆಭರಣ ಒಡವೆ ಅಂಗಡಿ"
+        },
+        {
+          "id": "mobile-shop",
+          "name": "Mobile Shop",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "mobile phone shop sale repair accessories ಮೊಬೈಲ್ ಅಂಗಡಿ ಫೋನ್ ರಿಪೇರಿ"
+        },
+        {
+          "id": "beauty-parlour",
+          "name": "Beauty Parlour",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "beauty parlour salon makeup bridal ladies hair ಬ್ಯೂಟಿ ಪಾರ್ಲರ್ ಸಲೂನ್ ಮೇಕಪ್ ವಧು"
+        },
+        {
+          "id": "real-estate",
+          "name": "Sites for Sale",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "real estate site plot house for sale layout property ಸೈಟ್ ನಿವೇಶನ ಮನೆ ಮಾರಾಟ ಜಾಗ"
+        },
+        {
+          "id": "tuition",
+          "name": "Tuition Classes",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "tuition coaching class school students maths science ಟ್ಯೂಷನ್ ಕೋಚಿಂಗ್ ತರಗತಿ ವಿದ್ಯಾರ್ಥಿ"
+        },
+        {
+          "id": "gym",
+          "name": "Gym and Fitness",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "gym fitness workout health trainer ಜಿಮ್ ವ್ಯಾಯಾಮ ಫಿಟ್ನೆಸ್ ಆರೋಗ್ಯ"
+        },
+        {
+          "id": "hiring",
+          "name": "Staff Wanted",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "hiring job vacancy staff wanted work kelasa ಕೆಲಸ ಉದ್ಯೋಗ ಬೇಕಾಗಿದ್ದಾರೆ ಸಿಬ್ಬಂದಿ"
+        },
+        {
+          "id": "shop-closed",
+          "name": "Shop Holiday Notice",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "shop closed holiday notice leave board ರಜೆ ಅಂಗಡಿ ಬಂದ್ ಸೂಚನೆ"
+        },
+        {
+          "id": "travels",
+          "name": "Travels and Taxi",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "travels taxi cab car rent tour trip ಟ್ರಾವೆಲ್ಸ್ ಟ್ಯಾಕ್ಸಿ ಪ್ರವಾಸ ಕಾರು ಬಾಡಿಗೆ"
+        },
+        {
+          "id": "grocery",
+          "name": "Grocery Home Delivery",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "grocery kirana provision store vegetables home delivery ದಿನಸಿ ಕಿರಾಣಿ ತರಕಾರಿ ಅಂಗಡಿ"
+        },
+        {
+          "id": "clinic",
+          "name": "Clinic",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "clinic doctor hospital health medical ಕ್ಲಿನಿಕ್ ವೈದ್ಯರು ಆಸ್ಪತ್ರೆ ಆರೋಗ್ಯ"
+        },
+        {
           "id": "shop-sale",
           "name": "Shop Sale",
           "premium": false,
@@ -1278,11 +1404,130 @@
           "tags": "sankranti pongal kite sugarcane ellu bella festival greeting ಮಕರ ಸಂಕ್ರಾಂತಿ ಎಳ್ಳು ಬೆಲ್ಲ"
         },
         {
+          "id": "republic-day",
+          "name": "Republic Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "republic day january 26 india flag ಗಣರಾಜ್ಯೋತ್ಸವ ಜನವರಿ 26 ಭಾರತ"
+        },
+        {
+          "id": "shivaratri",
+          "name": "Maha Shivaratri",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "shivaratri shiva mahadeva festival om namah shivaya ಶಿವರಾತ್ರಿ ಶಿವ ಮಹಾದೇವ"
+        },
+        {
+          "id": "holi",
+          "name": "Holi",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "holi colours festival hunnime ಹೋಳಿ ಬಣ್ಣ ಹುಣ್ಣಿಮೆ ಹಬ್ಬ"
+        },
+        {
           "id": "ugadi",
           "name": "Ugadi",
           "premium": false,
           "stagingOnly": true,
           "tags": "ugadi yugadi new year bevu bella festival greeting ಯುಗಾದಿ ಬೇವು ಬೆಲ್ಲ"
+        },
+        {
+          "id": "rama-navami",
+          "name": "Rama Navami",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "rama navami sri rama jai shri ram festival ರಾಮ ನವಮಿ ಶ್ರೀ ರಾಮ"
+        },
+        {
+          "id": "hanuma-jayanti",
+          "name": "Hanuma Jayanti",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "hanuman jayanti anjaneya bajrangbali festival ಹನುಮ ಜಯಂತಿ ಆಂಜನೇಯ ಮಾರುತಿ"
+        },
+        {
+          "id": "basava-jayanti",
+          "name": "Basava Jayanti",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "basava jayanti basavanna vachana ಬಸವ ಜಯಂತಿ ಬಸವಣ್ಣ ವಚನ"
+        },
+        {
+          "id": "eid",
+          "name": "Eid Mubarak",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "eid ramzan bakrid mubarak ramadan ಈದ್ ಮುಬಾರಕ್ ರಂಜಾನ್ ಬಕ್ರೀದ್"
+        },
+        {
+          "id": "independence-day",
+          "name": "Independence Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "independence day august 15 india flag ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆ ಆಗಸ್ಟ್ 15 ಭಾರತ"
+        },
+        {
+          "id": "varamahalakshmi",
+          "name": "Varamahalakshmi",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "varamahalakshmi vratha lakshmi pooja festival ವರಮಹಾಲಕ್ಷ್ಮಿ ವ್ರತ ಲಕ್ಷ್ಮೀ ಪೂಜೆ"
+        },
+        {
+          "id": "raksha-bandhan",
+          "name": "Raksha Bandhan",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "raksha bandhan rakhi brother sister ರಕ್ಷಾ ಬಂಧನ ರಾಖಿ ಅಣ್ಣ ತಂಗಿ"
+        },
+        {
+          "id": "krishna-janmashtami",
+          "name": "Krishna Janmashtami",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "krishna janmashtami gokulashtami flute peacock ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿ ಗೋಕುಲಾಷ್ಟಮಿ"
+        },
+        {
+          "id": "ganesha",
+          "name": "Ganesha Chaturthi",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "ganesha chaturthi ganapati vinayaka festival greeting ಗಣೇಶ ಚತುರ್ಥಿ ಗಣಪತಿ ವಿನಾಯಕ"
+        },
+        {
+          "id": "dasara",
+          "name": "Mysuru Dasara",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "dasara dussehra mysuru navaratri palace elephant jumbo savari ದಸರಾ ಮೈಸೂರು ನವರಾತ್ರಿ ಜಂಬೂ ಸವಾರಿ"
+        },
+        {
+          "id": "ayudha-pooja",
+          "name": "Ayudha Pooja",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "ayudha pooja vehicle tools pooja navaratri ಆಯುಧ ಪೂಜೆ ವಾಹನ ಪೂಜೆ ನವರಾತ್ರಿ"
+        },
+        {
+          "id": "rajyotsava",
+          "name": "Kannada Rajyotsava",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "rajyotsava karnataka kannada november flag ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಕರ್ನಾಟಕ"
+        },
+        {
+          "id": "deepavali",
+          "name": "Deepavali",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "deepavali diwali lamp crackers festival ದೀಪಾವಳಿ ದೀಪ ಬೆಳಕು ಹಬ್ಬ"
+        },
+        {
+          "id": "christmas",
+          "name": "Christmas",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "christmas xmas jesus tree december 25 ಕ್ರಿಸ್‌ಮಸ್ ಹಬ್ಬ ಡಿಸೆಂಬರ್"
         },
         {
           "id": "diwali-01",
@@ -1292,22 +1537,17 @@
         },
         {
           "id": "ganesha-chaturthi-01",
+          "prodOnly": true,
           "name": "Ganesha Chaturthi",
           "premium": false,
           "tags": "ganesha chaturthi ganapati vinayaka festival greeting habba shubhashaya ಗಣೇಶ ಚತುರ್ಥಿ"
         },
         {
           "id": "ganesha-chaturthi-02",
+          "prodOnly": true,
           "name": "Ganesha Chaturthi Wishes",
           "premium": true,
           "tags": "ganesha chaturthi ganapati vinayaka mouse mushika festival greeting habba shubhashaya ಗಣೇಶ ಚತುರ್ಥಿ"
-        },
-        {
-          "id": "rajyotsava",
-          "name": "Kannada Rajyotsava",
-          "premium": false,
-          "stagingOnly": true,
-          "tags": "rajyotsava karnataka kannada november flag ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಕರ್ನಾಟಕ"
         }
       ]
     },
@@ -1343,13 +1583,349 @@
           "premium": false,
           "stagingOnly": true,
           "tags": "naming ceremony baby namakarana cradle ನಾಮಕರಣ ಮಗು"
+        },
+        {
+          "id": "birthday-kids",
+          "name": "Kids' Birthday",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "birthday kids child boy girl rainbow huttuhabba ಹುಟ್ಟುಹಬ್ಬ ಮಗು ಮಕ್ಕಳು"
+        },
+        {
+          "id": "birthday-gold",
+          "name": "Birthday: Black and Gold",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "birthday gold elegant party huttuhabba ಹುಟ್ಟುಹಬ್ಬ ಶುಭಾಶಯ"
+        },
+        {
+          "id": "first-birthday",
+          "name": "First Birthday Invitation",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "first birthday invitation baby girl 1st ಮೊದಲ ಹುಟ್ಟುಹಬ್ಬ ಆಮಂತ್ರಣ ಮಗು"
+        },
+        {
+          "id": "wedding-parasol",
+          "name": "Wedding: Festive Umbrellas",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "wedding marriage invitation maduve parasol traditional ಮದುವೆ ಆಮಂತ್ರಣ ಲಗ್ನ"
+        },
+        {
+          "id": "wedding-lotus",
+          "name": "Wedding: Pink Lotus",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "wedding marriage invitation maduve lotus photo ಮದುವೆ ಆಮಂತ್ರಣ ಕಮಲ"
+        },
+        {
+          "id": "save-the-date",
+          "name": "Save the Date",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "save the date wedding engagement couple ಮದುವೆ ದಿನಾಂಕ ನೆನಪಿಡಿ"
+        },
+        {
+          "id": "engagement",
+          "name": "Engagement Invitation",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "engagement nischitartha ring ceremony invitation ನಿಶ್ಚಿತಾರ್ಥ ಉಂಗುರ ಆಮಂತ್ರಣ"
+        },
+        {
+          "id": "reception",
+          "name": "Reception Invitation",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "reception wedding dinner invitation party ಆರತಕ್ಷತೆ ಮದುವೆ ಆಮಂತ್ರಣ"
+        },
+        {
+          "id": "anniversary",
+          "name": "Wedding Anniversary",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "anniversary wedding couple love wishes ವಿವಾಹ ವಾರ್ಷಿಕೋತ್ಸವ ದಂಪತಿ"
+        },
+        {
+          "id": "seemantha",
+          "name": "Seemantha (Baby Shower)",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "seemantha baby shower srimantha bangles ಸೀಮಂತ ಶ್ರೀಮಂತ ಬಳೆ ಆಮಂತ್ರಣ"
+        },
+        {
+          "id": "upanayana",
+          "name": "Upanayana",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "upanayana munji brahmopadesha thread ceremony ಉಪನಯನ ಬ್ರಹ್ಮೋಪದೇಶ ಮುಂಜಿ"
+        },
+        {
+          "id": "satyanarayana",
+          "name": "Satyanarayana Pooja",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "satyanarayana pooja invitation home vratha ಸತ್ಯನಾರಾಯಣ ಪೂಜೆ ಆಮಂತ್ರಣ ವ್ರತ"
+        },
+        {
+          "id": "housewarming-kalamkari",
+          "name": "Housewarming: Kalamkari",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "housewarming gruhapravesha new home invitation kalamkari ಗೃಹಪ್ರವೇಶ ಮನೆ ಆಮಂತ್ರಣ"
+        },
+        {
+          "id": "retirement",
+          "name": "Retirement Wishes",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "retirement farewell nivrutti office teacher ನಿವೃತ್ತಿ ಬೀಳ್ಕೊಡುಗೆ ಶುಭಾಶಯ"
+        },
+        {
+          "id": "tribute",
+          "name": "Tribute (Shraddhanjali)",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "shraddhanjali tribute condolence death rip memory ಶ್ರದ್ಧಾಂಜಲಿ ಭಾವಪೂರ್ಣ ಸ್ಮರಣೆ"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "name": "Events",
+      "order": 4,
+      "items": [
+        {
+          "id": "jatre",
+          "name": "Temple Jatre",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "jatre rathotsava temple festival car festival village ಜಾತ್ರೆ ರಥೋತ್ಸವ ದೇವಸ್ಥಾನ"
+        },
+        {
+          "id": "ganeshotsava",
+          "name": "Ganeshotsava Programme",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "ganeshotsava ganesha pandal committee programme youth ಗಣೇಶೋತ್ಸವ ಕಾರ್ಯಕ್ರಮ ಯುವಕ ಸಂಘ"
+        },
+        {
+          "id": "yakshagana",
+          "name": "Yakshagana Show",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "yakshagana bayalata show folk art coastal ಯಕ್ಷಗಾನ ಬಯಲಾಟ ಪ್ರಸಂಗ ಕಲೆ"
+        },
+        {
+          "id": "cricket",
+          "name": "Cricket Tournament",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "cricket tournament sports match cup tennis ball ಕ್ರಿಕೆಟ್ ಪಂದ್ಯಾವಳಿ ಕ್ರೀಡೆ"
+        },
+        {
+          "id": "kabaddi",
+          "name": "Kabaddi Tournament",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "kabaddi tournament sports match ಕಬಡ್ಡಿ ಪಂದ್ಯಾವಳಿ ಕ್ರೀಡೆ"
+        },
+        {
+          "id": "marathon",
+          "name": "Marathon Run",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "marathon run walk fitness health 5k 10k ಮ್ಯಾರಥಾನ್ ಓಟ ಆರೋಗ್ಯ"
+        },
+        {
+          "id": "blood-donation",
+          "name": "Blood Donation Camp",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "blood donation camp health raktadana ರಕ್ತದಾನ ಶಿಬಿರ ಆರೋಗ್ಯ"
+        },
+        {
+          "id": "health-camp",
+          "name": "Free Health Camp",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "health camp free checkup eye bp sugar doctor ಆರೋಗ್ಯ ತಪಾಸಣೆ ಶಿಬಿರ ಉಚಿತ ವೈದ್ಯರು"
+        },
+        {
+          "id": "annual-day",
+          "name": "School Annual Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "school annual day function college fest cultural ಶಾಲಾ ವಾರ್ಷಿಕೋತ್ಸವ ಕಾಲೇಜು ಕಾರ್ಯಕ್ರಮ"
+        },
+        {
+          "id": "admissions",
+          "name": "School Admissions Open",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "school admission open college nursery kids education ಶಾಲೆ ಪ್ರವೇಶ ಆರಂಭ ದಾಖಲಾತಿ ಶಿಕ್ಷಣ"
+        },
+        {
+          "id": "music-night",
+          "name": "Music Night",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "music night orchestra singer concert live rasamanjari ಸಂಗೀತ ಸಂಜೆ ರಸಮಂಜರಿ ಗಾಯನ"
+        },
+        {
+          "id": "workshop",
+          "name": "Workshop or Seminar",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "workshop seminar training class business digital marketing ಕಾರ್ಯಾಗಾರ ತರಬೇತಿ ಶಿಬಿರ"
+        },
+        {
+          "id": "krishi-mela",
+          "name": "Krishi Mela (Farmers' Fair)",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "krishi mela farmers fair agriculture raita ಕೃಷಿ ಮೇಳ ರೈತ ಬೇಸಾಯ"
+        },
+        {
+          "id": "alumni-meet",
+          "name": "Friends' Reunion",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "alumni meet reunion friends school college old students ಸ್ನೇಹ ಸಮ್ಮಿಲನ ಹಳೆಯ ವಿದ್ಯಾರ್ಥಿ ಗೆಳೆಯರು"
+        },
+        {
+          "id": "tree-planting",
+          "name": "Tree Planting Drive",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "tree planting environment day green vanamahotsava ಗಿಡ ನೆಡುವ ಪರಿಸರ ದಿನ ವನಮಹೋತ್ಸವ ಹಸಿರು"
+        }
+      ]
+    },
+    {
+      "id": "wishes",
+      "name": "Wishes",
+      "order": 5,
+      "items": [
+        {
+          "id": "good-morning",
+          "name": "Good Morning: Sunrise",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "good morning shubhodaya sunrise wishes status ಶುಭೋದಯ ಬೆಳಗು ಮುಂಜಾನೆ"
+        },
+        {
+          "id": "good-morning-coffee",
+          "name": "Good Morning: Filter Coffee",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "good morning coffee shubhodaya kaapi ಶುಭೋದಯ ಕಾಫಿ ಬೆಳಗು"
+        },
+        {
+          "id": "good-night",
+          "name": "Good Night",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "good night shubha ratri moon stars status ಶುಭ ರಾತ್ರಿ ಚಂದ್ರ ಕನಸು"
+        },
+        {
+          "id": "vachana",
+          "name": "Basavanna Vachana",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "vachana basavanna quote saying kannada ವಚನ ಬಸವಣ್ಣ ನುಡಿಮುತ್ತು"
+        },
+        {
+          "id": "proverb",
+          "name": "Kannada Proverb",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "proverb gadhe quote saying hard work kannada ಗಾದೆ ಮಾತು ದುಡಿಮೆ"
+        },
+        {
+          "id": "motivation",
+          "name": "Motivation: Reach the Top",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "motivation inspiration success quote goal ಸ್ಫೂರ್ತಿ ಗುರಿ ಯಶಸ್ಸು ಛಲ"
+        },
+        {
+          "id": "mothers-day",
+          "name": "Mother's Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "mothers day amma mother love wishes ತಾಯಂದಿರ ದಿನ ಅಮ್ಮ ಪ್ರೀತಿ"
+        },
+        {
+          "id": "fathers-day",
+          "name": "Father's Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "fathers day appa father dad wishes ಅಪ್ಪಂದಿರ ದಿನ ಅಪ್ಪ ತಂದೆ"
+        },
+        {
+          "id": "teachers-day",
+          "name": "Teachers' Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "teachers day guru september 5 school wishes ಶಿಕ್ಷಕರ ದಿನಾಚರಣೆ ಗುರು"
+        },
+        {
+          "id": "womens-day",
+          "name": "Women's Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "womens day march 8 women power wishes ಮಹಿಳಾ ದಿನಾಚರಣೆ ಹೆಣ್ಣು"
+        },
+        {
+          "id": "friendship-day",
+          "name": "Friendship Day",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "friendship day friends sneha geleya wishes ಸ್ನೇಹಿತರ ದಿನ ಗೆಳೆತನ ಗೆಳೆಯ"
+        },
+        {
+          "id": "love",
+          "name": "With Love",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "love valentine preethi couple heart february 14 ಪ್ರೀತಿ ಪ್ರೇಮ ಪ್ರೇಮಿಗಳ ದಿನ"
+        },
+        {
+          "id": "congratulations",
+          "name": "Congratulations",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "congratulations abhinandane success rank winner result ಅಭಿನಂದನೆಗಳು ಸಾಧನೆ ಯಶಸ್ಸು"
+        },
+        {
+          "id": "all-the-best",
+          "name": "All the Best for Exams",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "all the best exam students wishes pariksha ಪರೀಕ್ಷೆ ಶುಭವಾಗಲಿ ವಿದ್ಯಾರ್ಥಿ"
+        },
+        {
+          "id": "thank-you",
+          "name": "Thank You",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "thank you dhanyavada thanks gratitude ಧನ್ಯವಾದಗಳು ಕೃತಜ್ಞತೆ"
+        },
+        {
+          "id": "kannada-pride",
+          "name": "Kannada Pride",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "kannada pride karnataka language love quote ಕನ್ನಡ ಕರ್ನಾಟಕ ನುಡಿ ಹೆಮ್ಮೆ"
         }
       ]
     },
     {
       "id": "social",
       "name": "Social",
-      "order": 4,
+      "order": 6,
       "items": []
     }
   ]

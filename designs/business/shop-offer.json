@@ -1,6 +1,6 @@
 {
  "version": 1,
- "name": "Shop offer",
+ "name": "Shop Offer",
  "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/shop-offer_bg.jpg",
  "ratio": "ORIGINAL",
  "bgColor": -16777216,
@@ -10,7 +10,7 @@
  "canvasHeight": 1350,
  "textLayers": [
   {
-   "id": "1797800000500",
+   "id": "1797800000000",
    "text": "ಬೃಹತ್ ರಿಯಾಯಿತಿ",
    "offsetX": 0.0,
    "offsetY": -529.0,
@@ -28,7 +28,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000501",
+   "id": "1797800000001",
    "text": "ಹಬ್ಬದ ವಿಶೇಷ ಮಾರಾಟ",
    "offsetX": 0.0,
    "offsetY": -401.0,
@@ -46,7 +46,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000502",
+   "id": "1797800000002",
    "text": "50%",
    "offsetX": -290.0,
    "offsetY": 77.0,
@@ -64,7 +64,7 @@
    "font": "ANTON"
   },
   {
-   "id": "1797800000503",
+   "id": "1797800000003",
    "text": "ವರೆಗೆ ರಿಯಾಯಿತಿ",
    "offsetX": -290.0,
    "offsetY": 203.0,
@@ -82,7 +82,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000504",
+   "id": "1797800000004",
    "text": "ನಿಮ್ಮ ಅಂಗಡಿಯ ಹೆಸರು",
    "offsetX": 0.0,
    "offsetY": 511.0,
@@ -100,7 +100,7 @@
    "font": "BALOO"
   },
   {
-   "id": "1797800000505",
+   "id": "1797800000005",
    "text": "ಗಾಂಧಿ ಬಜಾರ್, ಬೆಂಗಳೂರು  •  98765 43210",
    "offsetX": 0.0,
    "offsetY": 607.0,
@@ -120,7 +120,7 @@
  ],
  "stickers": [
   {
-   "id": "1797800000550",
+   "id": "1797800000050",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/shop-offer_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/shop-offer_photo.png",
    "offsetX": 236.0,
@@ -131,9 +131,9 @@
    "opacity": 1
   },
   {
-   "id": "1797800000570",
+   "id": "1797800000070",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
-   "hintFor": "1797800000550",
+   "hintFor": "1797800000050",
    "offsetX": 222.43934150414205,
    "offsetY": 302.9264513705098,
    "size": 236,

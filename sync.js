@@ -237,12 +237,14 @@ async function syncDesigns() {
       .filter((it) =>
         // `stagingOnly` items wait for an app update that understands them.
         (ENV_NAME !== "prod" || !it.stagingOnly) &&
+        // `prodOnly` items are being retired: gone from staging, live until the next release.
+        (ENV_NAME === "prod" || !it.prodOnly) &&
         fs.existsSync(path.join("designs", cat.id, `${it.id}.json`))
       )
       .map((it) => ({
         name: it.name || "",
         json: cdnUrl(path.join("designs", cat.id, `${it.id}.json`)),
-        thumb: cdnUrl(path.join("designs", cat.id, `${it.id}.png`)),
+        thumb: cdnUrl(path.join("designs", cat.id, `${it.id}.${fs.existsSync(path.join("designs", cat.id, `${it.id}.jpg`)) ? "jpg" : "png"}`)),
         premium: !!it.premium,
         tags: it.tags || "",
       }));
