@@ -102,6 +102,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800004580",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-23.png",
+   "offsetX": 0.0,
+   "offsetY": -75.0,
+   "size": 614.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004581",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-8.png",
+   "offsetX": -388.8,
+   "offsetY": 236.0,
+   "size": 489.1,
+   "rotation": -8.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004582",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-9.png",
+   "offsetX": -320.7,
+   "offsetY": 326.5,
+   "size": 391.3,
+   "rotation": 5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004583",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-8.png",
+   "offsetX": 388.7,
+   "offsetY": 236.0,
+   "size": 489.1,
+   "rotation": 8.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004584",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-9.png",
+   "offsetX": 320.6,
+   "offsetY": 326.5,
+   "size": 391.3,
+   "rotation": -5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800004550",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/birthday-gold_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/birthday-gold_photo.png",

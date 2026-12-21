@@ -84,6 +84,136 @@
  ],
  "stickers": [
   {
+   "id": "1797800003880",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/firework-8.png",
+   "offsetX": 339.9,
+   "offsetY": -254.9,
+   "size": 357.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003881",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/firework-9.png",
+   "offsetX": -360.1,
+   "offsetY": -194.9,
+   "size": 309.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003882",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-18.png",
+   "offsetX": -0.3,
+   "offsetY": -5.3,
+   "size": 564.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003883",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": 430.0,
+   "offsetY": 298.2,
+   "size": 101.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003884",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": 387.4,
+   "offsetY": 351.5,
+   "size": 113.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003885",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": 268.1,
+   "offsetY": 394.2,
+   "size": 122.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003886",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": 95.7,
+   "offsetY": 418.0,
+   "size": 127.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003887",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": -95.7,
+   "offsetY": 418.0,
+   "size": 127.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003888",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": -268.1,
+   "offsetY": 394.2,
+   "size": 122.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003889",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": -387.4,
+   "offsetY": 351.5,
+   "size": 113.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003890",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": -430.0,
+   "offsetY": 298.2,
+   "size": 101.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003891",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/akash-1.png",
+   "offsetX": -419.9,
+   "offsetY": -505.1,
+   "size": 434.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003892",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/akash-2.png",
+   "offsetX": 420.1,
+   "offsetY": -505.1,
+   "size": 434.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800003850",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/deepavali_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/deepavali_photo.png",

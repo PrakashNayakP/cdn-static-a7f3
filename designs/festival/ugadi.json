@@ -84,6 +84,66 @@
  ],
  "stickers": [
   {
+   "id": "1797800002580",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/toran-2.png",
+   "offsetX": 0.6,
+   "offsetY": -565.1,
+   "size": 1166.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002581",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/leaf-corner-1.png",
+   "offsetX": -505.4,
+   "offsetY": 542.0,
+   "size": 219.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002582",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/leaf-corner-1.png",
+   "offsetX": 494.6,
+   "offsetY": 542.0,
+   "size": 219.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002583",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-13.png",
+   "offsetX": 200.0,
+   "offsetY": 319.7,
+   "size": 476.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002584",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-ring-1.png",
+   "offsetX": 200.0,
+   "offsetY": 310.0,
+   "size": 470.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002585",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kalasha-1.png",
+   "offsetX": -239.9,
+   "offsetY": 348.1,
+   "size": 463.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800002550",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/ugadi_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/ugadi_photo.png",

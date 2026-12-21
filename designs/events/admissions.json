@@ -120,6 +120,36 @@
  ],
  "stickers": [
   {
+   "id": "1797800006880",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-8.png",
+   "offsetX": 220.0,
+   "offsetY": -25.0,
+   "size": 625.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006881",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/books-1.png",
+   "offsetX": -270.0,
+   "offsetY": 101.5,
+   "size": 361.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006882",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/gradcap-2.png",
+   "offsetX": -266.8,
+   "offsetY": -62.5,
+   "size": 295.9,
+   "rotation": -8.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800006850",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/admissions_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/admissions_photo.png",

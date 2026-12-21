@@ -84,6 +84,26 @@
  ],
  "stickers": [
   {
+   "id": "1797800008180",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-34.png",
+   "offsetX": 0.0,
+   "offsetY": -25.1,
+   "size": 901.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008181",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bow-tie-1.png",
+   "offsetX": 0.0,
+   "offsetY": -365.9,
+   "size": 182.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800008150",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/fathers-day_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/fathers-day_photo.png",

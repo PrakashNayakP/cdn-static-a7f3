@@ -64,5 +64,46 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800008780",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/pencil-1.png",
+   "offsetX": 371.0,
+   "offsetY": -144.8,
+   "size": 526.0,
+   "rotation": 24.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008781",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/books-1.png",
+   "offsetX": 320.0,
+   "offsetY": 377.9,
+   "size": 311.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008782",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/star-5.png",
+   "offsetX": -311.2,
+   "offsetY": 354.4,
+   "size": 114.3,
+   "rotation": -12.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008783",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/star-6.png",
+   "offsetX": -189.4,
+   "offsetY": 416.8,
+   "size": 64.7,
+   "rotation": 10.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

@@ -118,5 +118,56 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800000980",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/leaves-3.png",
+   "offsetX": -442.5,
+   "offsetY": -565.2,
+   "size": 137.3,
+   "rotation": 135.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000981",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/leaves-3.png",
+   "offsetX": 438.2,
+   "offsetY": -569.5,
+   "size": 137.3,
+   "rotation": -135.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000982",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/leaves-3.png",
+   "offsetX": -438.2,
+   "offsetY": 569.5,
+   "size": 137.3,
+   "rotation": 45.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000983",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/leaves-3.png",
+   "offsetX": 442.5,
+   "offsetY": 565.2,
+   "size": 137.3,
+   "rotation": -45.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000984",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/necklace-1.png",
+   "offsetX": 0.0,
+   "offsetY": -88.9,
+   "size": 801.5,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

@@ -84,6 +84,36 @@
  ],
  "stickers": [
   {
+   "id": "1797800008280",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-7.png",
+   "offsetX": 0.0,
+   "offsetY": -65.0,
+   "size": 576.6,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008281",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/books-1.png",
+   "offsetX": -320.0,
+   "offsetY": 220.0,
+   "size": 281.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008282",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/apple-1.png",
+   "offsetX": 310.0,
+   "offsetY": 222.8,
+   "size": 152.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800008250",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/teachers-day_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/teachers-day_photo.png",

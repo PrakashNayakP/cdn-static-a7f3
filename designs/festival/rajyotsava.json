@@ -84,6 +84,36 @@
  ],
  "stickers": [
   {
+   "id": "1797800003780",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-17.png",
+   "offsetX": 0.0,
+   "offsetY": -135.0,
+   "size": 544.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003781",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/karnataka/karnataka-flag-1.png",
+   "offsetX": -340.3,
+   "offsetY": -246.7,
+   "size": 662.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003782",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/karnataka-flag-2.png",
+   "offsetX": 340.0,
+   "offsetY": -246.7,
+   "size": 662.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800003750",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/rajyotsava_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/rajyotsava_photo.png",

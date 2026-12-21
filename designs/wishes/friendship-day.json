@@ -84,6 +84,36 @@
  ],
  "stickers": [
   {
+   "id": "1797800008480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-35.png",
+   "offsetX": -220.0,
+   "offsetY": -65.0,
+   "size": 504.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008481",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-35.png",
+   "offsetX": 220.0,
+   "offsetY": -65.0,
+   "size": 504.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008482",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-7.png",
+   "offsetX": -0.1,
+   "offsetY": 232.8,
+   "size": 148.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800008450",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/friendship-day_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/friendship-day_photo.png",

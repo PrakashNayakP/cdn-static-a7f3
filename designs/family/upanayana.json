@@ -102,6 +102,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800005480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/banana-tree-1.png",
+   "offsetX": -489.1,
+   "offsetY": -39.6,
+   "size": 752.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005481",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/banana-tree-1.png",
+   "offsetX": 489.1,
+   "offsetY": -39.6,
+   "size": 752.3,
+   "rotation": -0.0,
+   "flipped": true,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005482",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-28.png",
+   "offsetX": -0.1,
+   "offsetY": -84.9,
+   "size": 572.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005483",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/homa-1.png",
+   "offsetX": -0.0,
+   "offsetY": 213.6,
+   "size": 203.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005484",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/toran-1.png",
+   "offsetX": 0.0,
+   "offsetY": -620.6,
+   "size": 1147.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800005450",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/upanayana_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/upanayana_photo.png",

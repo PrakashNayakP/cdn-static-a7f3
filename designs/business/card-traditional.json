@@ -100,5 +100,26 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800000380",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/toran-1.png",
+   "offsetX": 0.0,
+   "offsetY": -234.4,
+   "size": 1024.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000381",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kalasha-1.png",
+   "offsetX": -389.9,
+   "offsetY": -23.0,
+   "size": 298.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

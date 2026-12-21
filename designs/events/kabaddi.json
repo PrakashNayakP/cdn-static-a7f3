@@ -100,5 +100,16 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800006380",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/raider-1.png",
+   "offsetX": 25.1,
+   "offsetY": -34.6,
+   "size": 849.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

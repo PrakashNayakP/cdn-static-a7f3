@@ -84,6 +84,46 @@
  ],
  "stickers": [
   {
+   "id": "1797800003380",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/feather-1.png",
+   "offsetX": -489.8,
+   "offsetY": 19.7,
+   "size": 647.5,
+   "rotation": -14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003381",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/feather-1.png",
+   "offsetX": 535.2,
+   "offsetY": 28.6,
+   "size": 647.5,
+   "rotation": 14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003382",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/butterpot-1.png",
+   "offsetX": -410.0,
+   "offsetY": 547.4,
+   "size": 219.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003383",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/butterpot-1.png",
+   "offsetX": 410.0,
+   "offsetY": 547.4,
+   "size": 219.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800003340",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/krishna-janmashtami_art1.png",
    "offsetX": 0.0,

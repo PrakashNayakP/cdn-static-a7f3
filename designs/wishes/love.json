@@ -84,6 +84,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800008580",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-33.png",
+   "offsetX": 0.0,
+   "offsetY": -50.5,
+   "size": 799.7,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800008550",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/love_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/love_photo.png",

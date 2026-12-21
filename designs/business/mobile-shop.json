@@ -118,5 +118,46 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800001080",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/phone-1.png",
+   "offsetX": -137.8,
+   "offsetY": -4.4,
+   "size": 606.8,
+   "rotation": -12.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001081",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/phone-2.png",
+   "offsetX": 148.1,
+   "offsetY": -23.5,
+   "size": 650.1,
+   "rotation": 9.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001082",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/headphones-1.png",
+   "offsetX": -363.2,
+   "offsetY": 162.3,
+   "size": 232.0,
+   "rotation": -14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001083",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/star-1.png",
+   "offsetX": 350.0,
+   "offsetY": -295.0,
+   "size": 252.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

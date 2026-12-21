@@ -82,5 +82,16 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800003180",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kalasha-1.png",
+   "offsetX": 0.1,
+   "offsetY": -69.4,
+   "size": 559.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

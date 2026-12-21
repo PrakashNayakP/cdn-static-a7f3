@@ -82,5 +82,86 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800007180",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sun-3.png",
+   "offsetX": 0.0,
+   "offsetY": -85.0,
+   "size": 576.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007181",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tractor-1.png",
+   "offsetX": 19.7,
+   "offsetY": 117.6,
+   "size": 552.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007182",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/paddy-1.png",
+   "offsetX": -434.6,
+   "offsetY": 195.1,
+   "size": 364.5,
+   "rotation": 4.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007183",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/paddy-1.png",
+   "offsetX": -391.1,
+   "offsetY": 219.5,
+   "size": 303.8,
+   "rotation": -2.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007184",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/paddy-1.png",
+   "offsetX": -312.4,
+   "offsetY": 255.4,
+   "size": 243.0,
+   "rotation": 6.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007185",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/paddy-1.png",
+   "offsetX": 379.8,
+   "offsetY": 237.0,
+   "size": 263.3,
+   "rotation": -8.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007186",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/paddy-1.png",
+   "offsetX": 465.8,
+   "offsetY": 208.1,
+   "size": 324.1,
+   "rotation": -4.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007187",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/paddy-1.png",
+   "offsetX": 521.5,
+   "offsetY": 179.4,
+   "size": 374.7,
+   "rotation": -10.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

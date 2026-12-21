@@ -100,5 +100,16 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800000480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/electrician-1.png",
+   "offsetX": 360.0,
+   "offsetY": -100.0,
+   "size": 320.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

@@ -120,6 +120,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800006080",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/toran-3.png",
+   "offsetX": 0.0,
+   "offsetY": -606.1,
+   "size": 1157.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800006040",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/ganeshotsava_art1.png",
    "offsetX": 0.0,

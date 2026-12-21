@@ -100,5 +100,56 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800003580",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/firework-6.png",
+   "offsetX": -390.1,
+   "offsetY": -234.9,
+   "size": 285.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003581",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/firework-7.png",
+   "offsetX": 389.9,
+   "offsetY": -244.9,
+   "size": 309.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003582",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/karnataka/elephant-1.png",
+   "offsetX": 24.0,
+   "offsetY": 111.7,
+   "size": 513.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003583",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/lamp-2.png",
+   "offsetX": -450.0,
+   "offsetY": 196.1,
+   "size": 298.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003584",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/lamp-2.png",
+   "offsetX": 450.0,
+   "offsetY": 196.1,
+   "size": 298.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

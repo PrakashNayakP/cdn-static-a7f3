@@ -102,6 +102,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800006780",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-30.png",
+   "offsetX": 0.0,
+   "offsetY": -25.0,
+   "size": 581.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006781",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/notes-1.png",
+   "offsetX": -316.6,
+   "offsetY": -166.4,
+   "size": 129.2,
+   "rotation": -10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006782",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/star-3.png",
+   "offsetX": 320.9,
+   "offsetY": -139.1,
+   "size": 83.8,
+   "rotation": 12.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006783",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/gradcap-1.png",
+   "offsetX": -297.4,
+   "offsetY": 169.6,
+   "size": 193.1,
+   "rotation": -10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006784",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/books-1.png",
+   "offsetX": 310.0,
+   "offsetY": 174.6,
+   "size": 174.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800006750",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/annual-day_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/annual-day_photo.png",

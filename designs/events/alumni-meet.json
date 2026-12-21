@@ -120,6 +120,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800007280",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-card-3.png",
+   "offsetX": -327.6,
+   "offsetY": -85.7,
+   "size": 476.0,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007281",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-card-4.png",
+   "offsetX": -1.2,
+   "offsetY": -18.0,
+   "size": 462.0,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007282",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-card-5.png",
+   "offsetX": 327.4,
+   "offsetY": -85.5,
+   "size": 474.6,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007283",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/heart-5.png",
+   "offsetX": -420.7,
+   "offsetY": 211.0,
+   "size": 50.7,
+   "rotation": -10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007284",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/star-4.png",
+   "offsetX": 420.6,
+   "offsetY": 201.8,
+   "size": 64.7,
+   "rotation": 10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800007250",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/alumni-meet_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/alumni-meet_photo.png",

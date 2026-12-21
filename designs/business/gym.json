@@ -102,6 +102,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800001480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/dumbbell-1.png",
+   "offsetX": -280.0,
+   "offsetY": 124.9,
+   "size": 431.0,
+   "rotation": -18.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800001450",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/gym_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/gym_photo.png",

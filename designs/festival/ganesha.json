@@ -66,6 +66,96 @@
  ],
  "stickers": [
   {
+   "id": "1797800003480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/toran-2.png",
+   "offsetX": 0.6,
+   "offsetY": -569.1,
+   "size": 1166.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003481",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/hibiscus-1.png",
+   "offsetX": -461.4,
+   "offsetY": 248.8,
+   "size": 157.1,
+   "rotation": -20.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003482",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/hibiscus-1.png",
+   "offsetX": 462.9,
+   "offsetY": 249.3,
+   "size": 157.1,
+   "rotation": 20.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003483",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/marigold-1.png",
+   "offsetX": -359.6,
+   "offsetY": 261.0,
+   "size": 65.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003484",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/marigold-1.png",
+   "offsetX": 360.4,
+   "offsetY": 261.0,
+   "size": 65.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003485",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/marigold-2.png",
+   "offsetX": -289.7,
+   "offsetY": 237.0,
+   "size": 49.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003486",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/marigold-2.png",
+   "offsetX": 290.3,
+   "offsetY": 237.0,
+   "size": 49.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003487",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": -410.0,
+   "offsetY": 587.3,
+   "size": 104.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003488",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": 410.0,
+   "offsetY": 587.3,
+   "size": 104.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800003440",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/ganesha_art1.png",
    "offsetX": 0.0,

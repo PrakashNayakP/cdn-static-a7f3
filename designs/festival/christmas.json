@@ -84,6 +84,86 @@
  ],
  "stickers": [
   {
+   "id": "1797800003980",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/xmas-1.png",
+   "offsetX": -300.1,
+   "offsetY": 100.3,
+   "size": 594.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003981",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/gift-1.png",
+   "offsetX": -420.0,
+   "offsetY": 345.5,
+   "size": 147.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003982",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/gift-2.png",
+   "offsetX": -120.0,
+   "offsetY": 354.2,
+   "size": 128.8,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003983",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bauble-1.png",
+   "offsetX": -450.0,
+   "offsetY": -619.6,
+   "size": 113.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003984",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/bauble-2.png",
+   "offsetX": -350.0,
+   "offsetY": -584.7,
+   "size": 183.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003985",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/bauble-3.png",
+   "offsetX": 359.9,
+   "offsetY": -589.7,
+   "size": 173.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003986",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bauble-4.png",
+   "offsetX": 460.0,
+   "offsetY": -624.7,
+   "size": 103.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003987",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-19.png",
+   "offsetX": 199.7,
+   "offsetY": 44.7,
+   "size": 564.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800003950",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/christmas_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/christmas_photo.png",

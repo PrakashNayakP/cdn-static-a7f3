@@ -82,5 +82,26 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800001680",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": -461.1,
+   "offsetY": 453.0,
+   "size": 205.9,
+   "rotation": 14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001681",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": 469.9,
+   "offsetY": 450.8,
+   "size": 205.9,
+   "rotation": -14.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

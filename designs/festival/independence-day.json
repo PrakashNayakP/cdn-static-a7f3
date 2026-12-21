@@ -84,6 +84,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800003080",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-15.png",
+   "offsetX": 0.0,
+   "offsetY": -55.0,
+   "size": 541.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800003050",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/independence-day_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/independence-day_photo.png",

@@ -102,6 +102,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800004680",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-ring-2.png",
+   "offsetX": 0.0,
+   "offsetY": -75.2,
+   "size": 666.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004681",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-3.png",
+   "offsetX": -401.6,
+   "offsetY": -261.2,
+   "size": 81.1,
+   "rotation": -14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004682",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-4.png",
+   "offsetX": 411.2,
+   "offsetY": -240.5,
+   "size": 71.0,
+   "rotation": 12.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004683",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/teddy-2.png",
+   "offsetX": -400.0,
+   "offsetY": 258.8,
+   "size": 239.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004684",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/gift-3.png",
+   "offsetX": 400.0,
+   "offsetY": 268.1,
+   "size": 184.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800004650",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/first-birthday_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/first-birthday_photo.png",

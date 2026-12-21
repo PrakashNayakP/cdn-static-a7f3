@@ -66,6 +66,36 @@
  ],
  "stickers": [
   {
+   "id": "1797800002680",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/toran-3.png",
+   "offsetX": 0.0,
+   "offsetY": -606.1,
+   "size": 1157.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002681",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": -420.0,
+   "offsetY": 587.3,
+   "size": 104.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002682",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": 420.0,
+   "offsetY": 587.3,
+   "size": 104.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800002640",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/rama-navami_art1.png",
    "offsetX": 0.0,

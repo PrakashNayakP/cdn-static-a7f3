@@ -100,5 +100,66 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800006280",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/floodlight-1.png",
+   "offsetX": -430.1,
+   "offsetY": -253.8,
+   "size": 437.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006281",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/floodlight-1.png",
+   "offsetX": 429.9,
+   "offsetY": -253.8,
+   "size": 437.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006282",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/trophy-1.png",
+   "offsetX": 0.0,
+   "offsetY": -67.2,
+   "size": 441.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006283",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/stumps-1.png",
+   "offsetX": 320.0,
+   "offsetY": 154.8,
+   "size": 260.8,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006284",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bat-1.png",
+   "offsetX": -316.3,
+   "offsetY": 55.4,
+   "size": 393.8,
+   "rotation": -28.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006285",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cball-1.png",
+   "offsetX": -150.0,
+   "offsetY": 265.0,
+   "size": 104.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

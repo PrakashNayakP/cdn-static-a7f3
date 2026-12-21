@@ -84,6 +84,66 @@
  ],
  "stickers": [
   {
+   "id": "1797800008080",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-33.png",
+   "offsetX": 0.0,
+   "offsetY": -70.3,
+   "size": 772.0,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008081",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bouquet-1.png",
+   "offsetX": -420.0,
+   "offsetY": 188.1,
+   "size": 394.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008082",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bouquet-1.png",
+   "offsetX": 420.0,
+   "offsetY": 188.1,
+   "size": 394.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008083",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-6.png",
+   "offsetX": -421.0,
+   "offsetY": -258.9,
+   "size": 50.7,
+   "rotation": -14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008084",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-6.png",
+   "offsetX": 421.2,
+   "offsetY": -279.7,
+   "size": 60.8,
+   "rotation": 14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008085",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-6.png",
+   "offsetX": -339.6,
+   "offsetY": -357.4,
+   "size": 30.4,
+   "rotation": 10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800008050",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/mothers-day_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/mothers-day_photo.png",

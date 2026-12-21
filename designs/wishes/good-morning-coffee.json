@@ -64,5 +64,66 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800007580",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/coffee-2.png",
+   "offsetX": 260.1,
+   "offsetY": 77.0,
+   "size": 624.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007581",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": 444.0,
+   "offsetY": 422.2,
+   "size": 247.1,
+   "rotation": -30.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007582",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coffee-bean-1.png",
+   "offsetX": -20.0,
+   "offsetY": 420.0,
+   "size": 60.0,
+   "rotation": 30.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007583",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coffee-bean-1.png",
+   "offsetX": -70.0,
+   "offsetY": 460.0,
+   "size": 60.0,
+   "rotation": -20.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007584",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coffee-bean-1.png",
+   "offsetX": 40.0,
+   "offsetY": 470.0,
+   "size": 60.0,
+   "rotation": 70.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007585",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coffee-bean-1.png",
+   "offsetX": 440.0,
+   "offsetY": -210.0,
+   "size": 60.0,
+   "rotation": 24.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

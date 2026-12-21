@@ -84,6 +84,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800005880",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-29.png",
+   "offsetX": -0.2,
+   "offsetY": -109.6,
+   "size": 650.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005881",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/garland-4.png",
+   "offsetX": 0.0,
+   "offsetY": 30.0,
+   "size": 672.6,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005882",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/garland-5.png",
+   "offsetX": 0.0,
+   "offsetY": -327.0,
+   "size": 658.0,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005883",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/lamp-3.png",
+   "offsetX": -420.0,
+   "offsetY": 121.0,
+   "size": 428.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005884",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/lamp-3.png",
+   "offsetX": 420.0,
+   "offsetY": 121.0,
+   "size": 428.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800005850",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/tribute_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/tribute_photo.png",

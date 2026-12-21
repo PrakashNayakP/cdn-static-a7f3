@@ -118,5 +118,26 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800001880",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/basket-1.png",
+   "offsetX": -29.5,
+   "offsetY": -33.1,
+   "size": 724.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001881",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/star-2.png",
+   "offsetX": 340.0,
+   "offsetY": -155.0,
+   "size": 240.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

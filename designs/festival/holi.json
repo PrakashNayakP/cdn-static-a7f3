@@ -84,6 +84,86 @@
  ],
  "stickers": [
   {
+   "id": "1797800002480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/splash-1.png",
+   "offsetX": -399.3,
+   "offsetY": -496.9,
+   "size": 498.8,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.85
+  },
+  {
+   "id": "1797800002481",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/splash-2.png",
+   "offsetX": 421.9,
+   "offsetY": -537.0,
+   "size": 526.8,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.9
+  },
+  {
+   "id": "1797800002482",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/splash-3.png",
+   "offsetX": -477.9,
+   "offsetY": 22.4,
+   "size": 426.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.85
+  },
+  {
+   "id": "1797800002483",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/splash-4.png",
+   "offsetX": 457.0,
+   "offsetY": -23.4,
+   "size": 395.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.8
+  },
+  {
+   "id": "1797800002484",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/splash-5.png",
+   "offsetX": -372.0,
+   "offsetY": 495.0,
+   "size": 536.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.85
+  },
+  {
+   "id": "1797800002485",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/splash-6.png",
+   "offsetX": 380.1,
+   "offsetY": 508.8,
+   "size": 569.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.85
+  },
+  {
+   "id": "1797800002486",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/splash-7.png",
+   "offsetX": 6.4,
+   "offsetY": 663.7,
+   "size": 386.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.8
+  },
+  {
+   "id": "1797800002487",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-12.png",
+   "offsetX": 0.0,
+   "offsetY": -5.0,
+   "size": 641.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800002450",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/holi_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/holi_photo.png",

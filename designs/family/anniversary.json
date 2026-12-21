@@ -138,6 +138,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800005280",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-card-1.png",
+   "offsetX": -234.0,
+   "offsetY": -55.3,
+   "size": 573.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005281",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-card-2.png",
+   "offsetX": 234.0,
+   "offsetY": -15.3,
+   "size": 573.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005282",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/big-heart-1.png",
+   "offsetX": 0.0,
+   "offsetY": -42.1,
+   "size": 171.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005283",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bouquet-1.png",
+   "offsetX": -430.0,
+   "offsetY": 307.8,
+   "size": 291.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005284",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bouquet-1.png",
+   "offsetX": 430.0,
+   "offsetY": 307.8,
+   "size": 291.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800005250",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/anniversary_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/anniversary_photo.png",

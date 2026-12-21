@@ -100,5 +100,16 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800006580",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/blood-drop-1.png",
+   "offsetX": -0.1,
+   "offsetY": -101.6,
+   "size": 696.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

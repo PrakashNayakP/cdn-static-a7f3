@@ -84,6 +84,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800003280",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-16.png",
+   "offsetX": -120.0,
+   "offsetY": 60.0,
+   "size": 648.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800003250",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/raksha-bandhan_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/raksha-bandhan_photo.png",

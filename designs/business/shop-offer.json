@@ -120,6 +120,26 @@
  ],
  "stickers": [
   {
+   "id": "1797800000080",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/badge-1.png",
+   "offsetX": -289.9,
+   "offsetY": 121.6,
+   "size": 529.6,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000081",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-1.png",
+   "offsetX": 235.2,
+   "offsetY": 123.1,
+   "size": 606.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800000050",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/shop-offer_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/shop-offer_photo.png",

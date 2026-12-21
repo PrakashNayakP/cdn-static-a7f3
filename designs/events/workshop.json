@@ -156,6 +156,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800007080",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-32.png",
+   "offsetX": 246.1,
+   "offsetY": -55.3,
+   "size": 541.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800007050",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/workshop_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/workshop_photo.png",

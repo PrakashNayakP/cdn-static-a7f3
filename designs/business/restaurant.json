@@ -102,6 +102,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800000680",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": -340.7,
+   "offsetY": -153.3,
+   "size": 384.3,
+   "rotation": 120.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000681",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": 332.3,
+   "offsetY": -167.9,
+   "size": 384.3,
+   "rotation": -120.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000682",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": -391.4,
+   "offsetY": 116.5,
+   "size": 329.4,
+   "rotation": 50.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000683",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": 400.7,
+   "offsetY": 105.4,
+   "size": 329.4,
+   "rotation": -50.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000684",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-4.png",
+   "offsetX": 0.0,
+   "offsetY": -95.0,
+   "size": 688.7,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800000650",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/restaurant_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/restaurant_photo.png",

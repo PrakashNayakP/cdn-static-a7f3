@@ -64,5 +64,56 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800007680",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/moon-1.png",
+   "offsetX": 160.0,
+   "offsetY": -340.0,
+   "size": 751.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007681",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-2.png",
+   "offsetX": -276.4,
+   "offsetY": -207.5,
+   "size": 334.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.8
+  },
+  {
+   "id": "1797800007682",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/cloud-3.png",
+   "offsetX": 323.9,
+   "offsetY": -89.8,
+   "size": 362.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.85
+  },
+  {
+   "id": "1797800007683",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/house-3.png",
+   "offsetX": -290.0,
+   "offsetY": 364.0,
+   "size": 331.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007684",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tree-2.png",
+   "offsetX": 342.2,
+   "offsetY": 347.6,
+   "size": 324.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

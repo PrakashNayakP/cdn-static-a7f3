@@ -84,6 +84,146 @@
  ],
  "stickers": [
   {
+   "id": "1797800002180",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": -367.6,
+   "offsetY": -363.4,
+   "size": 222.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.5
+  },
+  {
+   "id": "1797800002181",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": 362.7,
+   "offsetY": -215.7,
+   "size": 250.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.45
+  },
+  {
+   "id": "1797800002182",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kite-1.png",
+   "offsetX": -486.5,
+   "offsetY": -453.8,
+   "size": 411.3,
+   "rotation": 62.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002183",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kite-2.png",
+   "offsetX": 491.5,
+   "offsetY": -456.0,
+   "size": 433.0,
+   "rotation": -62.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002184",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kite-3.png",
+   "offsetX": 8.8,
+   "offsetY": -502.4,
+   "size": 238.1,
+   "rotation": -8.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002185",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kite-4.png",
+   "offsetX": -504.5,
+   "offsetY": -55.3,
+   "size": 259.8,
+   "rotation": 30.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002186",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/kite-5.png",
+   "offsetX": 505.8,
+   "offsetY": -21.0,
+   "size": 259.8,
+   "rotation": -22.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002187",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sugarcane-1.png",
+   "offsetX": -474.4,
+   "offsetY": 264.6,
+   "size": 717.2,
+   "rotation": 2.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002188",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sugarcane-1.png",
+   "offsetX": -399.7,
+   "offsetY": 326.3,
+   "size": 597.6,
+   "rotation": 5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002189",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sugarcane-1.png",
+   "offsetX": 508.4,
+   "offsetY": 263.4,
+   "size": 717.2,
+   "rotation": -2.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002190",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sugarcane-1.png",
+   "offsetX": 427.9,
+   "offsetY": 323.9,
+   "size": 597.6,
+   "rotation": -5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002191",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-10.png",
+   "offsetX": 0.0,
+   "offsetY": 135.0,
+   "size": 504.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002192",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/pot-1.png",
+   "offsetX": 332.0,
+   "offsetY": 565.6,
+   "size": 192.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002193",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/pot-1.png",
+   "offsetX": -332.0,
+   "offsetY": 565.6,
+   "size": 192.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800002150",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/sankranti_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/sankranti_photo.png",

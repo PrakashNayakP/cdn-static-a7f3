@@ -7,7 +7,7 @@
  *   node sync.js            upsert (add / update; never deletes)
  *   node sync.js --prune    also remove Firestore entries whose files/categories
  *                           no longer exist here (full reconcile)
- *   --only designs          write the designs list and nothing else (no config,
+ *   --only designs          write the designs list (or: stickers) and nothing else (no config,
  *                           no files: publish those first with r2-staging.js)
  *   --env staging           target the staging project instead of production
  *   --dry-run               write NOTHING: no Firestore, no R2 upload. Converts
@@ -39,8 +39,8 @@ const PRUNE = process.argv.includes("--prune");
 const DRY_RUN = process.argv.includes("--dry-run");
 const onlyFlag = process.argv.indexOf("--only");
 const ONLY = onlyFlag === -1 ? null : process.argv[onlyFlag + 1];
-if (onlyFlag !== -1 && ONLY !== "designs") {
-  console.error('✗ --only supports "designs".');
+if (onlyFlag !== -1 && !["designs", "stickers"].includes(ONLY)) {
+  console.error('✗ --only supports "designs" and "stickers".');
   process.exit(1);
 }
 const IMAGE_EXT = [".png", ".jpg", ".jpeg", ".webp"];
@@ -316,10 +316,10 @@ async function syncAppConfig() {
     `Syncing to gh/${CONFIG.githubUser}/${CONFIG.githubRepo}@${CONFIG.branch}` +
       (PRUNE ? "  (prune ON)" : "")
   );
-  if (ONLY === "designs") {
+  if (ONLY) {
     if (DRY_RUN) console.log("  DRY RUN — nothing written");
-    else await syncDesigns();
-    console.log("✓ Designs only.");
+    else await (ONLY === "designs" ? syncDesigns() : syncStickers());
+    console.log(`✓ Only ${ONLY}.`);
     process.exit(0);
   }
   if (DRY_RUN) {

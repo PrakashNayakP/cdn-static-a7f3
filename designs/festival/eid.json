@@ -66,6 +66,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800002980",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/moon-star-1.png",
+   "offsetX": 260.0,
+   "offsetY": -375.0,
+   "size": 424.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002981",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/hanging-lantern-1.png",
+   "offsetX": -409.9,
+   "offsetY": -433.1,
+   "size": 486.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002982",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/hanging-lantern-2.png",
+   "offsetX": -220.0,
+   "offsetY": -511.6,
+   "size": 329.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002983",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/hanging-lantern-3.png",
+   "offsetX": 19.9,
+   "offsetY": -546.2,
+   "size": 260.6,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800002984",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-14.png",
+   "offsetX": 0.1,
+   "offsetY": -4.8,
+   "size": 513.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800002950",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/eid_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/festival/eid_photo.png",

@@ -84,6 +84,36 @@
  ],
  "stickers": [
   {
+   "id": "1797800005780",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-8.png",
+   "offsetX": 0.0,
+   "offsetY": -105.0,
+   "size": 600.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005781",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": -409.6,
+   "offsetY": 78.7,
+   "size": 329.4,
+   "rotation": -28.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005782",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/leaves-2.png",
+   "offsetX": 422.4,
+   "offsetY": 85.5,
+   "size": 329.4,
+   "rotation": 28.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800005750",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/retirement_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/retirement_photo.png",

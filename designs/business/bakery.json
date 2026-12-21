@@ -100,5 +100,56 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800000780",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cake-1.png",
+   "offsetX": 0.0,
+   "offsetY": 37.1,
+   "size": 599.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000781",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-1.png",
+   "offsetX": -421.4,
+   "offsetY": -120.5,
+   "size": 71.0,
+   "rotation": -14.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000782",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/heart-1.png",
+   "offsetX": 421.3,
+   "offsetY": -161.3,
+   "size": 81.1,
+   "rotation": 12.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000783",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/heart-2.png",
+   "offsetX": -389.3,
+   "offsetY": 181.0,
+   "size": 50.7,
+   "rotation": 10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000784",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/heart-2.png",
+   "offsetX": 409.3,
+   "offsetY": 161.0,
+   "size": 50.7,
+   "rotation": -10.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

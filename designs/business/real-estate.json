@@ -100,5 +100,76 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800001280",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sun-1.png",
+   "offsetX": 390.0,
+   "offsetY": -275.0,
+   "size": 192.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001281",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": -357.6,
+   "offsetY": -293.4,
+   "size": 222.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.9
+  },
+  {
+   "id": "1797800001282",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": 161.8,
+   "offsetY": -268.8,
+   "size": 167.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.9
+  },
+  {
+   "id": "1797800001283",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/house-1.png",
+   "offsetX": -140.0,
+   "offsetY": 33.7,
+   "size": 529.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001284",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tree-1.png",
+   "offsetX": 161.9,
+   "offsetY": 78.8,
+   "size": 292.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001285",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tree-1.png",
+   "offsetX": -428.4,
+   "offsetY": 133.2,
+   "size": 243.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001286",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/pin-1.png",
+   "offsetX": 280.0,
+   "offsetY": 107.2,
+   "size": 248.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

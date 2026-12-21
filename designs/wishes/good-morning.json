@@ -82,5 +82,46 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800007480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": -327.3,
+   "offsetY": -340.7,
+   "size": 250.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.65
+  },
+  {
+   "id": "1797800007481",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": 343.0,
+   "offsetY": -423.0,
+   "size": 278.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.6
+  },
+  {
+   "id": "1797800007482",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coconut-1.png",
+   "offsetX": -385.4,
+   "offsetY": 104.5,
+   "size": 816.6,
+   "rotation": 5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007483",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coconut-1.png",
+   "offsetX": 392.4,
+   "offsetY": 166.1,
+   "size": 670.8,
+   "rotation": -6.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

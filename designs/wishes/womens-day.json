@@ -84,6 +84,76 @@
  ],
  "stickers": [
   {
+   "id": "1797800008380",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-1.png",
+   "offsetX": -480.0,
+   "offsetY": -345.0,
+   "size": 201.5,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008381",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-2.png",
+   "offsetX": 480.0,
+   "offsetY": -325.0,
+   "size": 223.9,
+   "rotation": 20.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008382",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-2.png",
+   "offsetX": -460.0,
+   "offsetY": 185.0,
+   "size": 246.2,
+   "rotation": 10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008383",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-1.png",
+   "offsetX": 460.0,
+   "offsetY": 225.0,
+   "size": 212.7,
+   "rotation": 30.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008384",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-3.png",
+   "offsetX": -330.0,
+   "offsetY": 275.0,
+   "size": 111.9,
+   "rotation": 5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008385",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-3.png",
+   "offsetX": 310.0,
+   "offsetY": 295.0,
+   "size": 103.0,
+   "rotation": 15.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800008386",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-8.png",
+   "offsetX": 0.0,
+   "offsetY": -65.0,
+   "size": 613.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800008350",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/womens-day_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/wishes/womens-day_photo.png",

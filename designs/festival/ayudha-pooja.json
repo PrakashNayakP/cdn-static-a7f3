@@ -82,5 +82,106 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800003680",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/gear-1.png",
+   "offsetX": -210.0,
+   "offsetY": -115.0,
+   "size": 380.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003681",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/wrench-1.png",
+   "offsetX": 105.4,
+   "offsetY": -155.7,
+   "size": 512.5,
+   "rotation": 32.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003682",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/scissors-2.png",
+   "offsetX": 245.6,
+   "offsetY": -107.5,
+   "size": 337.7,
+   "rotation": -24.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003683",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/garland-1.png",
+   "offsetX": 0.5,
+   "offsetY": -287.3,
+   "size": 918.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003684",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/car-2.png",
+   "offsetX": -220.0,
+   "offsetY": 163.4,
+   "size": 334.8,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003685",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/books-1.png",
+   "offsetX": 260.0,
+   "offsetY": 160.5,
+   "size": 235.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003686",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/toran-3.png",
+   "offsetX": 0.0,
+   "offsetY": -606.1,
+   "size": 1157.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003687",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
+   "offsetX": 0.0,
+   "offsetY": 169.2,
+   "size": 135.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003688",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/hibiscus-1.png",
+   "offsetX": -409.4,
+   "offsetY": 180.3,
+   "size": 117.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800003689",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/hibiscus-1.png",
+   "offsetX": 420.6,
+   "offsetY": 180.3,
+   "size": 117.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

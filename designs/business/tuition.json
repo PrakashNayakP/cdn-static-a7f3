@@ -102,6 +102,36 @@
  ],
  "stickers": [
   {
+   "id": "1797800001380",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-7.png",
+   "offsetX": 189.7,
+   "offsetY": -25.3,
+   "size": 564.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001381",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/books-1.png",
+   "offsetX": -290.0,
+   "offsetY": 74.2,
+   "size": 349.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001382",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/gradcap-1.png",
+   "offsetX": -280.7,
+   "offsetY": -91.3,
+   "size": 311.5,
+   "rotation": -8.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800001350",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/tuition_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/tuition_photo.png",

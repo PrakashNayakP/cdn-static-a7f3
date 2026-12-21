@@ -82,5 +82,26 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800005980",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/karnataka/ratha-1.png",
+   "offsetX": 0.1,
+   "offsetY": -5.4,
+   "size": 761.1,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800005981",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bunting-3.png",
+   "offsetX": 0.0,
+   "offsetY": -611.0,
+   "size": 1145.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

@@ -120,6 +120,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800000280",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-3.png",
+   "offsetX": 365.0,
+   "offsetY": -0.2,
+   "size": 385.0,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800000250",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/card-royal_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/card-royal_photo.png",

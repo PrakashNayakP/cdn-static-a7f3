@@ -84,6 +84,86 @@
  ],
  "stickers": [
   {
+   "id": "1797800004480",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sun-1.png",
+   "offsetX": 390.0,
+   "offsetY": -305.0,
+   "size": 173.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004481",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": -357.9,
+   "offsetY": -301.1,
+   "size": 195.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004482",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-8.png",
+   "offsetX": 0.0,
+   "offsetY": 35.0,
+   "size": 576.6,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004483",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/teddy-1.png",
+   "offsetX": -390.0,
+   "offsetY": 314.4,
+   "size": 315.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004484",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cake-1.png",
+   "offsetX": 390.0,
+   "offsetY": 334.4,
+   "size": 317.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004485",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/bunting-2.png",
+   "offsetX": -0.0,
+   "offsetY": -607.2,
+   "size": 1140.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004486",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-6.png",
+   "offsetX": -456.5,
+   "offsetY": 13.9,
+   "size": 415.8,
+   "rotation": -6.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004487",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-7.png",
+   "offsetX": 457.2,
+   "offsetY": 46.3,
+   "size": 391.3,
+   "rotation": 6.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800004450",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/birthday-kids_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/birthday-kids_photo.png",

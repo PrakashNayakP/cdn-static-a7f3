@@ -120,6 +120,16 @@
  ],
  "stickers": [
   {
+   "id": "1797800004980",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-24.png",
+   "offsetX": -0.0,
+   "offsetY": -245.9,
+   "size": 566.6,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800004950",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/save-the-date_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/save-the-date_photo.png",

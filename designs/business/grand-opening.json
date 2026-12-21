@@ -102,6 +102,46 @@
  ],
  "stickers": [
   {
+   "id": "1797800000180",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-2.png",
+   "offsetX": 0.0,
+   "offsetY": 16.5,
+   "size": 729.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000181",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bow-1.png",
+   "offsetX": 0.0,
+   "offsetY": 363.7,
+   "size": 200.4,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000182",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/lamp-1.png",
+   "offsetX": -390.0,
+   "offsetY": 396.2,
+   "size": 518.1,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000183",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/lamp-1.png",
+   "offsetX": 390.0,
+   "offsetY": 396.2,
+   "size": 518.1,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800000150",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/grand-opening_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/grand-opening_photo.png",

@@ -100,5 +100,66 @@
    "font": "BALOO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800001780",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/sun-2.png",
+   "offsetX": 320.0,
+   "offsetY": -265.0,
+   "size": 224.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001781",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": -307.6,
+   "offsetY": -273.4,
+   "size": 222.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001782",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": 61.5,
+   "offsetY": -306.5,
+   "size": 139.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.8
+  },
+  {
+   "id": "1797800001783",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coconut-1.png",
+   "offsetX": -463.1,
+   "offsetY": -51.5,
+   "size": 554.1,
+   "rotation": -4.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001784",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/coconut-1.png",
+   "offsetX": 487.1,
+   "offsetY": -21.2,
+   "size": 495.8,
+   "rotation": 5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800001785",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/car-1.png",
+   "offsetX": 0.0,
+   "offsetY": 167.4,
+   "size": 730.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

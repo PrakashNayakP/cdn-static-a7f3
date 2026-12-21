@@ -102,6 +102,56 @@
  ],
  "stickers": [
   {
+   "id": "1797800006980",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-31.png",
+   "offsetX": -0.3,
+   "offsetY": -65.3,
+   "size": 564.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006981",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/guitar-1.png",
+   "offsetX": -310.3,
+   "offsetY": -34.0,
+   "size": 526.4,
+   "rotation": 24.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006982",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/mic-1.png",
+   "offsetX": 390.9,
+   "offsetY": -38.4,
+   "size": 347.7,
+   "rotation": -22.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006983",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/notes-2.png",
+   "offsetX": -384.5,
+   "offsetY": -307.4,
+   "size": 129.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800006984",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/notes-3.png",
+   "offsetX": 388.4,
+   "offsetY": -306.6,
+   "size": 114.8,
+   "rotation": 12.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800006950",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/music-night_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/events/music-night_photo.png",

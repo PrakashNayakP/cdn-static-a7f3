@@ -138,6 +138,96 @@
  ],
  "stickers": [
   {
+   "id": "1797800004180",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/banana-tree-1.png",
+   "offsetX": -480.9,
+   "offsetY": -256.2,
+   "size": 940.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004181",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/garland-2.png",
+   "offsetX": -421.7,
+   "offsetY": -275.0,
+   "size": 462.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004182",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/banana-tree-1.png",
+   "offsetX": 480.9,
+   "offsetY": -256.2,
+   "size": 940.4,
+   "rotation": -0.0,
+   "flipped": true,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004183",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/garland-2.png",
+   "offsetX": 422.1,
+   "offsetY": -275.0,
+   "size": 462.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004184",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-21.png",
+   "offsetX": -0.0,
+   "offsetY": -202.8,
+   "size": 848.1,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004185",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/garland-3.png",
+   "offsetX": 0.0,
+   "offsetY": -825.6,
+   "size": 1152.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004186",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-string-1.png",
+   "offsetX": -179.7,
+   "offsetY": -741.4,
+   "size": 253.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004187",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/flower-string-1.png",
+   "offsetX": 180.3,
+   "offsetY": -741.4,
+   "size": 253.8,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004188",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/toran-3.png",
+   "offsetX": 0.0,
+   "offsetY": -895.1,
+   "size": 1116.4,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800004150",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/wedding_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/wedding_photo.png",

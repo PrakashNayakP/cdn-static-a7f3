@@ -100,5 +100,86 @@
    "font": "NOTO"
   }
  ],
- "stickers": []
+ "stickers": [
+  {
+   "id": "1797800007380",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sun-1.png",
+   "offsetX": 340.0,
+   "offsetY": -255.0,
+   "size": 198.6,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007381",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": -337.6,
+   "offsetY": -273.4,
+   "size": 222.9,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007382",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": 81.5,
+   "offsetY": -326.5,
+   "size": 139.3,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007383",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tree-1.png",
+   "offsetX": -417.6,
+   "offsetY": 42.3,
+   "size": 365.5,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007384",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tree-1.png",
+   "offsetX": 422.3,
+   "offsetY": 42.4,
+   "size": 345.2,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007385",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tree-1.png",
+   "offsetX": 241.3,
+   "offsetY": 83.5,
+   "size": 203.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007386",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/tree-1.png",
+   "offsetX": -238.7,
+   "offsetY": 83.5,
+   "size": 203.0,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800007387",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/sapling-1.png",
+   "offsetX": -1.0,
+   "offsetY": 76.8,
+   "size": 372.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  }
+ ]
 }

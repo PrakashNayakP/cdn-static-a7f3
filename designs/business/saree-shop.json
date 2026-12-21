@@ -102,6 +102,46 @@
  ],
  "stickers": [
   {
+   "id": "1797800000880",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-5.png",
+   "offsetX": 237.7,
+   "offsetY": -10.8,
+   "size": 752.3,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000881",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/saree-1.png",
+   "offsetX": -358.9,
+   "offsetY": -25.9,
+   "size": 350.6,
+   "rotation": -7.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000882",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/saree-2.png",
+   "offsetX": -210.6,
+   "offsetY": 64.2,
+   "size": 350.6,
+   "rotation": 4.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800000883",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/saree-3.png",
+   "offsetX": -339.5,
+   "offsetY": 214.2,
+   "size": 350.6,
+   "rotation": -3.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800000850",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/saree-shop_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/business/saree-shop_photo.png",

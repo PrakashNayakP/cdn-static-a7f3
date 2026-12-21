@@ -84,6 +84,96 @@
  ],
  "stickers": [
   {
+   "id": "1797800004080",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/bunting-1.png",
+   "offsetX": 0.0,
+   "offsetY": -590.2,
+   "size": 1142.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004081",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-1.png",
+   "offsetX": -429.6,
+   "offsetY": -82.3,
+   "size": 562.5,
+   "rotation": -10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004082",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-2.png",
+   "offsetX": -366.0,
+   "offsetY": -223.3,
+   "size": 489.1,
+   "rotation": 6.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004083",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-3.png",
+   "offsetX": -465.7,
+   "offsetY": 121.5,
+   "size": 440.2,
+   "rotation": -6.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004084",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-3.png",
+   "offsetX": 434.5,
+   "offsetY": -102.3,
+   "size": 562.5,
+   "rotation": 10.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004085",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-4.png",
+   "offsetX": 368.2,
+   "offsetY": -238.1,
+   "size": 489.1,
+   "rotation": -5.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004086",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/balloon-5.png",
+   "offsetX": 460.8,
+   "offsetY": 110.9,
+   "size": 440.2,
+   "rotation": 8.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004087",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-20.png",
+   "offsetX": 0.0,
+   "offsetY": -125.0,
+   "size": 642.9,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800004088",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/ribbon-1.png",
+   "offsetX": 0.0,
+   "offsetY": 468.9,
+   "size": 640.0,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
    "id": "1797800004050",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/birthday_photo.png",
    "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/birthday_photo.png",
