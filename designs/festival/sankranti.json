@@ -16,7 +16,7 @@
    "offsetY": -275.0,
    "fontSize": 46.0,
    "rotation": 0,
-   "boxWidth": 0,
+   "boxWidth": 1000,
    "color": -1,
    "opacity": 1,
    "letterSpacingEm": 0,
