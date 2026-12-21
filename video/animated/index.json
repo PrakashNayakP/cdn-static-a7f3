@@ -54,25 +54,25 @@
    "group": "words",
    "name": "ಧನ್ಯವಾದ",
    "words": "thank you thanks dhanyavada",
-   "file": "dhanyavada-f5580451.json",
+   "file": "dhanyavada-fc0b0b78.json",
    "w": 720,
-   "h": 380
+   "h": 420
   },
   {
    "id": "shubhashayagalu",
    "group": "words",
    "name": "ಶುಭಾಶಯಗಳು",
    "words": "wishes congratulations shubhashayagalu",
-   "file": "shubhashayagalu-ccd3dd25.json",
+   "file": "shubhashayagalu-4fdde3e2.json",
    "w": 820,
-   "h": 300
+   "h": 440
   },
   {
    "id": "huttuhabba",
    "group": "words",
    "name": "ಹುಟ್ಟುಹಬ್ಬದ ಶುಭಾಶಯಗಳು",
    "words": "happy birthday huttu habba",
-   "file": "huttuhabba-f78c0b7d.json",
+   "file": "huttuhabba-347be9aa.json",
    "w": 780,
    "h": 580
   },
@@ -81,9 +81,9 @@
    "group": "words",
    "name": "ಅಭಿನಂದನೆಗಳು",
    "words": "congratulations congrats abhinandanegalu",
-   "file": "abhinandane-eab9ba36.json",
+   "file": "abhinandane-0dcb7e13.json",
    "w": 860,
-   "h": 420
+   "h": 520
   },
   {
    "id": "super",
@@ -261,8 +261,8 @@
    "group": "festival",
    "name": "ಡೊಳ್ಳು",
    "words": "dollu drum kunitha dhol",
-   "file": "dollu-26283330.json",
-   "w": 480,
+   "file": "dollu-96aeb9ad.json",
+   "w": 550,
    "h": 420
   },
   {
@@ -324,36 +324,36 @@
    "group": "video",
    "name": "ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ",
    "words": "subscribe channel bell button",
-   "file": "subscribe-7ab572e8.json",
+   "file": "subscribe-5112edaf.json",
    "w": 820,
-   "h": 260
+   "h": 340
   },
   {
    "id": "follow",
    "group": "video",
    "name": "ಫಾಲೋ ಮಾಡಿ",
    "words": "follow button",
-   "file": "follow-1a2862c6.json",
+   "file": "follow-9a83553f.json",
    "w": 700,
-   "h": 260
+   "h": 340
   },
   {
    "id": "like",
    "group": "video",
    "name": "ಲೈಕ್ ಮಾಡಿ",
    "words": "like heart button",
-   "file": "like-d6669676.json",
+   "file": "like-e6133f98.json",
    "w": 700,
-   "h": 260
+   "h": 340
   },
   {
    "id": "share",
    "group": "video",
    "name": "ಶೇರ್ ಮಾಡಿ",
    "words": "share button hanchi",
-   "file": "share-7d3eadf3.json",
+   "file": "share-453a00fb.json",
    "w": 700,
-   "h": 260
+   "h": 340
   },
   {
    "id": "linkbio",
@@ -612,7 +612,7 @@
    "group": "fun",
    "name": "ಬಲೂನ್",
    "words": "balloons party birthday",
-   "file": "balloons-9c455569.json",
+   "file": "balloons-3b0d6784.json",
    "w": 420,
    "h": 520
   },
