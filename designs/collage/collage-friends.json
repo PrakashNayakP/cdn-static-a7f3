@@ -1,0 +1,211 @@
+{
+ "version": 1,
+ "name": "Slanting Panels: Friends",
+ "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_bg-c8b4f0c6.jpg",
+ "ratio": "ORIGINAL",
+ "bgColor": -16777216,
+ "solidCanvas": false,
+ "updatedAt": 0,
+ "canvasWidth": 1080,
+ "canvasHeight": 1350,
+ "textLayers": [
+  {
+   "id": "1797800009700",
+   "text": "ಗೆಳೆಯರ ಬಳಗ",
+   "offsetX": 0.0,
+   "offsetY": -35.0,
+   "fontSize": 42.666666666666664,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -15461845,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "NONE",
+   "strokeColor": -16777216,
+   "strokeWidth": 0,
+   "font": "BALOO"
+  },
+  {
+   "id": "1797800009701",
+   "text": "ಜೊತೆಗಿದ್ದರೆ ಪ್ರತಿ ದಿನವೂ ಹಬ್ಬ",
+   "offsetX": 0.0,
+   "offsetY": 53.0,
+   "fontSize": 14.0,
+   "rotation": 0,
+   "boxWidth": 0,
+   "color": -15461845,
+   "opacity": 1,
+   "letterSpacingEm": 0,
+   "lineHeightEm": 0,
+   "alignment": "CENTER",
+   "gradient": "NONE",
+   "strokeColor": -16777216,
+   "strokeWidth": 0,
+   "font": "NOTO"
+  }
+ ],
+ "stickers": [
+  {
+   "id": "1797800009780",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-55.png",
+   "offsetX": -242.2,
+   "offsetY": -396.7,
+   "size": 540.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800009781",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-56.png",
+   "offsetX": 218.2,
+   "offsetY": -396.9,
+   "size": 588.5,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800009782",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-57.png",
+   "offsetX": -320.9,
+   "offsetY": 385.0,
+   "size": 524.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800009783",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-58.png",
+   "offsetX": -2.4,
+   "offsetY": 385.0,
+   "size": 524.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800009784",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/photo-frame-59.png",
+   "offsetX": 318.4,
+   "offsetY": 385.0,
+   "size": 524.2,
+   "rotation": 0.0,
+   "flipped": false,
+   "opacity": 1.0
+  },
+  {
+   "id": "1797800009750",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo.png",
+   "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo.png",
+   "offsetX": -242.0,
+   "offsetY": -397.0,
+   "size": 524,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009751",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo2.png",
+   "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo2.png",
+   "offsetX": 218.0,
+   "offsetY": -397.0,
+   "size": 572,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009752",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo3.png",
+   "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo3.png",
+   "offsetX": -321.0,
+   "offsetY": 385.0,
+   "size": 508,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009753",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo4.png",
+   "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo4.png",
+   "offsetX": -2.5,
+   "offsetY": 385.0,
+   "size": 508,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009754",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo5.png",
+   "slot": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/collage/collage-friends_photo5.png",
+   "offsetX": 318.5,
+   "offsetY": 385.0,
+   "size": 508,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009770",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
+   "hintFor": "1797800009750",
+   "offsetX": -242.0,
+   "offsetY": -213.07999999999998,
+   "size": 236,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009771",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
+   "hintFor": "1797800009751",
+   "offsetX": 218.0,
+   "offsetY": -213.07999999999998,
+   "size": 236,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009772",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
+   "hintFor": "1797800009752",
+   "offsetX": -321.0,
+   "offsetY": 578.04,
+   "size": 196.3090909090909,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009773",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
+   "hintFor": "1797800009753",
+   "offsetX": -2.5,
+   "offsetY": 578.04,
+   "size": 236,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  },
+  {
+   "id": "1797800009774",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/shared/photo-hint.png",
+   "hintFor": "1797800009754",
+   "offsetX": 318.5,
+   "offsetY": 578.04,
+   "size": 198.99090909090907,
+   "rotation": 0,
+   "flipped": false,
+   "opacity": 1
+  }
+ ]
+}

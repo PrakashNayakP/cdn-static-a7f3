@@ -2720,9 +2720,86 @@
       ]
     },
     {
+      "id": "collage",
+      "name": "Collage",
+      "order": 6,
+      "items": [
+        {
+          "id": "collage-balloons",
+          "name": "Photo Balloons: Birthday",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ birthday balloons five kids huttuhabba ಹುಟ್ಟುಹಬ್ಬ ಬಲೂನ್ ಶುಭಾಶಯ"
+        },
+        {
+          "id": "collage-heart",
+          "name": "Heart of Photos: Anniversary",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ heart wedding anniversary love couple seven ವಿವಾಹ ವಾರ್ಷಿಕೋತ್ಸವ ಪ್ರೀತಿ ಹೃದಯ"
+        },
+        {
+          "id": "collage-family-tree",
+          "name": "Family Tree",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ family tree grandparents parents seven kutumba ಕುಟುಂಬ ವಂಶವೃಕ್ಷ ಅಜ್ಜ ಅಜ್ಜಿ"
+        },
+        {
+          "id": "collage-toy-blocks",
+          "name": "Toy Blocks: First Year",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ baby first year months birthday blocks six ಮಗು ಮೊದಲ ವರ್ಷ ಹುಟ್ಟುಹಬ್ಬ ನಾಮಕರಣ"
+        },
+        {
+          "id": "collage-rangoli",
+          "name": "Rangoli Petals: Deepavali",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ deepavali diwali rangoli festival family seven flower ದೀಪಾವಳಿ ಹಬ್ಬ ರಂಗೋಲಿ ಶುಭಾಶಯ"
+        },
+        {
+          "id": "collage-trip-stamps",
+          "name": "Trip Stamps: Travel",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ travel trip tour stamps map five coorg hampi mysuru ಪ್ರವಾಸ ನೆನಪು ಕೊಡಗು ಜೋಗ"
+        },
+        {
+          "id": "collage-newspaper",
+          "name": "Newspaper Front Page",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ newspaper news headline birthday fun three patrike ಪತ್ರಿಕೆ ಸುದ್ದಿ ಹುಟ್ಟುಹಬ್ಬ ತಮಾಷೆ"
+        },
+        {
+          "id": "collage-friends",
+          "name": "Slanting Panels: Friends",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ friends friendship college gang five snehitaru ಗೆಳೆಯರು ಸ್ನೇಹ ಕಾಲೇಜು ಬಳಗ"
+        },
+        {
+          "id": "collage-shop",
+          "name": "New Collection: Shop",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ shop products price offer boutique business four sale ಅಂಗಡಿ ಹೊಸ ಸಂಗ್ರಹ ಬೆಲೆ ಮಾರಾಟ"
+        },
+        {
+          "id": "collage-palace",
+          "name": "Palace Windows: Wedding",
+          "premium": false,
+          "stagingOnly": true,
+          "tags": "collage photos photo ಕೊಲಾಜ್ ಫೋಟೋ wedding album palace mysuru windows six maduve ಮದುವೆ ಅರಮನೆ ಮೈಸೂರು ನೆನಪು"
+        }
+      ]
+    },
+    {
       "id": "social",
       "name": "Social",
-      "order": 6,
+      "order": 7,
       "items": []
     }
   ]
