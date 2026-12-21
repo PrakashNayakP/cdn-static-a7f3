@@ -1,0 +1,647 @@
+{
+ "groups": [
+  {
+   "id": "words",
+   "name": "ಕನ್ನಡ"
+  },
+  {
+   "id": "festival",
+   "name": "Festivals"
+  },
+  {
+   "id": "video",
+   "name": "For video"
+  },
+  {
+   "id": "shop",
+   "name": "Business"
+  },
+  {
+   "id": "fun",
+   "name": "Fun"
+  }
+ ],
+ "items": [
+  {
+   "id": "namaskara",
+   "group": "words",
+   "name": "ನಮಸ್ಕಾರ",
+   "words": "namaskara hello hi welcome",
+   "file": "namaskara-441d778e.json",
+   "w": 720,
+   "h": 270
+  },
+  {
+   "id": "shubhodaya",
+   "group": "words",
+   "name": "ಶುಭೋದಯ",
+   "words": "good morning shubhodaya",
+   "file": "shubhodaya-9eb28217.json",
+   "w": 700,
+   "h": 400
+  },
+  {
+   "id": "shubharatri",
+   "group": "words",
+   "name": "ಶುಭ ರಾತ್ರಿ",
+   "words": "good night shubha ratri",
+   "file": "shubharatri-5f5d21a8.json",
+   "w": 720,
+   "h": 380
+  },
+  {
+   "id": "dhanyavada",
+   "group": "words",
+   "name": "ಧನ್ಯವಾದ",
+   "words": "thank you thanks dhanyavada",
+   "file": "dhanyavada-f5580451.json",
+   "w": 720,
+   "h": 380
+  },
+  {
+   "id": "shubhashayagalu",
+   "group": "words",
+   "name": "ಶುಭಾಶಯಗಳು",
+   "words": "wishes congratulations shubhashayagalu",
+   "file": "shubhashayagalu-ccd3dd25.json",
+   "w": 820,
+   "h": 300
+  },
+  {
+   "id": "huttuhabba",
+   "group": "words",
+   "name": "ಹುಟ್ಟುಹಬ್ಬದ ಶುಭಾಶಯಗಳು",
+   "words": "happy birthday huttu habba",
+   "file": "huttuhabba-f78c0b7d.json",
+   "w": 780,
+   "h": 580
+  },
+  {
+   "id": "abhinandane",
+   "group": "words",
+   "name": "ಅಭಿನಂದನೆಗಳು",
+   "words": "congratulations congrats abhinandanegalu",
+   "file": "abhinandane-eab9ba36.json",
+   "w": 860,
+   "h": 420
+  },
+  {
+   "id": "super",
+   "group": "words",
+   "name": "ಸೂಪರ್",
+   "words": "super awesome great",
+   "file": "super-d6ba5e85.json",
+   "w": 560,
+   "h": 420
+  },
+  {
+   "id": "sakhat",
+   "group": "words",
+   "name": "ಸಖತ್",
+   "words": "sakhat awesome cool mast",
+   "file": "sakhat-611ff57a.json",
+   "w": 560,
+   "h": 320
+  },
+  {
+   "id": "benki",
+   "group": "words",
+   "name": "ಬೆಂಕಿ",
+   "words": "benki fire lit hot",
+   "file": "benki-fbabb944.json",
+   "w": 560,
+   "h": 480
+  },
+  {
+   "id": "enguru",
+   "group": "words",
+   "name": "ಏನ್ ಗುರು",
+   "words": "yen guru bro what's up",
+   "file": "enguru-48463de4.json",
+   "w": 640,
+   "h": 400
+  },
+  {
+   "id": "ayyo",
+   "group": "words",
+   "name": "ಅಯ್ಯೋ",
+   "words": "ayyo oh no shock",
+   "file": "ayyo-cd29e88f.json",
+   "w": 560,
+   "h": 300
+  },
+  {
+   "id": "houdu",
+   "group": "words",
+   "name": "ಹೌದು",
+   "words": "houdu yes correct right",
+   "file": "houdu-c638a4af.json",
+   "w": 640,
+   "h": 260
+  },
+  {
+   "id": "illa",
+   "group": "words",
+   "name": "ಇಲ್ಲ",
+   "words": "illa no wrong",
+   "file": "illa-944d73db.json",
+   "w": 600,
+   "h": 280
+  },
+  {
+   "id": "preeti",
+   "group": "words",
+   "name": "ಪ್ರೀತಿ",
+   "words": "preeti love heart",
+   "file": "preeti-a431569c.json",
+   "w": 560,
+   "h": 480
+  },
+  {
+   "id": "karnataka",
+   "group": "words",
+   "name": "ಜೈ ಕರ್ನಾಟಕ",
+   "words": "jai karnataka kannada rajyotsava flag",
+   "file": "karnataka-689c1f82.json",
+   "w": 760,
+   "h": 520
+  },
+  {
+   "id": "oota",
+   "group": "words",
+   "name": "ಊಟ ಆಯ್ತಾ?",
+   "words": "oota aytha food lunch meal",
+   "file": "oota-ec880a16.json",
+   "w": 680,
+   "h": 480
+  },
+  {
+   "id": "diya",
+   "group": "festival",
+   "name": "ದೀಪ",
+   "words": "diya deepa lamp deepavali hanate",
+   "file": "diya-297e7bbb.json",
+   "w": 400,
+   "h": 400
+  },
+  {
+   "id": "deepavali",
+   "group": "festival",
+   "name": "ದೀಪಾವಳಿ ಶುಭಾಶಯಗಳು",
+   "words": "happy deepavali diwali",
+   "file": "deepavali-b7522ccb.json",
+   "w": 780,
+   "h": 540
+  },
+  {
+   "id": "patake",
+   "group": "festival",
+   "name": "ಪಟಾಕಿ",
+   "words": "fireworks crackers pataki deepavali new year",
+   "file": "patake-8c411de5.json",
+   "w": 420,
+   "h": 420
+  },
+  {
+   "id": "hosavarsha",
+   "group": "festival",
+   "name": "ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು",
+   "words": "happy new year hosa varsha",
+   "file": "hosavarsha-cac894c6.json",
+   "w": 800,
+   "h": 560
+  },
+  {
+   "id": "sankranti",
+   "group": "festival",
+   "name": "ಸಂಕ್ರಾಂತಿ ಶುಭಾಶಯಗಳು",
+   "words": "makara sankranti pongal kite",
+   "file": "sankranti-0ee38807.json",
+   "w": 780,
+   "h": 580
+  },
+  {
+   "id": "ugadi",
+   "group": "festival",
+   "name": "ಯುಗಾದಿ ಶುಭಾಶಯಗಳು",
+   "words": "ugadi yugadi new year",
+   "file": "ugadi-835d5875.json",
+   "w": 780,
+   "h": 520
+  },
+  {
+   "id": "toran",
+   "group": "festival",
+   "name": "ತೋರಣ",
+   "words": "toran thorana mango leaves door",
+   "file": "toran-3f29da4e.json",
+   "w": 760,
+   "h": 260
+  },
+  {
+   "id": "ambari",
+   "group": "festival",
+   "name": "ದಸರಾ ಆನೆ",
+   "words": "dasara elephant ambari mysuru jamboo savari aane",
+   "file": "ambari-e75f8fe5.json",
+   "w": 480,
+   "h": 560
+  },
+  {
+   "id": "ratha",
+   "group": "festival",
+   "name": "ರಥೋತ್ಸವ",
+   "words": "ratha rathotsava jatre temple chariot teru",
+   "file": "ratha-fdc2827b.json",
+   "w": 400,
+   "h": 640
+  },
+  {
+   "id": "dollu",
+   "group": "festival",
+   "name": "ಡೊಳ್ಳು",
+   "words": "dollu drum kunitha dhol",
+   "file": "dollu-26283330.json",
+   "w": 480,
+   "h": 420
+  },
+  {
+   "id": "gante",
+   "group": "festival",
+   "name": "ಗಂಟೆ",
+   "words": "temple bell gante ghante pooja",
+   "file": "gante-c6c1ee81.json",
+   "w": 400,
+   "h": 440
+  },
+  {
+   "id": "rangoli",
+   "group": "festival",
+   "name": "ರಂಗೋಲಿ",
+   "words": "rangoli kolam muggu",
+   "file": "rangoli-c2f1f2e4.json",
+   "w": 420,
+   "h": 420
+  },
+  {
+   "id": "kamala",
+   "group": "festival",
+   "name": "ಕಮಲ",
+   "words": "lotus kamala flower hoovu",
+   "file": "kamala-75a803df.json",
+   "w": 440,
+   "h": 360
+  },
+  {
+   "id": "bavuta",
+   "group": "festival",
+   "name": "ಕನ್ನಡ ಬಾವುಟ",
+   "words": "karnataka kannada flag bavuta rajyotsava",
+   "file": "bavuta-c48a453e.json",
+   "w": 460,
+   "h": 440
+  },
+  {
+   "id": "aakashabutti",
+   "group": "festival",
+   "name": "ಆಕಾಶ ಬುಟ್ಟಿ",
+   "words": "akash butti lantern deepavali",
+   "file": "aakashabutti-09dbf02e.json",
+   "w": 360,
+   "h": 460
+  },
+  {
+   "id": "navilugari",
+   "group": "festival",
+   "name": "ನವಿಲುಗರಿ",
+   "words": "peacock feather navilu gari krishna",
+   "file": "navilugari-3ac3fca7.json",
+   "w": 300,
+   "h": 480
+  },
+  {
+   "id": "subscribe",
+   "group": "video",
+   "name": "ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ",
+   "words": "subscribe channel bell button",
+   "file": "subscribe-7ab572e8.json",
+   "w": 820,
+   "h": 260
+  },
+  {
+   "id": "follow",
+   "group": "video",
+   "name": "ಫಾಲೋ ಮಾಡಿ",
+   "words": "follow button",
+   "file": "follow-1a2862c6.json",
+   "w": 700,
+   "h": 260
+  },
+  {
+   "id": "like",
+   "group": "video",
+   "name": "ಲೈಕ್ ಮಾಡಿ",
+   "words": "like heart button",
+   "file": "like-d6669676.json",
+   "w": 700,
+   "h": 260
+  },
+  {
+   "id": "share",
+   "group": "video",
+   "name": "ಶೇರ್ ಮಾಡಿ",
+   "words": "share button hanchi",
+   "file": "share-7d3eadf3.json",
+   "w": 700,
+   "h": 260
+  },
+  {
+   "id": "linkbio",
+   "group": "video",
+   "name": "ಲಿಂಕ್ ಬಯೋದಲ್ಲಿ",
+   "words": "link in bio",
+   "file": "linkbio-830616a6.json",
+   "w": 760,
+   "h": 360
+  },
+  {
+   "id": "nodi",
+   "group": "video",
+   "name": "ನೋಡಿ",
+   "words": "nodi look see watch eyes",
+   "file": "nodi-2bf21df0.json",
+   "w": 560,
+   "h": 420
+  },
+  {
+   "id": "arrow-down",
+   "group": "video",
+   "name": "Down arrow",
+   "words": "arrow down below keelage",
+   "file": "arrow-down-fb1e639f.json",
+   "w": 300,
+   "h": 400
+  },
+  {
+   "id": "arrow-curve",
+   "group": "video",
+   "name": "Curved arrow",
+   "words": "arrow curve point here",
+   "file": "arrow-curve-53ea8b5b.json",
+   "w": 420,
+   "h": 360
+  },
+  {
+   "id": "circle",
+   "group": "video",
+   "name": "Circle it",
+   "words": "circle highlight mark ring",
+   "file": "circle-3a3791a8.json",
+   "w": 480,
+   "h": 340
+  },
+  {
+   "id": "underline",
+   "group": "video",
+   "name": "Underline",
+   "words": "underline highlight line",
+   "file": "underline-a5b564bb.json",
+   "w": 600,
+   "h": 160
+  },
+  {
+   "id": "tick",
+   "group": "video",
+   "name": "Right",
+   "words": "tick right correct done",
+   "file": "tick-638bce04.json",
+   "w": 400,
+   "h": 400
+  },
+  {
+   "id": "wrong",
+   "group": "video",
+   "name": "Wrong",
+   "words": "cross wrong no",
+   "file": "wrong-0000b55f.json",
+   "w": 400,
+   "h": 400
+  },
+  {
+   "id": "typing",
+   "group": "video",
+   "name": "Typing",
+   "words": "typing chat dots message",
+   "file": "typing-e67bf2c0.json",
+   "w": 420,
+   "h": 320
+  },
+  {
+   "id": "offer",
+   "group": "shop",
+   "name": "ಆಫರ್",
+   "words": "offer sale discount riyayiti",
+   "file": "offer-55ecde3c.json",
+   "w": 480,
+   "h": 480
+  },
+  {
+   "id": "hosadu",
+   "group": "shop",
+   "name": "ಹೊಸದು",
+   "words": "new hosadu arrival",
+   "file": "hosadu-ddc30f3d.json",
+   "w": 520,
+   "h": 380
+  },
+  {
+   "id": "call",
+   "group": "shop",
+   "name": "ಕರೆ ಮಾಡಿ",
+   "words": "call phone contact kare maadi",
+   "file": "call-f996ac48.json",
+   "w": 640,
+   "h": 420
+  },
+  {
+   "id": "rupee",
+   "group": "shop",
+   "name": "Rupee coin",
+   "words": "rupee money coin hana",
+   "file": "rupee-0cbafb0a.json",
+   "w": 400,
+   "h": 400
+  },
+  {
+   "id": "location",
+   "group": "shop",
+   "name": "ವಿಳಾಸ",
+   "words": "location pin map address",
+   "file": "location-db111f47.json",
+   "w": 340,
+   "h": 440
+  },
+  {
+   "id": "announce",
+   "group": "shop",
+   "name": "ಘೋಷಣೆ",
+   "words": "megaphone announcement speaker ghoshane",
+   "file": "announce-4a2e7aff.json",
+   "w": 460,
+   "h": 380
+  },
+  {
+   "id": "gift",
+   "group": "shop",
+   "name": "ಉಡುಗೊರೆ",
+   "words": "gift present surprise udugore",
+   "file": "gift-27a28f1f.json",
+   "w": 400,
+   "h": 440
+  },
+  {
+   "id": "heart",
+   "group": "fun",
+   "name": "Heart",
+   "words": "heart love beat hrudaya",
+   "file": "heart-b810a063.json",
+   "w": 400,
+   "h": 400
+  },
+  {
+   "id": "hearts",
+   "group": "fun",
+   "name": "Floating hearts",
+   "words": "hearts love float preeti",
+   "file": "hearts-a64081c3.json",
+   "w": 360,
+   "h": 480
+  },
+  {
+   "id": "star",
+   "group": "fun",
+   "name": "Star",
+   "words": "star shine nakshatra",
+   "file": "star-880944c9.json",
+   "w": 400,
+   "h": 400
+  },
+  {
+   "id": "sparkles",
+   "group": "fun",
+   "name": "Sparkles",
+   "words": "sparkle shine glitter minchu",
+   "file": "sparkles-467a8588.json",
+   "w": 400,
+   "h": 400
+  },
+  {
+   "id": "confetti",
+   "group": "fun",
+   "name": "Confetti",
+   "words": "confetti party celebrate sambhrama",
+   "file": "confetti-c497efef.json",
+   "w": 480,
+   "h": 520
+  },
+  {
+   "id": "fire",
+   "group": "fun",
+   "name": "Fire",
+   "words": "fire flame hot benki",
+   "file": "fire-32eed318.json",
+   "w": 340,
+   "h": 420
+  },
+  {
+   "id": "bolt",
+   "group": "fun",
+   "name": "Lightning",
+   "words": "lightning bolt power fast",
+   "file": "bolt-1ade178f.json",
+   "w": 340,
+   "h": 420
+  },
+  {
+   "id": "rocket",
+   "group": "fun",
+   "name": "Rocket",
+   "words": "rocket launch fast growth",
+   "file": "rocket-92a81c1e.json",
+   "w": 360,
+   "h": 500
+  },
+  {
+   "id": "sun",
+   "group": "fun",
+   "name": "Sun",
+   "words": "sun summer morning surya",
+   "file": "sun-728ba534.json",
+   "w": 420,
+   "h": 420
+  },
+  {
+   "id": "rain",
+   "group": "fun",
+   "name": "Rain",
+   "words": "rain cloud male monsoon",
+   "file": "rain-02e912b6.json",
+   "w": 420,
+   "h": 420
+  },
+  {
+   "id": "coffee",
+   "group": "fun",
+   "name": "ಕಾಫಿ",
+   "words": "filter coffee kaapi tea",
+   "file": "coffee-ec3a5c53.json",
+   "w": 400,
+   "h": 460
+  },
+  {
+   "id": "music",
+   "group": "fun",
+   "name": "Music",
+   "words": "music song notes haadu sangeeta",
+   "file": "music-8b8546e2.json",
+   "w": 420,
+   "h": 420
+  },
+  {
+   "id": "balloons",
+   "group": "fun",
+   "name": "ಬಲೂನ್",
+   "words": "balloons party birthday",
+   "file": "balloons-9c455569.json",
+   "w": 420,
+   "h": 520
+  },
+  {
+   "id": "cake",
+   "group": "fun",
+   "name": "ಕೇಕ್",
+   "words": "cake birthday candles",
+   "file": "cake-7cc4be66.json",
+   "w": 440,
+   "h": 440
+  },
+  {
+   "id": "clock",
+   "group": "fun",
+   "name": "Hurry",
+   "words": "clock time hurry alarm bega",
+   "file": "clock-2ec00a6a.json",
+   "w": 420,
+   "h": 420
+  },
+  {
+   "id": "crown",
+   "group": "fun",
+   "name": "ಕಿರೀಟ",
+   "words": "crown king queen kireeta raja",
+   "file": "crown-6dd7ff63.json",
+   "w": 420,
+   "h": 360
+  }
+ ]
+}
