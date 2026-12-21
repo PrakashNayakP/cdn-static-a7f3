@@ -1,7 +1,7 @@
 {
  "version": 1,
  "name": "Housewarming",
- "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/housewarming_bg.jpg",
+ "imagePath": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/family/housewarming_bg-2ab004b8.jpg",
  "ratio": "ORIGINAL",
  "bgColor": -16777216,
  "solidCanvas": false,
@@ -96,6 +96,16 @@
   {
    "id": "1797800004281",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
+   "offsetX": 437.7,
+   "offsetY": -323.7,
+   "size": 250.7,
+   "rotation": -0.0,
+   "flipped": false,
+   "opacity": 0.85
+  },
+  {
+   "id": "1797800004282",
+   "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
    "offsetX": -478.2,
    "offsetY": 31.2,
    "size": 167.1,
@@ -104,7 +114,7 @@
    "opacity": 0.7
   },
   {
-   "id": "1797800004282",
+   "id": "1797800004283",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/cloud-1.png",
    "offsetX": 491.8,
    "offsetY": 11.2,
@@ -114,7 +124,7 @@
    "opacity": 0.7
   },
   {
-   "id": "1797800004283",
+   "id": "1797800004284",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/designs/parts/toran-3.png",
    "offsetX": 0.0,
    "offsetY": -39.0,
@@ -124,7 +134,7 @@
    "opacity": 1.0
   },
   {
-   "id": "1797800004284",
+   "id": "1797800004285",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/banana-tree-1.png",
    "offsetX": -419.3,
    "offsetY": 153.7,
@@ -134,7 +144,7 @@
    "opacity": 1.0
   },
   {
-   "id": "1797800004285",
+   "id": "1797800004286",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/banana-tree-1.png",
    "offsetX": 419.3,
    "offsetY": 153.7,
@@ -144,7 +154,7 @@
    "opacity": 1.0
   },
   {
-   "id": "1797800004286",
+   "id": "1797800004287",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/rangoli-1.png",
    "offsetX": 0.0,
    "offsetY": 456.8,
@@ -154,7 +164,7 @@
    "opacity": 1.0
   },
   {
-   "id": "1797800004287",
+   "id": "1797800004288",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
    "offsetX": -360.0,
    "offsetY": 486.0,
@@ -164,7 +174,7 @@
    "opacity": 1.0
   },
   {
-   "id": "1797800004288",
+   "id": "1797800004289",
    "source": "https://cdn.jsdelivr.net/gh/PrakashNayakP/cdn-static-a7f3@main/stickers/others/diya-1.png",
    "offsetX": 360.0,
    "offsetY": 486.0,
